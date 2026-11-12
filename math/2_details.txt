@@ -418,3 +418,45 @@ BenHolly西 (起始索引: 299, 文件数量: 24)
   429. 107 Nothing Is Perfect1.6x.mp3
   430. 108 Rewards1.6x.mp3
 
+Simon超级兔子 (起始索引: 431, 文件数量: 40)
+  431. 01 Bing, bang, bum.mp3
+  432. 01 El súper trompo girador.mp3
+  433. 01 Grandes perdedores.mp3
+  434. 01 La medalla de natación.mp3
+  435. 02 Igual que papá.mp3
+  436. 02 Súper animales.mp3
+  437. 02 Árbolífico.mp3
+  438. 03 No el dentista.mp3
+  439. 03 Rápido, hay fuegos artificiales.mp3
+  440. 03 Súbete a tu bici.mp3
+  441. 04 - Que gran clase de natació.mp3
+  442. 04 El club de playa.mp3
+  443. 04 El súper duper juego nuevo.mp3
+  444. 05 - Oh no, el hospital no niños.mp3
+  445. 05 Bomberos por un día.mp3
+  446. 05 No quiero ir a la piscina.mp3
+  447. 05 Pesadilla, ¡fuera de aquí!.mp3
+  448. 06 - Tengo que hacer pipís.mp3
+  449. 07 - El cumpleaños de papáa niños.mp3
+  450. 07 Papá no le tiene miedo a nada.mp3
+  451. 08 El abuelo Charles.mp3
+  452. 08 Puedo hacerlo.mp3
+  453. 09 - De compras en la granja ｜ Simón ｜ Episodio Completo Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
+  454. 09 Súper duper mega sopa de banana.mp3
+  455. 10 - ¡Es mi cumpleaños! ｜ Simón ｜ Episodio Completo en Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
+  456. 11 - ¡Vuelve, arcoíris! ｜ Simón ｜ Episodio Completo en Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
+  457. 12 - El tesoro de mamá ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
+  458. 13 - Yo me encargo ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
+  459. 14 - Eres un soplón ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
+  460. 15 - ¡Suelta el Frisbee, Elvis! ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
+  461. 17 - El camión de bomberos de Fernando ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
+  462. 19 - El primero en reír, pierde ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
+  463. 20 - ¿Me lo prestas, por favor？ ¡Por favor! ｜ Simón ｜ Episodio Completo T3 ｜ Dibujos animados para niños.mp3
+  464. 21 - La niñera 🍅🎶 ｜ Simón ｜ Episodio Completo T1 ｜ Dibujos animados para niños.mp3
+  465. 22 - La desaparición de Súper Conejo ｜ Simón ｜ Episodio Completo T3 ｜ Dibujos animados para niños.mp3
+  466. 23 - No es tuyo Gaspard ｜ Simón ｜ Episodio Completo T3 ｜ Dibujos animados para niños.mp3
+  467. 24 - Eres todo un súper héroe ｜ Simón ｜ Episodio Completo T3 ｜ Dibujos animados para niños.mp3
+  468. 26 - Merienda de la abuelita Lobo 🥞 ｜ Simón ｜ Episodio Completo T4 ｜ Dibujos animados para niños.mp3
+  469. 27 - ¡Igual que Papá! ｜ Simón ｜ Episodio Completo T1 ｜ Dibujos animados para niños.mp3
+  470. 28 - Bing bangbúm ｜ Simón ｜ Episodio Completo T1 ｜ Dibujos animados para niños.mp3
+
