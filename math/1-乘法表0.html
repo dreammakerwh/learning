@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>九九乘法口诀小课堂</title>
+<meta name="claude:search" content="帮助儿童理解和背诵乘法一到九口诀表（小九九）的互动网页。可以点口诀看点阵、遮住得数自测、看乘法规律、用手指算九的口诀、做闯关练习。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* 版式：练习本风格。阶梯口诀表 + 点阵讲解板 → 规律 → 学习顺序 → 闯关 → 家长提示 */
+:root{
+  --bg:#f3f7f1; --card:#ffffff; --fg:#1d2b27; --muted:#55685f; --line:#cfddd2;
+  --green:#1f7a57; --green-soft:#e0f1e6; --red:#c8372d; --red-soft:#fde8e5;
+  --yellow:#f2b21b; --yellow-soft:#fff0c4; --blue:#2e68b0;
+  --kai:"Kaiti SC","STKaiti","KaiTi","楷体",serif;
+  --sans:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121a17; --card:#1a2521; --fg:#e8f0ea; --muted:#a3b5ab; --line:#32453c;
+  --green:#66c79d; --green-soft:#203a2f; --red:#ff8a7e; --red-soft:#45241f;
+  --yellow:#f2c14e; --yellow-soft:#40351a; --blue:#86b4ee; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121a17; --card:#1a2521; --fg:#e8f0ea; --muted:#a3b5ab; --line:#32453c;
+  --green:#66c79d; --green-soft:#203a2f; --red:#ff8a7e; --red-soft:#45241f;
+  --yellow:#f2c14e; --yellow-soft:#40351a; --blue:#86b4ee; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:17px/1.65 var(--sans);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto;padding-block:24px 40px}
+h1,h2,h3{font-family:var(--kai);line-height:1.25;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,7vw,54px)} h2{font-size:clamp(27px,4.5vw,34px);margin-bottom:4px} h3{font-size:22px}
+p{margin:6px 0} .muted{color:var(--muted)}
+section{margin-top:44px;scroll-margin-top:12px}
+header p{font-size:18px;max-width:36em}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+nav a{color:var(--green);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 14px;text-decoration:none;font-weight:700}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:7px 14px;font-weight:700}
+button:disabled{cursor:default}
+button[aria-pressed="true"]{background:var(--yellow-soft);border-color:var(--yellow)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}
+
+.learn{display:grid;gap:16px;margin-top:14px}
+@media(min-width:980px){.learn{grid-template-columns:minmax(0,1fr) 300px;align-items:start}.board{order:2;position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px)}}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.tools span{margin-left:auto;color:var(--muted);font-weight:700}
+.stairs{display:grid;gap:3px;container-type:inline-size}
+.row{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:3px}
+.cell{padding:4px 0;border-width:1px;border-radius:7px;min-height:46px;line-height:1.3;font-weight:400;position:relative;background:var(--green-soft)}
+.cell small{display:block;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.cell b{display:block;font-size:15px;font-variant-numeric:tabular-nums}
+.cell .kj{display:none;font-family:var(--kai);font-size:clamp(12px,2.2cqw,15px);font-weight:700;white-space:nowrap}
+@container (min-width:600px){.cell b{display:none}.cell .kj{display:block}}
+.cell.sq{background:var(--yellow-soft)}
+.cell.done::after{content:"★";position:absolute;top:-3px;right:1px;color:var(--red);font-size:11px}
+.cell.on{border:3px solid var(--red)}
+.hide .cell:not(.on) .ans{visibility:hidden}
+
+.board{text-align:center}
+.eq{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums}
+.say{font-family:var(--kai);font-size:38px;font-weight:700;color:var(--red);line-height:1.3}
+.array{display:grid;gap:4px;justify-content:center;margin:12px 0;--d:clamp(12px,4vw,20px)}
+.array i{width:var(--d);height:var(--d);border-radius:50%;background:var(--green)}
+.array i.alt{background:var(--yellow)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+
+.patterns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:14px}
+.ex{font-size:21px;font-weight:800;color:var(--green);font-variant-numeric:tabular-nums;margin:6px 0}
+.chain{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chain span{background:var(--green-soft);border-radius:8px;padding:2px 10px;font-weight:800;font-variant-numeric:tabular-nums}
+.wide{grid-column:1/-1}
+.hands{display:flex;justify-content:center;align-items:flex-end;gap:clamp(3px,1vw,8px);margin:14px 0 6px;height:128px}
+.hands button{flex:0 1 46px;min-width:0;padding:0 0 6px;border-radius:99px 99px 10px 10px;display:flex;align-items:flex-end;justify-content:center;background:var(--green-soft);border-color:var(--green);font-size:14px}
+.hands button.r{background:var(--yellow-soft);border-color:var(--yellow)}
+.hands button.fold{height:34px!important;background:var(--red-soft);border-color:var(--red)}
+.hands button:nth-child(6){margin-left:clamp(8px,3vw,28px)}
+.center{text-align:center}
+
+.steps{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.steps strong{font-family:var(--kai);font-size:21px;color:var(--green)}
+
+.quiz{max-width:620px;margin:14px auto 0;text-align:center}
+.quiz select{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:7px 10px;max-width:100%}
+.q{font-size:clamp(38px,10vw,62px);font-weight:900;margin:14px 0;font-variant-numeric:tabular-nums}
+.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.answers button{font-size:28px;min-height:66px}
+.answers .yes{background:var(--green-soft);border-color:var(--green)}
+.answers .no{background:var(--red-soft);border-color:var(--red)}
+.fb{min-height:3.4em;margin-top:10px;font-weight:700}
+.primary{background:var(--yellow-soft);border-color:var(--yellow)}
+ul{padding-left:1.2em;margin:10px 0}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>九九乘法口诀</h1>
+  <p>先看懂“几个几”，再找规律，最后背熟。一共只要记 <b>45 句</b>。</p>
+  <nav aria-label="页面导航"><a href="#table">口诀表</a><a href="#rules">找规律</a><a href="#order">怎么背</a><a href="#game">闯关</a><a href="#parents">给家长</a></nav>
+</header>
+
+<section id="table">
+  <h2>口诀表</h2>
+  <p class="muted">点任意一句，看看它是什么意思。黄色的是两个相同的数相乘。</p>
+  <div class="learn">
+    <div class="card board" aria-live="polite">
+      <div class="say" id="say"></div>
+      <div class="eq" id="eq"></div>
+      <div class="array" id="array" role="img"></div>
+      <p id="mean"></p>
+      <div class="btns">
+        <button id="swap">转一转</button>
+        <button id="speak">读给我听</button>
+        <button id="mark" aria-pressed="false">我会背了 ★</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="tools">
+        <button id="hide" aria-pressed="false">遮住得数，考考我</button>
+        <span id="count"></span>
+      </div>
+      <div class="stairs" id="stairs"></div>
+    </div>
+  </div>
+</section>
+
+<section id="rules">
+  <h2>找规律</h2>
+  <p class="muted">发现了规律，要背的东西就变少了。</p>
+  <div class="patterns">
+    <div class="card"><h3>换个位置，得数不变</h3><div class="ex">3×4 = 4×3 = 12</div><p>3排、每排4个，转过来就是4排、每排3个。所以“三四十二”一句能算两道题。</p></div>
+    <div class="card"><h3>下一句，多一个几</h3><div class="ex">三五十五 → 三六十八</div><div class="chain"><span>3</span><span>6</span><span>9</span><span>12</span><span>15</span><span>18</span><span>21</span><span>24</span><span>27</span></div><p>3的口诀每次加3。忘了哪一句，就从前一句往后加。</p></div>
+    <div class="card"><h3>1 和 2</h3><div class="ex">1×7=7　　2×7=7+7=14</div><p>1个几还是几。2个几，就是把这个数翻一倍。</p></div>
+    <div class="card"><h3>2、4、8 是翻倍一家</h3><div class="ex">2×6=12　4×6=24　8×6=48</div><p>4的得数是2的两倍，8的得数又是4的两倍。</p></div>
+    <div class="card"><h3>5 的尾巴</h3><div class="chain"><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30</span><span>35</span><span>40</span><span>45</span></div><p>个位总是 5 或 0，轮流出现。看钟表的分针就能练。</p></div>
+    <div class="card"><h3>6、7：拆成“5个”再加</h3><div class="ex">6×8 = 5×8 + 1×8 = 48<br>7×8 = 5×8 + 2×8 = 56</div><p>难的口诀，可以用学会的5的口诀搭桥。</p></div>
+    <div class="card"><h3>3 和 9 的数字和</h3><div class="ex">3×8=24，2+4=6<br>9×8=72，7+2=9</div><p>3的得数，各位数字加起来是3、6或9。9的得数，加起来总是9。可以用来检查对错。</p></div>
+    <div class="card"><h3>两个好记的“顺口数”</h3><div class="ex">12 = 3×4<br>56 = 7×8</div><p>连起来读是 1、2、3、4 和 5、6、7、8。</p></div>
+    <div class="card wide center">
+      <h3>手指算 9 的口诀</h3>
+      <p>伸出十个手指，算 9 乘几，就弯下从左数第几个。点一点试试。</p>
+      <div class="hands" id="hands"></div>
+      <div class="ex" id="handText" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="order">
+  <h2>按这个顺序背</h2>
+  <p class="muted">从容易的开始。前一关打乱顺序也答得出，再进下一关。</p>
+  <ol class="steps">
+    <li><strong>第一关</strong><div>1、2、5 的口诀。数一数、两个两个数、五个五个数。</div></li>
+    <li><strong>第二关</strong><div>3、4 的口诀。每次加3；4就是2再翻倍。</div></li>
+    <li><strong>第三关</strong><div>9 的口诀。用手指法，再看得数：十位每次多1，个位每次少1。</div></li>
+    <li><strong>第四关</strong><div>6、7、8 的口诀。大部分前面已经背过，只剩几句新的。</div></li>
+    <li><strong>最后攻关</strong><div>容易混的几句：六七四十二、六八四十八、七七四十九、七八五十六、八八六十四。</div></li>
+  </ol>
+</section>
+
+<section id="game">
+  <h2>闯关练习</h2>
+  <p class="muted">每关10题。答错的题过一会儿会再考一次。</p>
+  <div class="card quiz">
+    <label for="range">练哪些：</label>
+    <select id="range">
+      <option value="125">第一关：1、2、5</option><option value="34">第二关：3、4</option><option value="9">第三关：9</option><option value="678">第四关：6、7、8</option>
+      <option value="all" selected>全部口诀</option><option value="hard">易混难题</option>
+    </select>
+    <p class="muted" id="progress"></p>
+    <div class="q" id="q" aria-live="polite"></div>
+    <div class="answers" id="answers"></div>
+    <div class="fb" id="fb" aria-live="polite"></div>
+    <div class="btns"><button class="primary" id="next">下一题</button><button id="restart">重新开始</button></div>
+  </div>
+</section>
+
+<section id="parents">
+  <h2>给家长的小提示</h2>
+  <div class="card">
+    <ul>
+      <li>每次 5–10 分钟，每天一次，比一次背很久更有效。</li>
+      <li>先用豆子、积木摆出“几个几”，孩子说得出意思再背。</li>
+      <li>顺着背熟后，要打乱问、倒着问（“二十四是哪两个数相乘？”）。</li>
+      <li>答错时先让孩子从会的那一句往后推，再告诉答案。</li>
+    </ul>
+  </div>
+</section>
+</div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const C='零一二三四五六七八九';
+function koujue(a,b){
+  if(a>b)[a,b]=[b,a];
+  const p=a*b,t=Math.floor(p/10),u=p%10;
+  const r=p<10?'得'+C[p]:p===10?'一十':(t===1?'':C[t])+'十'+(u?C[u]:'');
+  return C[a]+C[b]+r;
+}
+const store={get(){try{return JSON.parse(localStorage.getItem('kj-done'))||[]}catch(e){return[]}},set(v){try{localStorage.setItem('kj-done',JSON.stringify(v))}catch(e){}}};
+const done=new Set(store.get());
+
+/* 口诀表与讲解板 */
+let a=3,b=4;
+const key=()=>Math.min(a,b)+'x'+Math.max(a,b);
+const cells={};
+for(let y=1;y<=9;y++){
+  const row=document.createElement('div');row.className='row';
+  for(let x=1;x<=y;x++){
+    const c=document.createElement('button');
+    c.className='cell'+(x===y?' sq':'');
+    c.setAttribute('aria-label',x+'乘'+y);
+    const s=koujue(x,y);
+    c.innerHTML=`<small>${x}×${y}</small><b class="ans">${x*y}</b><span class="kj">${s.slice(0,2)}<span class="ans">${s.slice(2)}</span></span>`;
+    c.onclick=()=>{a=x;b=y;show()};
+    cells[x+'x'+y]=c;row.append(c);
+  }
+  $('#stairs').append(row);
+}
+function show(){
+  $('#say').textContent=koujue(a,b);
+  $('#eq').textContent=`${a} × ${b} = ${a*b}`;
+  const g=$('#array');g.replaceChildren();
+  g.style.gridTemplateColumns=`repeat(${b},var(--d))`;
+  for(let r=0;r<a;r++)for(let k=0;k<b;k++){const d=document.createElement('i');if(r%2)d.className='alt';g.append(d)}
+  g.setAttribute('aria-label',`${a}排圆点，每排${b}个，一共${a*b}个`);
+  $('#mean').textContent=`${a}排，每排${b}个。${Array(a).fill(b).join('+')}${a>1?' = '+a*b:''}`;
+  $('#swap').disabled=a===b;
+  $('#mark').setAttribute('aria-pressed',done.has(key()));
+  for(const k in cells){cells[k].classList.toggle('on',k===key());cells[k].classList.toggle('done',done.has(k))}
+  $('#count').textContent=`会背 ${done.size} / 45 句`;
+}
+$('#swap').onclick=()=>{[a,b]=[b,a];show()};
+$('#mark').onclick=()=>{done.has(key())?done.delete(key()):done.add(key());store.set([...done]);show()};
+$('#hide').onclick=e=>{const on=$('#stairs').classList.toggle('hide');e.currentTarget.setAttribute('aria-pressed',on)};
+if('speechSynthesis'in window){
+  $('#speak').onclick=()=>{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(koujue(a,b));u.lang='zh-CN';u.rate=.75;speechSynthesis.speak(u)};
+}else $('#speak').hidden=true;
+show();
+
+/* 手指法 */
+const hs=[62,84,100,90,52,52,90,100,84,62];
+const fingers=hs.map((h,i)=>{
+  const f=document.createElement('button');f.style.height=(h+14)+'px';f.textContent=i+1;
+  f.setAttribute('aria-label','第'+(i+1)+'个手指');
+  f.onclick=()=>fold(i+1);$('#hands').append(f);return f;
+});
+function fold(n){
+  fingers.forEach((f,i)=>{f.classList.toggle('fold',i===n-1);f.classList.toggle('r',i>n-1);f.setAttribute('aria-pressed',i===n-1)});
+  $('#handText').textContent=n===10?'口诀只到九九，点前面的手指试试':`9×${n}：左边 ${n-1} 根是十位，右边 ${10-n} 根是个位，得 ${9*n}`;
+}
+fold(3);
+
+/* 闯关 */
+const shuffle=v=>{for(let i=v.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[v[i],v[j]]=[v[j],v[i]]}return v};
+const hard=[[6,7],[6,8],[7,7],[7,8],[8,8],[4,7],[6,6],[7,9],[8,9],[6,9]];
+function pool(v){
+  if(v==='hard')return hard.slice();
+  const out=[];
+  for(let x=1;x<=9;x++)for(let y=x;y<=9;y++)
+    if(v==='all'||[...v].some(n=>+n===x||+n===y))out.push([x,y]);
+  return out;
+}
+let queue=[],total=10,asked=0,right=0,cur;
+function start(){
+  queue=shuffle(pool($('#range').value)).slice(0,10);total=queue.length;asked=0;right=0;ask();
+}
+function ask(){
+  $('#next').hidden=true;$('#fb').textContent='';
+  const box=$('#answers');box.replaceChildren();
+  if(!queue.length){
+    $('#progress').textContent='本关完成';
+    $('#q').textContent='★'.repeat(right===asked?3:right>=asked*.7?2:1);
+    $('#fb').textContent=`答了 ${asked} 次，对了 ${right} 次。`;
+    $('#next').textContent='再来一关';$('#next').hidden=false;cur=null;return;
+  }
+  cur=queue.shift();asked++;
+  let [x,y]=cur;if(Math.random()<.5)[x,y]=[y,x];
+  const p=x*y,blank=Math.random()<.25;
+  const ans=blank?y:p;
+  $('#progress').textContent=`本关 ${total} 题，还剩 ${queue.length+1} 题`;
+  $('#q').textContent=blank?`${x} × ？ = ${p}`:`${x} × ${y} = ？`;
+  const near=shuffle(blank?[y-2,y-1,y+1,y+2,y+3].filter(n=>n>0&&n<10):[...new Set([p-x,p+x,p-y,p+y,p+1,p-1,p+10,p-10])].filter(n=>n>0&&n<=81&&n!==p)).slice(0,3);
+  for(let n=1;near.length<3;n++)if(n!==ans&&!near.includes(n))near.push(n);
+  shuffle([ans,...near]).forEach(v=>{
+    const btn=document.createElement('button');btn.textContent=v;
+    btn.onclick=()=>{
+      const ok=v===ans;
+      if(ok){right++;btn.className='yes';$('#fb').textContent=`答对了！${koujue(x,y)}。`}
+      else{btn.className='no';queue.splice(Math.min(2,queue.length),0,cur);
+        $('#fb').textContent=`再记一次：${koujue(x,y)}，${x} × ${y} = ${p}。这题等下再考。`}
+      [...box.children].forEach(c=>{c.disabled=true;if(+c.textContent===ans)c.className='yes'});
+      $('#next').textContent=queue.length?'下一题':'看成绩';$('#next').hidden=false;
+    };
+    box.append(btn);
+  });
+}
+$('#next').onclick=()=>cur?ask():start();
+$('#restart').onclick=start;
+$('#range').onchange=start;
+start();
+})();
+</script>
+</body>
+</html>
