@@ -1,48 +1,221 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10131b">
-  <title>节拍器 · 吉他练习</title>
-  <style>
-    :root{color-scheme:dark;--bg:#10131b;--panel:#191e29;--muted:#9aa5b5;--text:#f5f7fb;--lime:#c7f36b;--line:#303847;--orange:#ff9a62}
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0,#20283a 0,var(--bg) 55%);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;place-items:center;padding:24px}
-    button,input,select{font:inherit}button,select{color:var(--text)}.app{width:min(100%,520px)}header{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:14px;background:var(--lime);color:#18200c;display:grid;place-items:center;font-size:22px;font-weight:900}.eyebrow{color:var(--muted);font-size:12px;letter-spacing:.14em;text-transform:uppercase}.title{font-size:19px;font-weight:700}.offline{font-size:12px;color:#b7c394;border:1px solid #414c34;border-radius:99px;padding:5px 10px}
-    .card{background:linear-gradient(155deg,#1c2230,#171b25);border:1px solid #2c3442;border-radius:26px;padding:clamp(22px,6vw,34px);box-shadow:0 24px 70px #0005}.tempo{text-align:center}.tempo-label{font-size:13px;color:var(--muted);letter-spacing:.08em}.bpm{display:flex;align-items:baseline;justify-content:center;gap:10px;margin:2px 0 10px}.bpm output{font-size:clamp(78px,20vw,112px);font-weight:750;letter-spacing:-.07em;line-height:1.1;font-variant-numeric:tabular-nums}.bpm span{color:var(--muted);font-size:15px}.range{width:100%;accent-color:var(--lime);cursor:pointer}.range-labels{display:flex;justify-content:space-between;color:#778294;font-size:12px;margin-top:3px}.controls{display:flex;gap:10px;justify-content:center;margin:22px 0 24px}.btn{border:1px solid var(--line);background:#242b38;border-radius:14px;padding:10px 17px;cursor:pointer;transition:transform .15s,background .15s}.btn:hover{background:#303949}.btn:active{transform:scale(.97)}.btn.primary{background:var(--lime);color:#1b230f;border-color:var(--lime);font-size:18px;font-weight:750;min-width:156px;padding:13px 22px}.btn.primary:hover{background:#d6ff83}.settings{display:grid;grid-template-columns:1fr 1fr;gap:14px}.setting{background:#131720;border:1px solid #29303c;border-radius:16px;padding:14px}.setting label,.setting-title{display:block;font-size:13px;color:var(--muted);margin-bottom:9px}.setting select{width:100%;background:#202633;border:1px solid #384151;border-radius:10px;padding:9px 10px;outline:none}.volume-row{display:flex;align-items:center;gap:9px}.volume-row input{width:100%;accent-color:var(--lime)}.volume-value{min-width:35px;text-align:right;color:#dce4ed;font-size:13px}.accent-toggle{display:flex;align-items:center;justify-content:space-between;gap:8px}.toggle{appearance:none;width:42px;height:24px;border-radius:99px;background:#414958;position:relative;cursor:pointer;transition:.2s}.toggle:before{content:"";position:absolute;width:18px;height:18px;left:3px;top:3px;border-radius:50%;background:white;transition:.2s}.toggle:checked{background:#91b94a}.toggle:checked:before{transform:translateX(18px)}.beat-area{padding-top:24px}.beat-head{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-bottom:13px}.beats{display:flex;justify-content:center;gap:clamp(12px,5vw,24px);min-height:48px}.beat{width:38px;height:38px;border-radius:50%;background:#323a49;box-shadow:inset 0 0 0 1px #444e60;transition:transform .08s,background .08s,box-shadow .08s}.beat.active{background:var(--lime);transform:scale(1.22);box-shadow:0 0 24px #c7f36b77}.beat.active.accent{background:var(--orange);box-shadow:0 0 25px #ff9a6277}.hint{text-align:center;color:#788394;font-size:12px;margin:18px 0 0}.key{border:1px solid #414958;border-radius:5px;padding:1px 5px;color:#bbc4d1;font-size:11px}
-    @media(max-width:390px){body{padding:14px}.card{padding:22px 18px}.controls{gap:7px}.btn{padding:9px 12px}.btn.primary{min-width:132px}.settings{gap:9px}.setting{padding:12px}}
-  </style>
-</head>
-<body>
-  <main class="app">
-    <header><div class="brand"><div class="logo">♩</div><div><div class="eyebrow">GUITAR PRACTICE</div><div class="title">节拍器</div></div></div><span class="offline">离线可用</span></header>
-    <section class="card" aria-label="节拍器控制">
-      <div class="tempo"><div class="tempo-label">每分钟拍数</div><div class="bpm"><output id="bpmValue">90</output><span>BPM</span></div><input class="range" id="bpmRange" type="range" min="30" max="240" value="90" aria-label="调整速度"><div class="range-labels"><span>30</span><span>240</span></div></div>
-      <div class="controls"><button class="btn" id="tapBtn" type="button">敲击测速</button><button class="btn primary" id="toggleBtn" type="button">▶ 开始</button><button class="btn" id="resetBtn" type="button" aria-label="重置速度">重置</button></div>
-      <div class="settings">
-        <div class="setting"><label for="meter">拍号</label><select id="meter"><option value="2">2/4</option><option value="3">3/4</option><option value="4" selected>4/4</option><option value="5">5/4</option><option value="6">6/8</option></select></div>
-        <div class="setting"><div class="setting-title">强拍强调</div><div class="accent-toggle"><span>第 1 拍更突出</span><input class="toggle" id="accent" type="checkbox" checked aria-label="强调第一拍"></div></div>
-        <div class="setting"><label for="volume">音量</label><div class="volume-row"><span aria-hidden="true">♪</span><input id="volume" type="range" min="0" max="100" value="65" aria-label="音量"><span class="volume-value" id="volumeValue">65%</span></div></div>
-        <div class="setting"><div class="setting-title">当前拍号</div><div id="meterLabel">4 拍一小节</div></div>
-      </div>
-      <div class="beat-area"><div class="beat-head"><span>节拍指示</span><span id="beatCount">准备开始</span></div><div class="beats" id="beats" aria-live="polite"></div></div>
-      <p class="hint">按 <span class="key">空格</span> 开始 / 停止 · 调低音量可静音练习</p>
-    </section>
-  </main>
-  <script>
-    (()=>{
-      const bpmRange=document.querySelector('#bpmRange'),bpmValue=document.querySelector('#bpmValue'),toggleBtn=document.querySelector('#toggleBtn'),meter=document.querySelector('#meter'),beats=document.querySelector('#beats'),beatCount=document.querySelector('#beatCount'),volume=document.querySelector('#volume'),volumeValue=document.querySelector('#volumeValue'),meterLabel=document.querySelector('#meterLabel'),accent=document.querySelector('#accent');
-      let audio=null,running=false,nextTime=0,beat=0,timer=null,visualTimer=null,tapTimes=[];const lookahead=25,scheduleAhead=.12;
-      function count(){return Number(meter.value)}
-      function renderBeats(){beats.replaceChildren(...Array.from({length:count()},(_,i)=>{const dot=document.createElement('span');dot.className='beat'+(i===0?' accent':'');dot.setAttribute('aria-label',`第 ${i+1} 拍`);return dot}));meterLabel.textContent=`${count()} 拍一小节`;beat=0;beatCount.textContent='准备开始'}
-      function flash(index){const dots=beats.children;for(const dot of dots)dot.classList.remove('active');const dot=dots[index];if(dot){dot.classList.add('active');setTimeout(()=>dot.classList.remove('active'),130)}beatCount.textContent=`第 ${index+1} 拍 / ${count()}`}
-      function click(time,index){if(!audio||Number(volume.value)===0)return;const osc=audio.createOscillator(),gain=audio.createGain(),strong=index===0&&accent.checked;osc.type='sine';osc.frequency.value=strong?1320:880;gain.gain.setValueAtTime(0.0001,time);gain.gain.exponentialRampToValueAtTime(Number(volume.value)/100*(strong?.34:.22),time+.003);gain.gain.exponentialRampToValueAtTime(.0001,time+.055);osc.connect(gain).connect(audio.destination);osc.start(time);osc.stop(time+.06)}
-      function scheduler(){while(nextTime<audio.currentTime+scheduleAhead){const current=beat;click(nextTime,current);const delay=Math.max(0,(nextTime-audio.currentTime)*1000);visualTimer=setTimeout(()=>flash(current),delay);nextTime+=60/Number(bpmRange.value);beat=(beat+1)%count()}}
-      async function start(){audio??=new(window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')await audio.resume();running=true;beat=0;nextTime=audio.currentTime+.05;toggleBtn.textContent='■ 停止';toggleBtn.setAttribute('aria-label','停止节拍器');scheduler();timer=setInterval(scheduler,lookahead)}
-      function stop(){running=false;clearInterval(timer);clearTimeout(visualTimer);toggleBtn.textContent='▶ 开始';toggleBtn.setAttribute('aria-label','开始节拍器');beat=0;for(const dot of beats.children)dot.classList.remove('active');beatCount.textContent='已停止'}
-      bpmRange.addEventListener('input',()=>bpmValue.value=bpmRange.value);toggleBtn.addEventListener('click',()=>running?stop():start());document.querySelector('#resetBtn').addEventListener('click',()=>{bpmRange.value=90;bpmValue.value=90});meter.addEventListener('change',renderBeats);volume.addEventListener('input',()=>volumeValue.textContent=`${volume.value}%`);
-      document.querySelector('#tapBtn').addEventListener('click',()=>{const now=performance.now();tapTimes=tapTimes.filter(time=>now-time<2500);tapTimes.push(now);if(tapTimes.length>1){const intervals=tapTimes.slice(1).map((time,i)=>time-tapTimes[i]);const estimate=Math.round(60000/(intervals.reduce((a,b)=>a+b,0)/intervals.length));bpmRange.value=Math.max(30,Math.min(240,estimate));bpmValue.value=bpmRange.value}if(tapTimes.length>8)tapTimes.shift()});document.addEventListener('keydown',event=>{if(event.code==='Space'&&!['INPUT','SELECT','BUTTON'].includes(document.activeElement.tagName)){event.preventDefault();running?stop():start()}});renderBeats();
-    })();
-  </script>
-</body>
-</html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}</style>
+<title>吉他节拍器</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="练吉他用的网页节拍器。可调速度、拍号、每拍细分、重音和静音、音量，支持点按测速和键盘快捷键。Metronome with tap tempo.">
+<style>
+/* 布局：单列。拍子灯 → 大号速度 → 开始键 → 设置 */
+:root{--bg:#12100e;--card:#1d1916;--panel:#262019;--fg:#f4efe8;--muted:#a39a90;--line:#3a322a;--accent:#f0b25a;--on:#241a0c;--hit:#ffe0ad;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:420px;margin:16px auto;padding:20px 16px;display:flex;flex-direction:column;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:24px;transition:box-shadow .15s,border-color .15s}
+main.pulse{border-color:var(--accent);box-shadow:inset 0 0 40px -8px rgba(240,178,90,.3);transition:none}
+main.pulse.strong{border-color:var(--hit);box-shadow:inset 0 0 80px -6px rgba(240,178,90,.6),0 0 30px -4px rgba(240,178,90,.6);transition:none}
+@media (prefers-reduced-motion:reduce){main.pulse,main.pulse.strong{box-shadow:none}}
+.presets{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.presets button{color:var(--muted);border-radius:99px;padding:0;min-height:36px}
+.presets button.on{color:var(--accent);border-color:var(--accent)}
+h1{font-size:16px;margin:0;color:var(--muted);font-weight:600;letter-spacing:.08em;text-align:center}
+button,select{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;cursor:pointer;touch-action:manipulation}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#beats{display:flex;gap:6px}
+.beat{flex:1;min-width:0;height:72px;padding:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;font-variant-numeric:tabular-nums;color:var(--muted)}
+.beat i{width:60%;height:14px;border-radius:3px;background:var(--line)}
+.beat[data-level="2"] i{height:34px;background:var(--accent)}
+.beat[data-level="1"] i{background:var(--muted)}
+.beat.now{border-color:var(--hit);box-shadow:0 0 0 2px var(--hit);color:var(--fg)}
+.beat.now i{background:var(--hit)}
+.tempo{text-align:center}
+#bpm{font-size:104px;line-height:1;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.unit{color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+input[type=range]{width:100%;accent-color:var(--accent);min-height:32px}
+.main{display:grid;grid-template-columns:2fr 1fr;gap:8px}
+.main button{min-height:64px;font-size:20px;font-weight:600}
+#play{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.set{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:flex;flex-direction:column;gap:4px;color:var(--muted);min-width:0}
+select{width:100%;padding:0 8px}
+.full{grid-column:1/-1}
+p{margin:0;color:var(--muted);font-size:13px;text-align:center}
+</style>
+<main>
+  <h1>吉他节拍器</h1>
+  <div id="beats" aria-label="拍子，点击切换重音、普通、静音"></div>
+  <div class="tempo">
+    <div id="bpm">80</div>
+    <div class="unit">BPM · <span id="term"></span></div>
+  </div>
+  <input type="range" id="slider" min="30" max="260" value="80" aria-label="速度">
+  <div class="steps">
+    <button data-d="-5">−5</button><button data-d="-1">−1</button><button data-d="1">+1</button><button data-d="5">+5</button>
+  </div>
+  <div class="presets" aria-label="常用速度">
+    <button data-bpm="60">60</button><button data-bpm="80">80</button><button data-bpm="100">100</button><button data-bpm="120">120</button><button data-bpm="160">160</button>
+  </div>
+  <div class="main">
+    <button id="play">开始</button>
+    <button id="tap">点按测速</button>
+  </div>
+  <div class="set">
+    <label>拍号
+      <select id="sig">
+        <option value="2">2/4</option><option value="3">3/4</option><option value="4" selected>4/4</option>
+        <option value="5">5/4</option><option value="6">6/8</option><option value="7">7/8</option>
+      </select>
+    </label>
+    <label>每拍细分
+      <select id="sub">
+        <option value="1">不细分</option><option value="2">一拍两下</option><option value="3">三连音</option><option value="4">一拍四下</option>
+      </select>
+    </label>
+    <label class="full">音量<input type="range" id="vol" min="0" max="100" value="70"></label>
+  </div>
+  <p>点上方的拍子格可切换：重音 → 普通 → 静音<br>键盘：空格开始或停止，方向键调速，T 点按测速</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const KEY='metronome-v1';
+const s={bpm:80,sig:4,sub:1,vol:70,levels:[2,1,1,1]};
+try{Object.assign(s,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
+const defaults=n=>Array.from({length:n},(_,i)=>i===0||(n===6&&i===3)?2:1);
+if(!Array.isArray(s.levels)||s.levels.length!==s.sig)s.levels=defaults(s.sig);
+
+let ctx,master,run,timer,playing=false,nextTime=0,beat=0,part=0,cur=1,queue=[],lock;
+
+function setBpm(v){
+  s.bpm=Math.min(260,Math.max(30,Math.round(v)));
+  $('bpm').textContent=s.bpm;$('slider').value=s.bpm;
+  const t=[[60,'Largo 广板'],[76,'Adagio 柔板'],[108,'Andante 行板'],[120,'Moderato 中板'],[156,'Allegro 快板'],[200,'Vivace 活板'],[999,'Presto 急板']];
+  $('term').textContent=t.find(x=>s.bpm<x[0])[1];
+  document.querySelectorAll('[data-bpm]').forEach(b=>b.classList.toggle('on',+b.dataset.bpm===s.bpm));
+  save();
+}
+function drawBeats(){
+  const names=['静音','普通','重音'];
+  $('beats').replaceChildren(...s.levels.map((lv,i)=>{
+    const b=document.createElement('button');
+    b.className='beat';b.dataset.level=lv;
+    b.setAttribute('aria-label',`第${i+1}拍，${names[lv]}`);
+    b.append(document.createElement('i'),String(i+1));
+    b.onclick=()=>{s.levels[i]=(s.levels[i]+2)%3;b.dataset.level=s.levels[i];b.setAttribute('aria-label',`第${i+1}拍，${names[s.levels[i]]}`);save()};
+    return b;
+  }));
+}
+function click(time,freq,gain){
+  const o=ctx.createOscillator(),g=ctx.createGain();
+  o.type='triangle';o.frequency.value=freq;
+  g.gain.setValueAtTime(0,time);
+  g.gain.linearRampToValueAtTime(gain,time+.001);
+  g.gain.exponentialRampToValueAtTime(.001,time+.06);
+  o.connect(g).connect(run);o.start(time);o.stop(time+.07);
+}
+// 用音频时钟提前排程，节奏不受页面卡顿影响
+function schedule(){
+  while(nextTime<ctx.currentTime+.15){
+    const lv=s.levels[beat%s.sig];
+    if(part===0)cur=s.sub;
+    if(part===0){
+      queue.push({time:nextTime,beat:beat%s.sig});
+      if(lv)click(nextTime,lv===2?1760:1175,lv===2?1:.7);
+    }else if(lv)click(nextTime,880,.3);
+    nextTime+=60/s.bpm/cur;
+    if(++part>=cur){part=0;beat=(beat+1)%s.sig}
+  }
+}
+let flashId;
+function flash(i){
+  const lv=s.levels[i],m=document.querySelector('main');
+  if(!lv)return;
+  clearTimeout(flashId);
+  m.classList.add('pulse');m.classList.toggle('strong',lv===2);
+  flashId=setTimeout(()=>m.classList.remove('pulse','strong'),110);
+}
+function light(i){[...$('beats').children].forEach((b,k)=>b.classList.toggle('now',k===i))}
+function draw(){
+  if(!playing)return;
+  const now=ctx.currentTime-(ctx.outputLatency||0);
+  while(queue.length&&queue[0].time<=now){const b=queue.shift().beat;light(b);flash(b)}
+  requestAnimationFrame(draw);
+}
+// 用 Worker 计时，切到别的标签页也不容易断拍
+function ticker(){
+  try{
+    const w=new Worker(URL.createObjectURL(new Blob(['setInterval(()=>postMessage(0),25)'],{type:'text/javascript'})));
+    w.onmessage=schedule;
+    w.onerror=()=>{const id=setInterval(schedule,25);timer=()=>clearInterval(id)};
+    return ()=>w.terminate();
+  }catch(e){const id=setInterval(schedule,25);return ()=>clearInterval(id)}
+}
+const volume=()=>(s.vol/100)**2*1.4;
+async function start(){
+  playing=true;
+  try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+  if(!ctx){
+    ctx=new (window.AudioContext||window.webkitAudioContext)();
+    master=ctx.createGain();master.connect(ctx.destination);
+  }
+  master.gain.value=volume();
+  $('play').textContent='停止';
+  await ctx.resume();
+  if(!playing)return;
+  if(timer)timer();
+  if(run)run.disconnect();
+  run=ctx.createGain();run.connect(master);
+  beat=part=0;queue=[];nextTime=ctx.currentTime+.08;
+  timer=ticker();schedule();requestAnimationFrame(draw);
+  keepAwake();
+}
+async function keepAwake(){
+  try{
+    const l=await navigator.wakeLock.request('screen');
+    if(!playing){l.release().catch(()=>{});return}
+    if(lock)lock.release().catch(()=>{});
+    lock=l;
+  }catch(e){}
+}
+document.addEventListener('visibilitychange',()=>{
+  if(document.visibilityState==='visible'&&playing){ctx.resume();keepAwake()}
+});
+function stop(){
+  playing=false;
+  if(timer){timer();timer=null}
+  if(run){run.disconnect();run=null}
+  queue=[];light(-1);$('play').textContent='开始';
+  if(lock){lock.release().catch(()=>{});lock=null}
+}
+const toggle=()=>playing?stop():start();
+
+let taps=[];
+function tap(){
+  const t=performance.now();
+  if(taps.length&&t-taps[taps.length-1]>2200)taps=[];
+  taps.push(t);if(taps.length>5)taps.shift();
+  if(taps.length>1)setBpm(60000*(taps.length-1)/(t-taps[0]));
+}
+
+$('play').onclick=toggle;
+document.querySelectorAll('[data-bpm]').forEach(b=>b.onclick=()=>setBpm(+b.dataset.bpm));
+$('tap').onclick=tap;
+$('slider').oninput=e=>setBpm(+e.target.value);
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>setBpm(s.bpm+ +b.dataset.d));
+$('sig').onchange=e=>{s.sig=+e.target.value;s.levels=defaults(s.sig);beat=part=0;queue=[];drawBeats();save()};
+$('sub').onchange=e=>{s.sub=+e.target.value;save()};
+$('vol').oninput=e=>{s.vol=+e.target.value;if(master)master.gain.value=volume();save()};
+addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey||e.target.tagName==='SELECT')return;
+  if(e.code==='Space'){e.preventDefault();if(!e.repeat)toggle();return}
+  if(e.code==='KeyT'){if(!e.repeat)tap();return}
+  if(e.target.type==='range')return;
+  const d={ArrowUp:1,ArrowRight:1,ArrowDown:-1,ArrowLeft:-1}[e.key];
+  if(d){e.preventDefault();setBpm(s.bpm+d*(e.shiftKey?5:1))}
+});
+addEventListener('keyup',e=>{if(e.code==='Space'&&e.target.tagName!=='SELECT')e.preventDefault()});
+
+$('sig').value=s.sig;$('sub').value=s.sub;$('vol').value=s.vol;
+drawBeats();setBpm(s.bpm);
+</script>
