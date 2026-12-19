@@ -26,1500 +26,1541 @@ BenHolly2_1.35 (起始索引: 356, 文件数量: 55)
 
 peiqi3_1.38x (起始索引: 417, 文件数量: 24)
 
-peiqi4_1.38x (起始索引: 441, 文件数量: 39)
+daoqi2_1.38x (起始索引: 441, 文件数量: 52)
 
-daoqi2_1.38x (起始索引: 480, 文件数量: 52)
+Bluey3_1.38x (起始索引: 493, 文件数量: 50)
 
-Bluey3_1.38x (起始索引: 532, 文件数量: 50)
+小猪梅西续集合并 (起始索引: 543, 文件数量: 6)
+  543. 07Volume Four.mp3
+  544. 08Volume One.mp3
+  545. 09Volume Two.mp3
+  546. 10Volume Three.mp3
+  547. 11Volume Five.mp3
+  548. 12Volume Six.mp3
 
-小猪梅西续集合并 (起始索引: 582, 文件数量: 6)
-  582. 07Volume Four.mp3
-  583. 08Volume One.mp3
-  584. 09Volume Two.mp3
-  585. 10Volume Three.mp3
-  586. 11Volume Five.mp3
-  587. 12Volume Six.mp3
+卡梅拉 (起始索引: 549, 文件数量: 12)
+  549. 01 I want to see the Sea.mp3
+  550. 02 I want to have a star.mp3
+  551. 03 I want to have a little brother.mp3
+  552. 04 I'll get the sun back.mp3
+  553. 05 I love the black kitty.mp3
+  554. 06 I can beat the monster.mp3
+  555. 07 I'll find langlang.mp3
+  556. 08 I don't like to be eaten.mp3
+  557. 09 I like her very much.mp3
+  558. 10 I must rescue beriot.mp3
+  559. 11 I am not a coward.mp3
+  560. 12 I love the saucepan.mp3
 
-卡梅拉 (起始索引: 588, 文件数量: 12)
-  588. 01 I want to see the Sea.mp3
-  589. 02 I want to have a star.mp3
-  590. 03 I want to have a little brother.mp3
-  591. 04 I'll get the sun back.mp3
-  592. 05 I love the black kitty.mp3
-  593. 06 I can beat the monster.mp3
-  594. 07 I'll find langlang.mp3
-  595. 08 I don't like to be eaten.mp3
-  596. 09 I like her very much.mp3
-  597. 10 I must rescue beriot.mp3
-  598. 11 I am not a coward.mp3
-  599. 12 I love the saucepan.mp3
+西语佩奇第一季 (起始索引: 561, 文件数量: 52)
+  561. Peppa Pig con subtítulos 1x01 Charcos De Barro.mp3
+  562. Peppa Pig con subtítulos 1x02 El Señor Dinosaurio Se ha Perdido.mp3
+  563. Peppa Pig con subtítulos 1x03 La Mejor Amiga.mp3
+  564. Peppa Pig con subtítulos 1x04 El Loro Polly.mp3
+  565. Peppa Pig con subtítulos 1x05 El Escondite.mp3
+  566. Peppa Pig con subtítulos 1x06 La Guardería.mp3
+  567. Peppa Pig con subtítulos 1x07 El Trabajo De Mamá Pig.mp3
+  568. Peppa Pig con subtítulos 1x08 El Cerdito De En medio.mp3
+  569. Peppa Pig con subtítulos 1x09 Papá Pierde Las Gafas.mp3
+  570. Peppa Pig con subtítulos 1x10 Sembrando En El Huerto.mp3
+  571. Peppa Pig con subtítulos 1x11 Hipo.mp3
+  572. Peppa Pig con subtítulos 1x12 Bicicletas.mp3
+  573. Peppa Pig con subtítulos 1x13 Secretos.mp3
+  574. Peppa Pig con subtítulos 1x14 Volando Una Cometa.mp3
+  575. Peppa Pig con subtítulos 1x15 Picnic.mp3
+  576. Peppa Pig con subtítulos 1x16 Instrumentos Musicales.mp3
+  577. Peppa Pig con subtítulos 1x17 Ranas Y Gusanos Y Mariposas.mp3
+  578. Peppa Pig con subtítulos 1x18 Disfraces.mp3
+  579. Peppa Pig con subtítulos 1x19 Zapatos Nuevos.mp3
+  580. Peppa Pig con subtítulos 1x20 La Fiesta Del Colegio.mp3
+  581. Peppa Pig con subtítulos 1x21 El Cumpleaos De Mama Pig.mp3
+  582. Peppa Pig con subtítulos 1x22 El Hada De Los Dientes.mp3
+  583. Peppa Pig con subtítulos 1x23 El Coche Nuevo.mp3
+  584. Peppa Pig con subtítulos 1x24 En Busca Del Tesoro.mp3
+  585. Peppa Pig con subtítulos 1x25 No Muy Bien.mp3
+  586. Peppa Pig con subtítulos 1x26 Nieve.mp3
+  587. Peppa Pig con subtítulos 1x27 El Castillo Del Viento.mp3
+  588. Peppa Pig con subtítulos 1x28 Mi Prima Cloe.mp3
+  589. Peppa Pig con subtítulos 1x29 Tortitas.mp3
+  590. Peppa Pig con subtítulos 1x30 Canguros.mp3
+  591. Peppa Pig con subtítulos 1x31 Clase De Ballet.mp3
+  592. Peppa Pig con subtítulos 1x32 La Tormenta.mp3
+  593. Peppa Pig con subtítulos 1x33 Lavando El Coche.mp3
+  594. Peppa Pig con subtítulos 1x34 La Comida.mp3
+  595. Peppa Pig con subtítulos 1x35 De Acampada.mp3
+  596. Peppa Pig con subtítulos 1x36 La Princesa Con Sueño.mp3
+  597. Peppa Pig con subtítulos 1x37 La Casa Del Árbol.mp3
+  598. Peppa Pig con subtítulos 1x38 La Fiesta De Disfraces.mp3
+  599. Peppa Pig con subtítulos 1x39 El Museo.mp3
+  600. Peppa Pig con subtítulos 1x40 Un Dia Muy Caluroso.mp3
+  601. Peppa Pig con subtítulos 1x41 El Guinol De Cloe.mp3
+  602. Peppa Pig con subtítulos 1x42 Papá Se Pone En Forma.mp3
+  603. Peppa Pig con subtítulos 1x43 Ordenando La Habitación.mp3
+  604. Peppa Pig con subtítulos 1x44 En Los Columpios.mp3
+  605. Peppa Pig con subtítulos 1x45 Bricolaje Con Papá.mp3
+  606. Peppa Pig con subtítulos 1x46 En La Playa.mp3
+  607. Peppa Pig con subtítulos 1x47 La Señora Patas Flacas.mp3
+  608. Peppa Pig con subtítulos 1x48 El Barco Del Abuelo.mp3
+  609. Peppa Pig con subtítulos 1x49 Nos Vamos A La Compra.mp3
+  610. Peppa Pig con subtítulos 1x50 Mi Fiesta de Cumpleaños.mp3
+  611. Peppa Pig con subtítulos 1x51 La Cámara De Video De Papá.mp3
+  612. Peppa Pig con subtítulos 1x52 Teatro En La Guarderia.mp3
 
-西语佩奇第一季 (起始索引: 600, 文件数量: 52)
-  600. Peppa Pig con subtítulos 1x01 Charcos De Barro.mp3
-  601. Peppa Pig con subtítulos 1x02 El Señor Dinosaurio Se ha Perdido.mp3
-  602. Peppa Pig con subtítulos 1x03 La Mejor Amiga.mp3
-  603. Peppa Pig con subtítulos 1x04 El Loro Polly.mp3
-  604. Peppa Pig con subtítulos 1x05 El Escondite.mp3
-  605. Peppa Pig con subtítulos 1x06 La Guardería.mp3
-  606. Peppa Pig con subtítulos 1x07 El Trabajo De Mamá Pig.mp3
-  607. Peppa Pig con subtítulos 1x08 El Cerdito De En medio.mp3
-  608. Peppa Pig con subtítulos 1x09 Papá Pierde Las Gafas.mp3
-  609. Peppa Pig con subtítulos 1x10 Sembrando En El Huerto.mp3
-  610. Peppa Pig con subtítulos 1x11 Hipo.mp3
-  611. Peppa Pig con subtítulos 1x12 Bicicletas.mp3
-  612. Peppa Pig con subtítulos 1x13 Secretos.mp3
-  613. Peppa Pig con subtítulos 1x14 Volando Una Cometa.mp3
-  614. Peppa Pig con subtítulos 1x15 Picnic.mp3
-  615. Peppa Pig con subtítulos 1x16 Instrumentos Musicales.mp3
-  616. Peppa Pig con subtítulos 1x17 Ranas Y Gusanos Y Mariposas.mp3
-  617. Peppa Pig con subtítulos 1x18 Disfraces.mp3
-  618. Peppa Pig con subtítulos 1x19 Zapatos Nuevos.mp3
-  619. Peppa Pig con subtítulos 1x20 La Fiesta Del Colegio.mp3
-  620. Peppa Pig con subtítulos 1x21 El Cumpleaos De Mama Pig.mp3
-  621. Peppa Pig con subtítulos 1x22 El Hada De Los Dientes.mp3
-  622. Peppa Pig con subtítulos 1x23 El Coche Nuevo.mp3
-  623. Peppa Pig con subtítulos 1x24 En Busca Del Tesoro.mp3
-  624. Peppa Pig con subtítulos 1x25 No Muy Bien.mp3
-  625. Peppa Pig con subtítulos 1x26 Nieve.mp3
-  626. Peppa Pig con subtítulos 1x27 El Castillo Del Viento.mp3
-  627. Peppa Pig con subtítulos 1x28 Mi Prima Cloe.mp3
-  628. Peppa Pig con subtítulos 1x29 Tortitas.mp3
-  629. Peppa Pig con subtítulos 1x30 Canguros.mp3
-  630. Peppa Pig con subtítulos 1x31 Clase De Ballet.mp3
-  631. Peppa Pig con subtítulos 1x32 La Tormenta.mp3
-  632. Peppa Pig con subtítulos 1x33 Lavando El Coche.mp3
-  633. Peppa Pig con subtítulos 1x34 La Comida.mp3
-  634. Peppa Pig con subtítulos 1x35 De Acampada.mp3
-  635. Peppa Pig con subtítulos 1x36 La Princesa Con Sueño.mp3
-  636. Peppa Pig con subtítulos 1x37 La Casa Del Árbol.mp3
-  637. Peppa Pig con subtítulos 1x38 La Fiesta De Disfraces.mp3
-  638. Peppa Pig con subtítulos 1x39 El Museo.mp3
-  639. Peppa Pig con subtítulos 1x40 Un Dia Muy Caluroso.mp3
-  640. Peppa Pig con subtítulos 1x41 El Guinol De Cloe.mp3
-  641. Peppa Pig con subtítulos 1x42 Papá Se Pone En Forma.mp3
-  642. Peppa Pig con subtítulos 1x43 Ordenando La Habitación.mp3
-  643. Peppa Pig con subtítulos 1x44 En Los Columpios.mp3
-  644. Peppa Pig con subtítulos 1x45 Bricolaje Con Papá.mp3
-  645. Peppa Pig con subtítulos 1x46 En La Playa.mp3
-  646. Peppa Pig con subtítulos 1x47 La Señora Patas Flacas.mp3
-  647. Peppa Pig con subtítulos 1x48 El Barco Del Abuelo.mp3
-  648. Peppa Pig con subtítulos 1x49 Nos Vamos A La Compra.mp3
-  649. Peppa Pig con subtítulos 1x50 Mi Fiesta de Cumpleaños.mp3
-  650. Peppa Pig con subtítulos 1x51 La Cámara De Video De Papá.mp3
-  651. Peppa Pig con subtítulos 1x52 Teatro En La Guarderia.mp3
+西语歌曲MP3 (起始索引: 613, 文件数量: 90)
+  613. 001.Cascabel.mp3
+  614. 002.¿Santa, Donde Estás.mp3
+  615. 003.Decoremos El Árbol De Navidad.mp3
+  616. 004.S-A-N-T-A.mp3
+  617. 005.Cinco Monitos.mp3
+  618. 006.BINGO.mp3
+  619. 007.Una Papa, Dos Papas.mp3
+  620. 008.Siete Pasos.mp3
+  621. 009.Un Pequeño Dedo.mp3
+  622. 010.Diez En La Cama.mp3
+  623. 011.Cuenta Y Muévete.mp3
+  624. 012.Cabeza Hombros Rodillas Y Pies (Apréndela).mp3
+  625. 013.Cabeza Hombros Rodillas Y Pies (Cántala).mp3
+  626. 014.Veo Algo Azul.mp3
+  627. 015.Diez Pequeños Dinosaurios.mp3
+  628. 016.Veo Algo Rosado.mp3
+  629. 017.Skidamarink.mp3
+  630. 018.Abre, Cierra.mp3
+  631. 019.El Viejo McDonald.mp3
+  632. 020.Las Ruedas Del Autobus.mp3
+  633. 021.La Araña Pequeñita.mp3
+  634. 022.¡Hola!.mp3
+  635. 023.¿Cómo Está El Clima.mp3
+  636. 024. Copo De Nieve.mp3
+  637. 025.Dulces Sueños.mp3
+  638. 026.Contando Bananas.mp3
+  639. 027.Cabeza Hombros Rodillas Y Pies (Acelerando).mp3
+  640. 028.Rema, Rema, Rema Tu Bote.mp3
+  641. 029.Hagamos Un Círculo.mp3
+  642. 030.Todos Caemos.mp3
+  643. 031. ¡A Ordenar!.mp3
+  644. 032.Cuenta Hacia Atrás Y Muévete.mp3
+  645. 033.La Canción Del Baño.mp3
+  646. 034.Marinera Que Fue Al Mar.mp3
+  647. 035.Bebé Tiburón.mp3
+  648. 036.¿Te Gusta El Yogur De Espagueti.mp3
+  649. 037.¿Te Gusta El Helado De Brócoli.mp3
+  650. 038.Ponte Tus Zapatos.mp3
+  651. 039.Lluvia Lluvia Vete Ya.mp3
+  652. 040.Estrellita ¿Dónde Estás.mp3
+  653. 041.Piedra Tijera Papel.mp3
+  654. 042.Después De Un Rato, Cocodrilo.mp3
+  655. 043.Buenos Dias, Señor Gallo.mp3
+  656. 044.Los Animales En La Granja.mp3
+  657. 045.Piedra Tijera Papel #2.mp3
+  658. 046. Tomemos Una Foto.mp3
+  659. 047.Pinocho Canción.mp3
+  660. 048.La Canción De Las Formas #1.mp3
+  661. 049.La Canción De Las Formas #2.mp3
+  662. 050.Hasta Luego Cocodrilo.mp3
+  663. 051.Mi Oso De Peluche.mp3
+  664. 052.María Tenía Un Canguro.mp3
+  665. 053.Caja Sorpresa.mp3
+  666. 054.Cinco Ranitas Con Manchitas.mp3
+  667. 055.Si Estás Feliz.mp3
+  668. 056.El Baile Del Esqueleto.mp3
+  669. 057. ¡Vete Ya!.mp3
+  670. 058.Hola, Amigos.mp3
+  671. 059. Esta Es La Forma De Esculpir Una Calabazal.mp3
+  672. 060.Adios, Amigos.mp3
+  673. 061.¿Cuántos Dedosl.mp3
+  674. 062.¡Vamos Animales Vamos!.mp3
+  675. 063.Cinco Patitos.mp3
+  676. 064.Soy Un Muñeco De Nieve.mp3
+  677. 065.Hola ¿Que Tal.mp3
+  678. 066.Caminando Por La Selva.mp3
+  679. 067.¿Quién Tomó La Galleta.mp3
+  680. 068.Tengo Una Mascota.mp3
+  681. 069.Vamos Al Zoologico.mp3
+  682. 070.Las Escondidas.mp3
+  683. 071.Mueve Tu Cola.mp3
+  684. 072.Días De La Semana.mp3
+  685. 073.10 Pequeños Aviones.mp3
+  686. 074.¡Aja!.mp3
+  687. 075.Adiós, Adiós.mp3
+  688. 076.¿Te Gusta El Pudín De Pepinillo.mp3
+  689. 077.¡Sí, Yo Puedo.mp3
+  690. 078.¿Te Gustan Los Milkshakes De Lasaña.mp3
+  691. 079.De Tín Marín De Do Pingüe.mp3
+  692. 080.De Esta Forma.mp3
+  693. 081.El Señor Sol.mp3
+  694. 082.El Pastelero.mp3
+  695. 083.Manzanas Y Bananas.mp3
+  696. 084.Peekaboo.mp3
+  697. 085.La Canción Del Helado.mp3
+  698. 086.El Pequeño Robin.mp3
+  699. 087.10 Pequeños Veleros.mp3
+  700. 88.¿Qué Escuchás.mp3
+  701. 089.10 Pececitos.mp3
+  702. 90.Por La Bahía.mp3
 
-西语歌曲MP3 (起始索引: 652, 文件数量: 90)
-  652. 001.Cascabel.mp3
-  653. 002.¿Santa, Donde Estás.mp3
-  654. 003.Decoremos El Árbol De Navidad.mp3
-  655. 004.S-A-N-T-A.mp3
-  656. 005.Cinco Monitos.mp3
-  657. 006.BINGO.mp3
-  658. 007.Una Papa, Dos Papas.mp3
-  659. 008.Siete Pasos.mp3
-  660. 009.Un Pequeño Dedo.mp3
-  661. 010.Diez En La Cama.mp3
-  662. 011.Cuenta Y Muévete.mp3
-  663. 012.Cabeza Hombros Rodillas Y Pies (Apréndela).mp3
-  664. 013.Cabeza Hombros Rodillas Y Pies (Cántala).mp3
-  665. 014.Veo Algo Azul.mp3
-  666. 015.Diez Pequeños Dinosaurios.mp3
-  667. 016.Veo Algo Rosado.mp3
-  668. 017.Skidamarink.mp3
-  669. 018.Abre, Cierra.mp3
-  670. 019.El Viejo McDonald.mp3
-  671. 020.Las Ruedas Del Autobus.mp3
-  672. 021.La Araña Pequeñita.mp3
-  673. 022.¡Hola!.mp3
-  674. 023.¿Cómo Está El Clima.mp3
-  675. 024. Copo De Nieve.mp3
-  676. 025.Dulces Sueños.mp3
-  677. 026.Contando Bananas.mp3
-  678. 027.Cabeza Hombros Rodillas Y Pies (Acelerando).mp3
-  679. 028.Rema, Rema, Rema Tu Bote.mp3
-  680. 029.Hagamos Un Círculo.mp3
-  681. 030.Todos Caemos.mp3
-  682. 031. ¡A Ordenar!.mp3
-  683. 032.Cuenta Hacia Atrás Y Muévete.mp3
-  684. 033.La Canción Del Baño.mp3
-  685. 034.Marinera Que Fue Al Mar.mp3
-  686. 035.Bebé Tiburón.mp3
-  687. 036.¿Te Gusta El Yogur De Espagueti.mp3
-  688. 037.¿Te Gusta El Helado De Brócoli.mp3
-  689. 038.Ponte Tus Zapatos.mp3
-  690. 039.Lluvia Lluvia Vete Ya.mp3
-  691. 040.Estrellita ¿Dónde Estás.mp3
-  692. 041.Piedra Tijera Papel.mp3
-  693. 042.Después De Un Rato, Cocodrilo.mp3
-  694. 043.Buenos Dias, Señor Gallo.mp3
-  695. 044.Los Animales En La Granja.mp3
-  696. 045.Piedra Tijera Papel #2.mp3
-  697. 046. Tomemos Una Foto.mp3
-  698. 047.Pinocho Canción.mp3
-  699. 048.La Canción De Las Formas #1.mp3
-  700. 049.La Canción De Las Formas #2.mp3
-  701. 050.Hasta Luego Cocodrilo.mp3
-  702. 051.Mi Oso De Peluche.mp3
-  703. 052.María Tenía Un Canguro.mp3
-  704. 053.Caja Sorpresa.mp3
-  705. 054.Cinco Ranitas Con Manchitas.mp3
-  706. 055.Si Estás Feliz.mp3
-  707. 056.El Baile Del Esqueleto.mp3
-  708. 057. ¡Vete Ya!.mp3
-  709. 058.Hola, Amigos.mp3
-  710. 059. Esta Es La Forma De Esculpir Una Calabazal.mp3
-  711. 060.Adios, Amigos.mp3
-  712. 061.¿Cuántos Dedosl.mp3
-  713. 062.¡Vamos Animales Vamos!.mp3
-  714. 063.Cinco Patitos.mp3
-  715. 064.Soy Un Muñeco De Nieve.mp3
-  716. 065.Hola ¿Que Tal.mp3
-  717. 066.Caminando Por La Selva.mp3
-  718. 067.¿Quién Tomó La Galleta.mp3
-  719. 068.Tengo Una Mascota.mp3
-  720. 069.Vamos Al Zoologico.mp3
-  721. 070.Las Escondidas.mp3
-  722. 071.Mueve Tu Cola.mp3
-  723. 072.Días De La Semana.mp3
-  724. 073.10 Pequeños Aviones.mp3
-  725. 074.¡Aja!.mp3
-  726. 075.Adiós, Adiós.mp3
-  727. 076.¿Te Gusta El Pudín De Pepinillo.mp3
-  728. 077.¡Sí, Yo Puedo.mp3
-  729. 078.¿Te Gustan Los Milkshakes De Lasaña.mp3
-  730. 079.De Tín Marín De Do Pingüe.mp3
-  731. 080.De Esta Forma.mp3
-  732. 081.El Señor Sol.mp3
-  733. 082.El Pastelero.mp3
-  734. 083.Manzanas Y Bananas.mp3
-  735. 084.Peekaboo.mp3
-  736. 085.La Canción Del Helado.mp3
-  737. 086.El Pequeño Robin.mp3
-  738. 087.10 Pequeños Veleros.mp3
-  739. 88.¿Qué Escuchás.mp3
-  740. 089.10 Pececitos.mp3
-  741. 90.Por La Bahía.mp3
+苍蝇小子 (起始索引: 703, 文件数量: 21)
+  703. 01.Hi, Fly Guy!.mp3
+  704. 02.Super Fly Guy!.mp3
+  705. 03.Shoo, Fly Guy!.mp3
+  706. 04.There was an old lady Swallowed Fly GUY.mp3
+  707. 05.Fly High, Fly Guy!.mp3
+  708. 06.Hooray for Fly Guy!.mp3
+  709. 07.I Spy Fly Guy!.mp3
+  710. 08.Fly Guy Meets Fly Girl!.mp3
+  711. 09.Buzz Boy and Fly Guy.mp3
+  712. 10.Fly Guy vs. The Flyswatter.mp3
+  713. 11.Ride, Fly Guy, Ride!.mp3
+  714. 12.There's a Fly Guy in My Soup.mp3
+  715. 13.Fly Guy and the Frankenfly.mp3
+  716. 14.Fly Guy's Amazing Tricks.mp3
+  717. 15.Prince Fly Guy.mp3
+  718. 16.Fly Guy's Ninja Christmas.mp3
+  719. 17.Fly Guy's Big Family.mp3
+  720. 18.Fly Guy and the Alienzz.mp3
+  721. 19.Attack of The 50-Foot Fly Guy.mp3
+  722. 20.A Pet for Fly Guy.mp3
+  723. 21.Diary of a Fly.mp3
 
-苍蝇小子 (起始索引: 742, 文件数量: 21)
-  742. 01.Hi, Fly Guy!.mp3
-  743. 02.Super Fly Guy!.mp3
-  744. 03.Shoo, Fly Guy!.mp3
-  745. 04.There was an old lady Swallowed Fly GUY.mp3
-  746. 05.Fly High, Fly Guy!.mp3
-  747. 06.Hooray for Fly Guy!.mp3
-  748. 07.I Spy Fly Guy!.mp3
-  749. 08.Fly Guy Meets Fly Girl!.mp3
-  750. 09.Buzz Boy and Fly Guy.mp3
-  751. 10.Fly Guy vs. The Flyswatter.mp3
-  752. 11.Ride, Fly Guy, Ride!.mp3
-  753. 12.There's a Fly Guy in My Soup.mp3
-  754. 13.Fly Guy and the Frankenfly.mp3
-  755. 14.Fly Guy's Amazing Tricks.mp3
-  756. 15.Prince Fly Guy.mp3
-  757. 16.Fly Guy's Ninja Christmas.mp3
-  758. 17.Fly Guy's Big Family.mp3
-  759. 18.Fly Guy and the Alienzz.mp3
-  760. 19.Attack of The 50-Foot Fly Guy.mp3
-  761. 20.A Pet for Fly Guy.mp3
-  762. 21.Diary of a Fly.mp3
+Duggee粤语mp3 (起始索引: 724, 文件数量: 30)
 
-Duggee粤语mp3 (起始索引: 763, 文件数量: 30)
+Duggee西语 (起始索引: 754, 文件数量: 20)
+  754. cine.mp3
+  755. coro.mp3
+  756. deseos.mp3
+  757. dias-de-la-semana.mp3
+  758. dificultad.mp3
+  759. ejercicio.mp3
+  760. escuchar.mp3
+  761. imaginacion.mp3
+  762. lista.mp3
+  763. naturaleza.mp3
+  764. noticias.mp3
+  765. pelota.mp3
+  766. preparativos.mp3
+  767. recetas.mp3
+  768. recomendaciones.mp3
+  769. sabiduria.mp3
+  770. sentimientos.mp3
+  771. tamanos.mp3
+  772. viaje-de-trabajo.mp3
+  773. videoclip.mp3
 
-Duggee西语 (起始索引: 793, 文件数量: 20)
-  793. cine.mp3
-  794. coro.mp3
-  795. deseos.mp3
-  796. dias-de-la-semana.mp3
-  797. dificultad.mp3
-  798. ejercicio.mp3
-  799. escuchar.mp3
-  800. imaginacion.mp3
-  801. lista.mp3
-  802. naturaleza.mp3
-  803. noticias.mp3
-  804. pelota.mp3
-  805. preparativos.mp3
-  806. recetas.mp3
-  807. recomendaciones.mp3
-  808. sabiduria.mp3
-  809. sentimientos.mp3
-  810. tamanos.mp3
-  811. viaje-de-trabajo.mp3
-  812. videoclip.mp3
+西语入门磨耳朵 (起始索引: 774, 文件数量: 29)
+  774. 01. 字母歌.mp3
+  775. 02. 数字、颜色等.mp3
+  776. 03. 数到5.mp3
+  777. 03. 颜色歌（句子练习）.mp3
+  778. 04. 动物.mp3
+  779. 04. 数到20.mp3
+  780. 04. 颜色.mp3
+  781. 05. 数到10.mp3
+  782. 05. 问候语.mp3
+  783. 06. 家人和宠物.mp3
+  784. 06. 睡前用语.mp3
+  785. 07. 寻找并说出常见物品.mp3
+  786. 08. 舞会用语.mp3
+  787. 09. 礼貌请求用语.mp3
+  788. 10. 我的情绪.mp3
+  789. 11. 家中常用词.mp3
+  790. 13. 户外玩耍.mp3
+  791. 14. 野餐用语.mp3
+  792. 15. 户外常用词.mp3
+  793. 16. 玩具等物品.mp3
+  794. 18. 衣物.mp3
+  795. 21. 家中常见物品.mp3
+  796. 22. 初学者常用短语.mp3
+  797. 24. 食物、活动与动物.mp3
+  798. 25. 身体部位、家人与情绪.mp3
+  799. 28. 身体部位歌（句子练习）.mp3
+  800. 29. 猜猜我是谁？情绪与感受.mp3
+  801. 291. 日常用语与歌曲（第1部分）.mp3
+  802. 292. 日常用语与歌曲（第2部分）.mp3
 
-西语入门磨耳朵 (起始索引: 813, 文件数量: 29)
-  813. 01. 字母歌.mp3
-  814. 02. 数字、颜色等.mp3
-  815. 03. 数到5.mp3
-  816. 03. 颜色歌（句子练习）.mp3
-  817. 04. 动物.mp3
-  818. 04. 数到20.mp3
-  819. 04. 颜色.mp3
-  820. 05. 数到10.mp3
-  821. 05. 问候语.mp3
-  822. 06. 家人和宠物.mp3
-  823. 06. 睡前用语.mp3
-  824. 07. 寻找并说出常见物品.mp3
-  825. 08. 舞会用语.mp3
-  826. 09. 礼貌请求用语.mp3
-  827. 10. 我的情绪.mp3
-  828. 11. 家中常用词.mp3
-  829. 13. 户外玩耍.mp3
-  830. 14. 野餐用语.mp3
-  831. 15. 户外常用词.mp3
-  832. 16. 玩具等物品.mp3
-  833. 18. 衣物.mp3
-  834. 21. 家中常见物品.mp3
-  835. 22. 初学者常用短语.mp3
-  836. 24. 食物、活动与动物.mp3
-  837. 25. 身体部位、家人与情绪.mp3
-  838. 28. 身体部位歌（句子练习）.mp3
-  839. 29. 猜猜我是谁？情绪与感受.mp3
-  840. 291. 日常用语与歌曲（第1部分）.mp3
-  841. 292. 日常用语与歌曲（第2部分）.mp3
+Aladdin (起始索引: 803, 文件数量: 24)
 
-Aladdin (起始索引: 842, 文件数量: 24)
+Alices (起始索引: 827, 文件数量: 24)
 
-Alices (起始索引: 866, 文件数量: 24)
+Pinocchio (起始索引: 851, 文件数量: 16)
 
-Pinocchio (起始索引: 890, 文件数量: 16)
+RobinHood (起始索引: 867, 文件数量: 24)
 
-RobinHood (起始索引: 906, 文件数量: 24)
+World80days (起始索引: 891, 文件数量: 29)
 
-World80days (起始索引: 930, 文件数量: 29)
+GulliverTravels (起始索引: 920, 文件数量: 24)
+  920. 001_Gulliver's Travels 1_Shipwrecked.mp3
+  921. 002_Gulliver's Travels 2_Prisoner in Lilliput.mp3
+  922. 003_Gulliver's Travels 3_Visits from the King.mp3
+  923. 004_Gulliver's Travels 4_Gulliver Goes Free.mp3
+  924. 005_Gulliver's Travels 5_A Visit to Mildendo.mp3
+  925. 006_Gulliver's Travels 6_Lilliput in Danger.mp3
+  926. 007_Gulliver's Travels 7_Saving Lilliput.mp3
+  927. 008_Gulliver's Travels 8_A Peace Offer.mp3
+  928. 009_Gulliver's Travels 9_Fire at the Palace!.mp3
+  929. 010_Gulliver's Travels 10_The Plot Against Gulliver.mp3
+  930. 011_Gulliver's Travels 11_A Discovery in Blefuscu.mp3
+  931. 012_Gulliver's Travels 12_Sailing for Home.mp3
+  932. 013_Gulliver's Travels 13_A New Adventure.mp3
+  933. 014_Gulliver's Travels 14_The Land of Giants.mp3
+  934. 015_Gulliver's Travels 15_A Very Scary Lunch.mp3
+  935. 016_Gulliver's Travels 16_Gulliver's Caretaker.mp3
+  936. 017_Gulliver's Travels 17_Gulliver on Show.mp3
+  937. 018_Gulliver's Travels 18_Sold to the Queen.mp3
+  938. 019_Gulliver's Travels 19_Life at the Palace.mp3
+  939. 020_Gulliver's Travels 20_Travels in Brobdingnag.mp3
+  940. 021_Gulliver's Travels 21_A Big Dog and a Small Boat.mp3
+  941. 022_Gulliver's Travels 22_Stolen by a Monkey!.mp3
+  942. 023_Gulliver's Travels 23_Music and War.mp3
+  943. 024_Gulliver's Travels 24_A Strange Rescue.mp3
 
-GulliverTravels (起始索引: 959, 文件数量: 24)
-  959. 001_Gulliver's Travels 1_Shipwrecked.mp3
-  960. 002_Gulliver's Travels 2_Prisoner in Lilliput.mp3
-  961. 003_Gulliver's Travels 3_Visits from the King.mp3
-  962. 004_Gulliver's Travels 4_Gulliver Goes Free.mp3
-  963. 005_Gulliver's Travels 5_A Visit to Mildendo.mp3
-  964. 006_Gulliver's Travels 6_Lilliput in Danger.mp3
-  965. 007_Gulliver's Travels 7_Saving Lilliput.mp3
-  966. 008_Gulliver's Travels 8_A Peace Offer.mp3
-  967. 009_Gulliver's Travels 9_Fire at the Palace!.mp3
-  968. 010_Gulliver's Travels 10_The Plot Against Gulliver.mp3
-  969. 011_Gulliver's Travels 11_A Discovery in Blefuscu.mp3
-  970. 012_Gulliver's Travels 12_Sailing for Home.mp3
-  971. 013_Gulliver's Travels 13_A New Adventure.mp3
-  972. 014_Gulliver's Travels 14_The Land of Giants.mp3
-  973. 015_Gulliver's Travels 15_A Very Scary Lunch.mp3
-  974. 016_Gulliver's Travels 16_Gulliver's Caretaker.mp3
-  975. 017_Gulliver's Travels 17_Gulliver on Show.mp3
-  976. 018_Gulliver's Travels 18_Sold to the Queen.mp3
-  977. 019_Gulliver's Travels 19_Life at the Palace.mp3
-  978. 020_Gulliver's Travels 20_Travels in Brobdingnag.mp3
-  979. 021_Gulliver's Travels 21_A Big Dog and a Small Boat.mp3
-  980. 022_Gulliver's Travels 22_Stolen by a Monkey!.mp3
-  981. 023_Gulliver's Travels 23_Music and War.mp3
-  982. 024_Gulliver's Travels 24_A Strange Rescue.mp3
+粤语各种词汇 (起始索引: 944, 文件数量: 24)
+  944. 1-1名梅粤语-粤语中六个声调.mp3
+  945. 1-蔬菜名称.mp3
+  946. 2-水果名称.mp3
+  947. 3-交通工具.mp3
+  948. 4-城市机构.mp3
+  949. 5-身体部位.mp3
+  950. 6-头部器官.mp3
+  951. 7-在厨房.mp3
+  952. 8-谈论天气.mp3
+  953. 9-衣服名称.mp3
+  954. 10-学习用具.mp3
+  955. 11-在课堂上.mp3
+  956. 12-卧室物品.mp3
+  957. 13-工作场所.mp3
+  958. 14-工作词汇.mp3
+  959. 15-饮料名称.mp3
+  960. 16-体育名称.mp3
+  961. 17-颜色.mp3
+  962. 18-简单数字.mp3
+  963. 19-农场动物.mp3
+  964. 20-地理事物名称.mp3
+  965. 21-学习电脑.mp3
+  966. 22-假期词汇.mp3
+  967. 23-学校科目.mp3
 
-粤语各种词汇 (起始索引: 983, 文件数量: 24)
-  983. 1-1名梅粤语-粤语中六个声调.mp3
-  984. 1-蔬菜名称.mp3
-  985. 2-水果名称.mp3
-  986. 3-交通工具.mp3
-  987. 4-城市机构.mp3
-  988. 5-身体部位.mp3
-  989. 6-头部器官.mp3
-  990. 7-在厨房.mp3
-  991. 8-谈论天气.mp3
-  992. 9-衣服名称.mp3
-  993. 10-学习用具.mp3
-  994. 11-在课堂上.mp3
-  995. 12-卧室物品.mp3
-  996. 13-工作场所.mp3
-  997. 14-工作词汇.mp3
-  998. 15-饮料名称.mp3
-  999. 16-体育名称.mp3
-  1000. 17-颜色.mp3
-  1001. 18-简单数字.mp3
-  1002. 19-农场动物.mp3
-  1003. 20-地理事物名称.mp3
-  1004. 21-学习电脑.mp3
-  1005. 22-假期词汇.mp3
-  1006. 23-学校科目.mp3
+粤语场景对话 (起始索引: 968, 文件数量: 10)
+  968. 01问候与寒暄.mp3
+  969. 02问路与方向.mp3
+  970. 03饮食用语.mp3
+  971. 04旅游与购物.mp3
+  972. 年龄婚姻.mp3
+  973. 日常闲谈对话.mp3
+  974. 时间时令.mp3
+  975. 粤语会话三月通打电话.mp3
+  976. 约会与拜会.mp3
+  977. 请求与帮助.mp3
 
-粤语场景对话 (起始索引: 1007, 文件数量: 10)
-  1007. 01问候与寒暄.mp3
-  1008. 02问路与方向.mp3
-  1009. 03饮食用语.mp3
-  1010. 04旅游与购物.mp3
-  1011. 年龄婚姻.mp3
-  1012. 日常闲谈对话.mp3
-  1013. 时间时令.mp3
-  1014. 粤语会话三月通打电话.mp3
-  1015. 约会与拜会.mp3
-  1016. 请求与帮助.mp3
+粤语学习合并 (起始索引: 978, 文件数量: 29)
 
-粤语学习合并 (起始索引: 1017, 文件数量: 29)
+TomSawyer (起始索引: 1007, 文件数量: 17)
+  1007. 001_The Adventures of Tom Sawyer_Introduction.mp3
+  1008. 002_The Adventures of Tom Sawyer 1_Cheeky Tom.mp3
+  1009. 003_The Adventures of Tom Sawyer 2_Tom at Work.mp3
+  1010. 004_The Adventures of Tom Sawyer 3_The New Girl.mp3
+  1011. 005_The Adventures of Tom Sawyer 4_Tom and Becky's Engagement.mp3
+  1012. 006_The Adventures of Tom Sawyer 5_Murder at Midnight.mp3
+  1013. 007_The Adventures of Tom Sawyer 6_The Right Medicine.mp3
+  1014. 008_The Adventures of Tom Sawyer 7_Life as a Pirate.mp3
+  1015. 009_The Adventures of Tom Sawyer 8_The Dead Return.mp3
+  1016. 010_The Adventures of Tom Sawyer 9_Tom's Dream.mp3
+  1017. 011_The Adventures of Tom Sawyer 10_Tom's Days of Glory.mp3
+  1018. 012_The Adventures of Tom Sawyer 11_Muff Potter's Trial.mp3
+  1019. 013_The Adventures of Tom Sawyer 12_Summer Vacation.mp3
+  1020. 014_The Adventures of Tom Sawyer 13_Treasure and Terror in the Haunted House.mp3
+  1021. 015_The Adventures of Tom Sawyer 14_The Secret in the Tavern.mp3
+  1022. 016_The Adventures of Tom Sawyer 15_Lost.mp3
+  1023. 017_The Adventures of Tom Sawyer 16_Gold!.mp3
 
-TomSawyer (起始索引: 1046, 文件数量: 17)
-  1046. 001_The Adventures of Tom Sawyer_Introduction.mp3
-  1047. 002_The Adventures of Tom Sawyer 1_Cheeky Tom.mp3
-  1048. 003_The Adventures of Tom Sawyer 2_Tom at Work.mp3
-  1049. 004_The Adventures of Tom Sawyer 3_The New Girl.mp3
-  1050. 005_The Adventures of Tom Sawyer 4_Tom and Becky's Engagement.mp3
-  1051. 006_The Adventures of Tom Sawyer 5_Murder at Midnight.mp3
-  1052. 007_The Adventures of Tom Sawyer 6_The Right Medicine.mp3
-  1053. 008_The Adventures of Tom Sawyer 7_Life as a Pirate.mp3
-  1054. 009_The Adventures of Tom Sawyer 8_The Dead Return.mp3
-  1055. 010_The Adventures of Tom Sawyer 9_Tom's Dream.mp3
-  1056. 011_The Adventures of Tom Sawyer 10_Tom's Days of Glory.mp3
-  1057. 012_The Adventures of Tom Sawyer 11_Muff Potter's Trial.mp3
-  1058. 013_The Adventures of Tom Sawyer 12_Summer Vacation.mp3
-  1059. 014_The Adventures of Tom Sawyer 13_Treasure and Terror in the Haunted House.mp3
-  1060. 015_The Adventures of Tom Sawyer 14_The Secret in the Tavern.mp3
-  1061. 016_The Adventures of Tom Sawyer 15_Lost.mp3
-  1062. 017_The Adventures of Tom Sawyer 16_Gold!.mp3
+MagicTreeHouse (起始索引: 1024, 文件数量: 4)
+  1024. 01_Dinosaurs Before Dark.mp3
+  1025. 02_The Knight At Dawn.mp3
+  1026. 03_Mummies In the Morning.mp3
+  1027. 04_Pirates Past Noon.mp3
 
-MagicTreeHouse (起始索引: 1063, 文件数量: 4)
-  1063. 01_Dinosaurs Before Dark.mp3
-  1064. 02_The Knight At Dawn.mp3
-  1065. 03_Mummies In the Morning.mp3
-  1066. 04_Pirates Past Noon.mp3
+数字积木英文 (起始索引: 1028, 文件数量: 64)
+  1028. 001-One.mp3
+  1029. 002-AnotherOne.mp3
+  1030. 003-Two.mp3
+  1031. 004-Three.mp3
+  1032. 005-One,Two,Three!.mp3
+  1033. 006-Four.mp3
+  1034. 007-Five.mp3
+  1035. 008-HowtoCount.mp3
+  1036. 009-Stampolines.mp3
+  1037. 010-TheWholeofMe.mp3
+  1038. 011-TheTerribleTwos.mp3
+  1039. 012-Holes.mp3
+  1040. 013-Six.mp3
+  1041. 014-Seven.mp3
+  1042. 015-Eight.mp3
+  1043. 016-Nine.mp3
+  1044. 017-Ten.mp3
+  1045. 018-JustAddOne.mp3
+  1046. 019-CountingSheep.mp3
+  1047. 020-DoubleTrouble.mp3
+  1048. 021-TheThreeThrees.mp3
+  1049. 022-Odds&Evens.mp3
+  1050. 023-TenGreenBottles.mp3
+  1051. 024-Zero.mp3
+  1052. 025-What'sTheDifference.mp3
+  1053. 026-TenAgain.mp3
+  1054. 027-Flatland.mp3
+  1055. 028-PatternPalace.mp3
+  1056. 029-Eleven.mp3
+  1057. 030-Twelve.mp3
+  1058. 031-TheWayoftheRectangle.mp3
+  1059. 032-Thirteen.mp3
+  1060. 033-Fourteen.mp3
+  1061. 034-Fifteen.mp3
+  1062. 035-TweenScenes.mp3
+  1063. 036-StepSquads.mp3
+  1064. 037-Ten'sPlace.mp3
+  1065. 038-Sixteen.mp3
+  1066. 039-SquareClub.mp3
+  1067. 040-Seventeen.mp3
+  1068. 041-Eighteen.mp3
+  1069. 042-LooptheLoop.mp3
+  1070. 043-Nineteen.mp3
+  1071. 044-Twenty.mp3
+  1072. 045-ICanCountToTwenty.mp3
+  1073. 046-SignoftheTimes.mp3
+  1074. 047-FunTimesFair.mp3
+  1075. 048-LairofShares.mp3
+  1076. 049-TerribleTwosday.mp3
+  1077. 050-DivideandDrive.mp3
+  1078. 051-Twenty-OneandOn.mp3
+  1079. 052-We'reGoingOnASquareHunt.mp3
+  1080. 053-Thirty'sBigTop.mp3
+  1081. 054-Fifty.mp3
+  1082. 055-Sixty'sHighScore.mp3
+  1083. 056-OneHundred.mp3
+  1084. 057-LeapBlob(CountingSkip).mp3
+  1085. 058-ShapeParty.mp3
+  1086. 059-CuboidCastle.mp3
+  1087. 060-OddBlockClub.mp3
+  1088. 061-DoubleDuets.mp3
+  1089. 062-HeroesWithZeroes.mp3
+  1090. 063-StepsVersusSquares.mp3
+  1091. 064-PuzzleSquare.mp3
 
-数字积木英文 (起始索引: 1067, 文件数量: 64)
-  1067. 001-One.mp3
-  1068. 002-AnotherOne.mp3
-  1069. 003-Two.mp3
-  1070. 004-Three.mp3
-  1071. 005-One,Two,Three!.mp3
-  1072. 006-Four.mp3
-  1073. 007-Five.mp3
-  1074. 008-HowtoCount.mp3
-  1075. 009-Stampolines.mp3
-  1076. 010-TheWholeofMe.mp3
-  1077. 011-TheTerribleTwos.mp3
-  1078. 012-Holes.mp3
-  1079. 013-Six.mp3
-  1080. 014-Seven.mp3
-  1081. 015-Eight.mp3
-  1082. 016-Nine.mp3
-  1083. 017-Ten.mp3
-  1084. 018-JustAddOne.mp3
-  1085. 019-CountingSheep.mp3
-  1086. 020-DoubleTrouble.mp3
-  1087. 021-TheThreeThrees.mp3
-  1088. 022-Odds&Evens.mp3
-  1089. 023-TenGreenBottles.mp3
-  1090. 024-Zero.mp3
-  1091. 025-What'sTheDifference.mp3
-  1092. 026-TenAgain.mp3
-  1093. 027-Flatland.mp3
-  1094. 028-PatternPalace.mp3
-  1095. 029-Eleven.mp3
-  1096. 030-Twelve.mp3
-  1097. 031-TheWayoftheRectangle.mp3
-  1098. 032-Thirteen.mp3
-  1099. 033-Fourteen.mp3
-  1100. 034-Fifteen.mp3
-  1101. 035-TweenScenes.mp3
-  1102. 036-StepSquads.mp3
-  1103. 037-Ten'sPlace.mp3
-  1104. 038-Sixteen.mp3
-  1105. 039-SquareClub.mp3
-  1106. 040-Seventeen.mp3
-  1107. 041-Eighteen.mp3
-  1108. 042-LooptheLoop.mp3
-  1109. 043-Nineteen.mp3
-  1110. 044-Twenty.mp3
-  1111. 045-ICanCountToTwenty.mp3
-  1112. 046-SignoftheTimes.mp3
-  1113. 047-FunTimesFair.mp3
-  1114. 048-LairofShares.mp3
-  1115. 049-TerribleTwosday.mp3
-  1116. 050-DivideandDrive.mp3
-  1117. 051-Twenty-OneandOn.mp3
-  1118. 052-We'reGoingOnASquareHunt.mp3
-  1119. 053-Thirty'sBigTop.mp3
-  1120. 054-Fifty.mp3
-  1121. 055-Sixty'sHighScore.mp3
-  1122. 056-OneHundred.mp3
-  1123. 057-LeapBlob(CountingSkip).mp3
-  1124. 058-ShapeParty.mp3
-  1125. 059-CuboidCastle.mp3
-  1126. 060-OddBlockClub.mp3
-  1127. 061-DoubleDuets.mp3
-  1128. 062-HeroesWithZeroes.mp3
-  1129. 063-StepsVersusSquares.mp3
-  1130. 064-PuzzleSquare.mp3
+数字积木西语 (起始索引: 1092, 文件数量: 80)
+  1092. 01-Uno.mp3
+  1093. 02-Otro.mp3
+  1094. 03-Dos.mp3
+  1095. 04-Tres.mp3
+  1096. 05-UNODOSTRES.mp3
+  1097. 06-Cuatro.mp3
+  1098. 07-Cinco.mp3
+  1099. 08-LOSTRESCERDITOS.mp3
+  1100. 09-VAMOS.mp3
+  1101. 10-COMOCONTAR.mp3
+  1102. 11-ESTAMPOLINES.mp3
+  1103. 11-ONCE.mp3
+  1104. 12-DOCE.mp3
+  1105. 12-TODODEMI.mp3
+  1106. 13-LOSTERRIBLESDOS.mp3
+  1107. 13-TRECE.mp3
+  1108. 14-AGUJEROS.mp3
+  1109. 14-CATORCE.mp3
+  1110. 15-ESCONDIDAS.mp3
+  1111. 15-QUINCE.mp3
+  1112. 16-DIECISÉIS.mp3
+  1113. 16-ERASEUNAVEZ.mp3
+  1114. 17-BLOCKZILLA.mp3
+  1115. 17-DIECISIETE.mp3
+  1116. 18-DIECIOCHO.mp3
+  1117. 18-ELEXPRESODELOSNUMEROS.mp3
+  1118. 19-DIECINUEVE.mp3
+  1119. 19-ENSALADADEFRUTAS.mp3
+  1120. 20-CERO.mp3
+  1121. 20-VEINTE.mp3
+  1122. 21-SEIS.mp3
+  1123. 22-SIETE.mp3
+  1124. 23-OCHO.mp3
+  1125. 24-NUEVE.mp3
+  1126. 25-DIEZ.mp3
+  1127. 26-SOLOSUMAUNO.mp3
+  1128. 27-DIEZBOTELLASVERDES.mp3
+  1129. 28-CONTANDOOVEJAS.mp3
+  1130. 29-DOBLEPROBLEMA.mp3
+  1131. 30-LOSTRESTRES.mp3
+  1132. 31-PARESEIMPARES.mp3
+  1133. 32-PELUCHES.mp3
+  1134. 33-DESPEGUE.mp3
+  1135. 34-ELARBOLDOS.mp3
+  1136. 35-CASTILLONUMBERBLOCK.mp3
+  1137. 36-AHORASOMOSSEIS.mp3
+  1138. 37-NUMBERBLOBS.mp3
+  1139. 38-CONSTRUYENDOBLOQUES.mp3
+  1140. 39-AQUIESTOY.mp3
+  1141. 40-HIPO.mp3
+  1142. 41-CUALESLADIFERENCIA.mp3
+  1143. 42-LACARRERADELOSNUMEROS.mp3
+  1144. 43-CINCOYSUSAMIGOS.mp3
+  1145. 44-OCTOBLOQUEALRESCATE.mp3
+  1146. 45-DIEZOTRAVEZ.mp3
+  1147. 46-ELMUNDOPLANO.mp3
+  1148. 47-ELPALACIODELOSPATRONES.mp3
+  1149. 48-LALEYENDADEBARRIGALLENA.mp3
+  1150. 49-ESPEJITOESPEJITO.mp3
+  1151. 50-ELCASODELNUMEROEQUIVOCADO.mp3
+  1152. 75-PUEDOCONTARHASTAVEINTE.mp3
+  1153. 77-ELSIGNODEMULTIPLICAR.mp3
+  1154. 80-CUANTOSDOS.mp3
+  1155. 82-VEINTEYUNO.mp3
+  1156. 86-CINCUENTA.mp3
+  1157. 87-ELPUNTAJEMASALTO.mp3
+  1158. 89-NUMEROSCOMBINADOS.mp3
+  1159. 90-ELMASGRANDE.mp3
+  1160. 91-CIEN.mp3
+  1161. 92-MILMASUNO.mp3
+  1162. 96-ELMUNDODEDOS.mp3
+  1163. 97-LAHISTORIADELOSPARESEIMPARES.mp3
+  1164. 106-UNMONTONDETRES.mp3
+  1165. 121-LOSDIEZMEJORES.mp3
+  1166. 124-MILMASUNO.mp3
+  1167. 130-LAMASGRANDE-MILMILMASUNO.mp3
+  1168. 133-LADIVERTIDATABLADEMULTIPLICARDELUNO.mp3
+  1169. 135-DIEZSALTOS.mp3
+  1170. 153-CUATROALAPISTA.mp3
+  1171. 157-HEROESCONCEROS.mp3
 
-数字积木西语 (起始索引: 1131, 文件数量: 80)
-  1131. 01-Uno.mp3
-  1132. 02-Otro.mp3
-  1133. 03-Dos.mp3
-  1134. 04-Tres.mp3
-  1135. 05-UNODOSTRES.mp3
-  1136. 06-Cuatro.mp3
-  1137. 07-Cinco.mp3
-  1138. 08-LOSTRESCERDITOS.mp3
-  1139. 09-VAMOS.mp3
-  1140. 10-COMOCONTAR.mp3
-  1141. 11-ESTAMPOLINES.mp3
-  1142. 11-ONCE.mp3
-  1143. 12-DOCE.mp3
-  1144. 12-TODODEMI.mp3
-  1145. 13-LOSTERRIBLESDOS.mp3
-  1146. 13-TRECE.mp3
-  1147. 14-AGUJEROS.mp3
-  1148. 14-CATORCE.mp3
-  1149. 15-ESCONDIDAS.mp3
-  1150. 15-QUINCE.mp3
-  1151. 16-DIECISÉIS.mp3
-  1152. 16-ERASEUNAVEZ.mp3
-  1153. 17-BLOCKZILLA.mp3
-  1154. 17-DIECISIETE.mp3
-  1155. 18-DIECIOCHO.mp3
-  1156. 18-ELEXPRESODELOSNUMEROS.mp3
-  1157. 19-DIECINUEVE.mp3
-  1158. 19-ENSALADADEFRUTAS.mp3
-  1159. 20-CERO.mp3
-  1160. 20-VEINTE.mp3
-  1161. 21-SEIS.mp3
-  1162. 22-SIETE.mp3
-  1163. 23-OCHO.mp3
-  1164. 24-NUEVE.mp3
-  1165. 25-DIEZ.mp3
-  1166. 26-SOLOSUMAUNO.mp3
-  1167. 27-DIEZBOTELLASVERDES.mp3
-  1168. 28-CONTANDOOVEJAS.mp3
-  1169. 29-DOBLEPROBLEMA.mp3
-  1170. 30-LOSTRESTRES.mp3
-  1171. 31-PARESEIMPARES.mp3
-  1172. 32-PELUCHES.mp3
-  1173. 33-DESPEGUE.mp3
-  1174. 34-ELARBOLDOS.mp3
-  1175. 35-CASTILLONUMBERBLOCK.mp3
-  1176. 36-AHORASOMOSSEIS.mp3
-  1177. 37-NUMBERBLOBS.mp3
-  1178. 38-CONSTRUYENDOBLOQUES.mp3
-  1179. 39-AQUIESTOY.mp3
-  1180. 40-HIPO.mp3
-  1181. 41-CUALESLADIFERENCIA.mp3
-  1182. 42-LACARRERADELOSNUMEROS.mp3
-  1183. 43-CINCOYSUSAMIGOS.mp3
-  1184. 44-OCTOBLOQUEALRESCATE.mp3
-  1185. 45-DIEZOTRAVEZ.mp3
-  1186. 46-ELMUNDOPLANO.mp3
-  1187. 47-ELPALACIODELOSPATRONES.mp3
-  1188. 48-LALEYENDADEBARRIGALLENA.mp3
-  1189. 49-ESPEJITOESPEJITO.mp3
-  1190. 50-ELCASODELNUMEROEQUIVOCADO.mp3
-  1191. 75-PUEDOCONTARHASTAVEINTE.mp3
-  1192. 77-ELSIGNODEMULTIPLICAR.mp3
-  1193. 80-CUANTOSDOS.mp3
-  1194. 82-VEINTEYUNO.mp3
-  1195. 86-CINCUENTA.mp3
-  1196. 87-ELPUNTAJEMASALTO.mp3
-  1197. 89-NUMEROSCOMBINADOS.mp3
-  1198. 90-ELMASGRANDE.mp3
-  1199. 91-CIEN.mp3
-  1200. 92-MILMASUNO.mp3
-  1201. 96-ELMUNDODEDOS.mp3
-  1202. 97-LAHISTORIADELOSPARESEIMPARES.mp3
-  1203. 106-UNMONTONDETRES.mp3
-  1204. 121-LOSDIEZMEJORES.mp3
-  1205. 124-MILMASUNO.mp3
-  1206. 130-LAMASGRANDE-MILMILMASUNO.mp3
-  1207. 133-LADIVERTIDATABLADEMULTIPLICARDELUNO.mp3
-  1208. 135-DIEZSALTOS.mp3
-  1209. 153-CUATROALAPISTA.mp3
-  1210. 157-HEROESCONCEROS.mp3
+牛津树1.5 (起始索引: 1172, 文件数量: 136)
+  1172. 5-1.mp3
+  1173. 5-2.mp3
+  1174. 5-3.mp3
+  1175. 5-4.mp3
+  1176. 5-5.mp3
+  1177. 5-6.mp3
+  1178. 5-7.mp3
+  1179. 5-8.mp3
+  1180. 5-9.mp3
+  1181. 5-10.mp3
+  1182. 5-11.mp3
+  1183. 5-12.mp3
+  1184. 5-13.mp3
+  1185. 5-14.mp3
+  1186. 5-15.mp3
+  1187. 5-16.mp3
+  1188. 5-17.mp3
+  1189. 5-18.mp3
+  1190. 5-19.mp3
+  1191. 5-20.mp3
+  1192. 5-21.mp3
+  1193. 5-22.mp3
+  1194. 5-23.mp3
+  1195. 5-24.mp3
+  1196. 6-1 In the Garden.mp3
+  1197. 6-2 Kipper and the Giant.mp3
+  1198. 6-3 The Outing.mp3
+  1199. 6-4 Land Of The Dinosaurs.mp3
+  1200. 6-5 Robin Hood.mp3
+  1201. 6-6 The Treasure Chest.mp3
+  1202. 6-7 A Fright In The Night.mp3
+  1203. 6-8 Rotten Apples.mp3
+  1204. 6-9 The Laughing Princess.mp3
+  1205. 6-10 Christmas Adventure.mp3
+  1206. 6-11 The Go-kart Race.mp3
+  1207. 6-12 The Shiny Key.mp3
+  1208. 6-13 Paris Adventure.mp3
+  1209. 6-14 The Stolen Crown Part 1.mp3
+  1210. 6-15 The Stolen Crown Part 2.mp3
+  1211. 6-16 Ship in trouble.mp3
+  1212. 6-17 Homework.mp3
+  1213. 6-18 Olympic Adventure.mp3
+  1214. 6-19 Dad's Grand Plan.mp3
+  1215. 6-20 Mirror Island.mp3
+  1216. 6-21 Don't Be Silly.mp3
+  1217. 6-22 Two left Feet.mp3
+  1218. 6-23 Land of Letters.mp3
+  1219. 6-24 On the Stage.mp3
+  1220. 6-25 The New Year Race.mp3
+  1221. 6-26 May Morning.mp3
+  1222. 6-27 The Bigfoot Mystery.mp3
+  1223. 7-1 Red Planet.mp3
+  1224. 7-2 Lost In The Jungle.mp3
+  1225. 7-3 The Broken Roof.mp3
+  1226. 7-4 The Lost Key.mp3
+  1227. 7-5 The Willow Pattern Plot.mp3
+  1228. 7-6 Submarine Adventure.mp3
+  1229. 7-7 The Motorway.mp3
+  1230. 7-8 The Bully.mp3
+  1231. 7-9 The Hunt for Gold.mp3
+  1232. 7-10 Chinese Adventure.mp3
+  1233. 7-11 Roman Adventure.mp3
+  1234. 7-12 The Jigsaw Puzzle.mp3
+  1235. 7-13 The Power Cut.mp3
+  1236. 7-14 Australian Adventure.mp3
+  1237. 7-15 The Riddle Stone Part 1.mp3
+  1238. 7-16 The Riddle Stone Part 2.mp3
+  1239. 7-17 A Sea mystery.mp3
+  1240. 7-18 The Big Breakfast.mp3
+  1241. 7-19 The Joke Machine.mp3
+  1242. 7-20 The Portrait Problem.mp3
+  1243. 7-21 A Tall Tale.mp3
+  1244. 7-22 Detective Adventure.mp3
+  1245. 7-23 The Time Capsule.mp3
+  1246. 7-24 Holiday in Japan.mp3
+  1247. 7-25 Magic Tricks.mp3
+  1248. 8-1 The Kidnappers.mp3
+  1249. 8-2 Viking Adventure.mp3
+  1250. 8-3 The Rainbow Machine.mp3
+  1251. 8-4 The Flying Carpet.mp3
+  1252. 8-5 A Day in London.mp3
+  1253. 8-6 Victorian Adventure.mp3
+  1254. 8-7 Pocket Money.mp3
+  1255. 8-8 The Evil Genie.mp3
+  1256. 8-9 Save Floppy!.mp3
+  1257. 8-10 What Was It Like.mp3
+  1258. 8-11 Flood!.mp3
+  1259. 8-12 Egyptian Adventure.mp3
+  1260. 8-13 The Ogre's Dinner.mp3
+  1261. 8-14 A Lucky Find.mp3
+  1262. 8-15 The Strange Old House.mp3
+  1263. 8-16 The Beehive Fence.mp3
+  1264. 8-17 The Secret Pop Star.mp3
+  1265. 8-18 A Good Turn.mp3
+  1266. 9-1 Green Island.mp3
+  1267. 9-2 Storm Castle.mp3
+  1268. 9-3 Super dog.mp3
+  1269. 9-4 The Litter Queen.mp3
+  1270. 9-5 The Quest.mp3
+  1271. 9-6 Survival Adventure.mp3
+  1272. 9-7 The Blue Eye.mp3
+  1273. 9-8 Rescue.mp3
+  1274. 9-9 Dutch Adventure.mp3
+  1275. 9-10 The Finest the Land.mp3
+  1276. 9-11 The Flying Machine.mp3
+  1277. 9-12 Key Trouble.mp3
+  1278. 9-13 The Travelling Players.mp3
+  1279. 9-14 Princes in the Tower.mp3
+  1280. 9-15 The Fair-haired Samurai.mp3
+  1281. 9-16 Fireball in the sky.mp3
+  1282. 9-17 The Journey.mp3
+  1283. 9-18 A knight in town.mp3
+  1284. Craig Saves the Day.mp3
+  1285. Dolphin Rescue.mp3
+  1286. Dragon Danger.mp3
+  1287. Egg Fried Rice.mp3
+  1288. Gran's New Blue Shoes.mp3
+  1289. Hairy-Scary Monster.mp3
+  1290. Hungry Floppy.mp3
+  1291. Husky Adventure.mp3
+  1292. Ice City.mp3
+  1293. Looking After Gran.mp3
+  1294. Missing!.mp3
+  1295. Mountain Rescue.mp3
+  1296. Quick! Quick!.mp3
+  1297. Save Pudding Wood.mp3
+  1298. Seasick.mp3
+  1299. Secret of the Sands.mp3
+  1300. The Lost Voice.mp3
+  1301. The Moon Jet.mp3
+  1302. The Raft Race.mp3
+  1303. The Red Coat.mp3
+  1304. The Spaceship.mp3
+  1305. Trapped!.mp3
+  1306. Uncle Max.mp3
+  1307. Wet Feet.mp3
 
-牛津树1.5 (起始索引: 1211, 文件数量: 136)
-  1211. 5-1.mp3
-  1212. 5-2.mp3
-  1213. 5-3.mp3
-  1214. 5-4.mp3
-  1215. 5-5.mp3
-  1216. 5-6.mp3
-  1217. 5-7.mp3
-  1218. 5-8.mp3
-  1219. 5-9.mp3
-  1220. 5-10.mp3
-  1221. 5-11.mp3
-  1222. 5-12.mp3
-  1223. 5-13.mp3
-  1224. 5-14.mp3
-  1225. 5-15.mp3
-  1226. 5-16.mp3
-  1227. 5-17.mp3
-  1228. 5-18.mp3
-  1229. 5-19.mp3
-  1230. 5-20.mp3
-  1231. 5-21.mp3
-  1232. 5-22.mp3
-  1233. 5-23.mp3
-  1234. 5-24.mp3
-  1235. 6-1 In the Garden.mp3
-  1236. 6-2 Kipper and the Giant.mp3
-  1237. 6-3 The Outing.mp3
-  1238. 6-4 Land Of The Dinosaurs.mp3
-  1239. 6-5 Robin Hood.mp3
-  1240. 6-6 The Treasure Chest.mp3
-  1241. 6-7 A Fright In The Night.mp3
-  1242. 6-8 Rotten Apples.mp3
-  1243. 6-9 The Laughing Princess.mp3
-  1244. 6-10 Christmas Adventure.mp3
-  1245. 6-11 The Go-kart Race.mp3
-  1246. 6-12 The Shiny Key.mp3
-  1247. 6-13 Paris Adventure.mp3
-  1248. 6-14 The Stolen Crown Part 1.mp3
-  1249. 6-15 The Stolen Crown Part 2.mp3
-  1250. 6-16 Ship in trouble.mp3
-  1251. 6-17 Homework.mp3
-  1252. 6-18 Olympic Adventure.mp3
-  1253. 6-19 Dad's Grand Plan.mp3
-  1254. 6-20 Mirror Island.mp3
-  1255. 6-21 Don't Be Silly.mp3
-  1256. 6-22 Two left Feet.mp3
-  1257. 6-23 Land of Letters.mp3
-  1258. 6-24 On the Stage.mp3
-  1259. 6-25 The New Year Race.mp3
-  1260. 6-26 May Morning.mp3
-  1261. 6-27 The Bigfoot Mystery.mp3
-  1262. 7-1 Red Planet.mp3
-  1263. 7-2 Lost In The Jungle.mp3
-  1264. 7-3 The Broken Roof.mp3
-  1265. 7-4 The Lost Key.mp3
-  1266. 7-5 The Willow Pattern Plot.mp3
-  1267. 7-6 Submarine Adventure.mp3
-  1268. 7-7 The Motorway.mp3
-  1269. 7-8 The Bully.mp3
-  1270. 7-9 The Hunt for Gold.mp3
-  1271. 7-10 Chinese Adventure.mp3
-  1272. 7-11 Roman Adventure.mp3
-  1273. 7-12 The Jigsaw Puzzle.mp3
-  1274. 7-13 The Power Cut.mp3
-  1275. 7-14 Australian Adventure.mp3
-  1276. 7-15 The Riddle Stone Part 1.mp3
-  1277. 7-16 The Riddle Stone Part 2.mp3
-  1278. 7-17 A Sea mystery.mp3
-  1279. 7-18 The Big Breakfast.mp3
-  1280. 7-19 The Joke Machine.mp3
-  1281. 7-20 The Portrait Problem.mp3
-  1282. 7-21 A Tall Tale.mp3
-  1283. 7-22 Detective Adventure.mp3
-  1284. 7-23 The Time Capsule.mp3
-  1285. 7-24 Holiday in Japan.mp3
-  1286. 7-25 Magic Tricks.mp3
-  1287. 8-1 The Kidnappers.mp3
-  1288. 8-2 Viking Adventure.mp3
-  1289. 8-3 The Rainbow Machine.mp3
-  1290. 8-4 The Flying Carpet.mp3
-  1291. 8-5 A Day in London.mp3
-  1292. 8-6 Victorian Adventure.mp3
-  1293. 8-7 Pocket Money.mp3
-  1294. 8-8 The Evil Genie.mp3
-  1295. 8-9 Save Floppy!.mp3
-  1296. 8-10 What Was It Like.mp3
-  1297. 8-11 Flood!.mp3
-  1298. 8-12 Egyptian Adventure.mp3
-  1299. 8-13 The Ogre's Dinner.mp3
-  1300. 8-14 A Lucky Find.mp3
-  1301. 8-15 The Strange Old House.mp3
-  1302. 8-16 The Beehive Fence.mp3
-  1303. 8-17 The Secret Pop Star.mp3
-  1304. 8-18 A Good Turn.mp3
-  1305. 9-1 Green Island.mp3
-  1306. 9-2 Storm Castle.mp3
-  1307. 9-3 Super dog.mp3
-  1308. 9-4 The Litter Queen.mp3
-  1309. 9-5 The Quest.mp3
-  1310. 9-6 Survival Adventure.mp3
-  1311. 9-7 The Blue Eye.mp3
-  1312. 9-8 Rescue.mp3
-  1313. 9-9 Dutch Adventure.mp3
-  1314. 9-10 The Finest the Land.mp3
-  1315. 9-11 The Flying Machine.mp3
-  1316. 9-12 Key Trouble.mp3
-  1317. 9-13 The Travelling Players.mp3
-  1318. 9-14 Princes in the Tower.mp3
-  1319. 9-15 The Fair-haired Samurai.mp3
-  1320. 9-16 Fireball in the sky.mp3
-  1321. 9-17 The Journey.mp3
-  1322. 9-18 A knight in town.mp3
-  1323. Craig Saves the Day.mp3
-  1324. Dolphin Rescue.mp3
-  1325. Dragon Danger.mp3
-  1326. Egg Fried Rice.mp3
-  1327. Gran's New Blue Shoes.mp3
-  1328. Hairy-Scary Monster.mp3
-  1329. Hungry Floppy.mp3
-  1330. Husky Adventure.mp3
-  1331. Ice City.mp3
-  1332. Looking After Gran.mp3
-  1333. Missing!.mp3
-  1334. Mountain Rescue.mp3
-  1335. Quick! Quick!.mp3
-  1336. Save Pudding Wood.mp3
-  1337. Seasick.mp3
-  1338. Secret of the Sands.mp3
-  1339. The Lost Voice.mp3
-  1340. The Moon Jet.mp3
-  1341. The Raft Race.mp3
-  1342. The Red Coat.mp3
-  1343. The Spaceship.mp3
-  1344. Trapped!.mp3
-  1345. Uncle Max.mp3
-  1346. Wet Feet.mp3
+牛津树23x (起始索引: 1308, 文件数量: 48)
+  1308. 2.5x8-1 The Kidnappers.mp3
+  1309. 2.5x8-2 Viking Adventure.mp3
+  1310. 2.5x8-3 The Rainbow Machine.mp3
+  1311. 2.5x8-4 The Flying Carpet.mp3
+  1312. 2.5x8-5 A Day in London.mp3
+  1313. 2.5x8-6 Victorian Adventure.mp3
+  1314. 2.5x8-7 Pocket Money.mp3
+  1315. 2.5x8-8 The Evil Genie.mp3
+  1316. 2.5x8-9 Save Floppy!.mp3
+  1317. 2.5x8-10 What Was It Like.mp3
+  1318. 2.5x8-11 Flood!.mp3
+  1319. 2.5x8-12 Egyptian Adventure.mp3
+  1320. 2.5x9-1 Green Island.mp3
+  1321. 2.5x9-2 Storm Castle.mp3
+  1322. 2.5x9-3 Super dog.mp3
+  1323. 2.5x9-4 The Litter Queen.mp3
+  1324. 2.5x9-5 The Quest.mp3
+  1325. 2.5x9-6 Survival Adventure.mp3
+  1326. 2.5x9-7 The Blue Eye.mp3
+  1327. 2.5x9-8 Rescue.mp3
+  1328. 2.5x9-9 Dutch Adventure.mp3
+  1329. 2.5x9-10 The Finest the Land.mp3
+  1330. 2.5x9-11 The Flying Machine.mp3
+  1331. 2.5x9-12 Key Trouble.mp3
+  1332. 2x8-1 The Kidnappers.mp3
+  1333. 2x8-2 Viking Adventure.mp3
+  1334. 2x8-3 The Rainbow Machine.mp3
+  1335. 2x8-4 The Flying Carpet.mp3
+  1336. 2x8-5 A Day in London.mp3
+  1337. 2x8-6 Victorian Adventure.mp3
+  1338. 2x8-7 Pocket Money.mp3
+  1339. 2x8-8 The Evil Genie.mp3
+  1340. 2x8-9 Save Floppy!.mp3
+  1341. 2x8-10 What Was It Like.mp3
+  1342. 2x8-11 Flood!.mp3
+  1343. 2x8-12 Egyptian Adventure.mp3
+  1344. 2x9-1 Green Island.mp3
+  1345. 2x9-2 Storm Castle.mp3
+  1346. 2x9-3 Super dog.mp3
+  1347. 2x9-4 The Litter Queen.mp3
+  1348. 2x9-5 The Quest.mp3
+  1349. 2x9-6 Survival Adventure.mp3
+  1350. 2x9-7 The Blue Eye.mp3
+  1351. 2x9-8 Rescue.mp3
+  1352. 2x9-9 Dutch Adventure.mp3
+  1353. 2x9-10 The Finest the Land.mp3
+  1354. 2x9-11 The Flying Machine.mp3
+  1355. 2x9-12 Key Trouble.mp3
 
-牛津树23x (起始索引: 1347, 文件数量: 48)
-  1347. 2.5x8-1 The Kidnappers.mp3
-  1348. 2.5x8-2 Viking Adventure.mp3
-  1349. 2.5x8-3 The Rainbow Machine.mp3
-  1350. 2.5x8-4 The Flying Carpet.mp3
-  1351. 2.5x8-5 A Day in London.mp3
-  1352. 2.5x8-6 Victorian Adventure.mp3
-  1353. 2.5x8-7 Pocket Money.mp3
-  1354. 2.5x8-8 The Evil Genie.mp3
-  1355. 2.5x8-9 Save Floppy!.mp3
-  1356. 2.5x8-10 What Was It Like.mp3
-  1357. 2.5x8-11 Flood!.mp3
-  1358. 2.5x8-12 Egyptian Adventure.mp3
-  1359. 2.5x9-1 Green Island.mp3
-  1360. 2.5x9-2 Storm Castle.mp3
-  1361. 2.5x9-3 Super dog.mp3
-  1362. 2.5x9-4 The Litter Queen.mp3
-  1363. 2.5x9-5 The Quest.mp3
-  1364. 2.5x9-6 Survival Adventure.mp3
-  1365. 2.5x9-7 The Blue Eye.mp3
-  1366. 2.5x9-8 Rescue.mp3
-  1367. 2.5x9-9 Dutch Adventure.mp3
-  1368. 2.5x9-10 The Finest the Land.mp3
-  1369. 2.5x9-11 The Flying Machine.mp3
-  1370. 2.5x9-12 Key Trouble.mp3
-  1371. 2x8-1 The Kidnappers.mp3
-  1372. 2x8-2 Viking Adventure.mp3
-  1373. 2x8-3 The Rainbow Machine.mp3
-  1374. 2x8-4 The Flying Carpet.mp3
-  1375. 2x8-5 A Day in London.mp3
-  1376. 2x8-6 Victorian Adventure.mp3
-  1377. 2x8-7 Pocket Money.mp3
-  1378. 2x8-8 The Evil Genie.mp3
-  1379. 2x8-9 Save Floppy!.mp3
-  1380. 2x8-10 What Was It Like.mp3
-  1381. 2x8-11 Flood!.mp3
-  1382. 2x8-12 Egyptian Adventure.mp3
-  1383. 2x9-1 Green Island.mp3
-  1384. 2x9-2 Storm Castle.mp3
-  1385. 2x9-3 Super dog.mp3
-  1386. 2x9-4 The Litter Queen.mp3
-  1387. 2x9-5 The Quest.mp3
-  1388. 2x9-6 Survival Adventure.mp3
-  1389. 2x9-7 The Blue Eye.mp3
-  1390. 2x9-8 Rescue.mp3
-  1391. 2x9-9 Dutch Adventure.mp3
-  1392. 2x9-10 The Finest the Land.mp3
-  1393. 2x9-11 The Flying Machine.mp3
-  1394. 2x9-12 Key Trouble.mp3
+WolfooLucy_mp3 (起始索引: 1356, 文件数量: 16)
 
-WolfooLucy_mp3 (起始索引: 1395, 文件数量: 16)
+WolfooLucy_1.3x (起始索引: 1372, 文件数量: 16)
 
-WolfooLucy_1.3x (起始索引: 1411, 文件数量: 16)
+WolfooLucy_1.8x (起始索引: 1388, 文件数量: 16)
 
-WolfooLucy_1.8x (起始索引: 1427, 文件数量: 16)
+CleoYCunquin_1.3x (起始索引: 1404, 文件数量: 78)
+  1404. 01 - El estreno - 首映1.3x.mp3
+  1405. 02 - Atrapafantasma - 捉鬼达人1.3x.mp3
+  1406. 03 - Paseando a Pelusín - 带毛球散步1.3x.mp3
+  1407. 04 - Monstruas - 怪兽1.3x.mp3
+  1408. 05 - Doublé plié - 双起立小踢腿1.3x.mp3
+  1409. 06 - Elemental querida Colitas - 元素小姐与小尾巴1.3x.mp3
+  1410. 07 - Magic Cleo - 魔法可鲁1.3x.mp3
+  1411. 08 - El campeonato - 锦标赛1.3x.mp3
+  1412. 09 - La flor - 那朵花1.3x.mp3
+  1413. 10 - El diente volador - 飞牙1.3x.mp3
+  1414. 11 - Un día en la playa - 海滩的一天1.3x.mp3
+  1415. 12 - Lluvia de estrellas - 流星雨1.3x.mp3
+  1416. 13 - Superhéroes - 超级英雄1.3x.mp3
+  1417. 14 - Un día de sastre - 裁缝的一天1.3x.mp3
+  1418. 15 - Excavando - 挖掘1.3x.mp3
+  1419. 16 - Mi pequeña gran banda - 我的小小大乐队1.3x.mp3
+  1420. 17 - Suspenso en gimnasia - 体育课晕倒1.3x.mp3
+  1421. 18 - Fantasma enamorado - 恋爱的鬼魂1.3x.mp3
+  1422. 19 - La colmena - 蜂巢1.3x.mp3
+  1423. 20 - El proyecto de Teté - 特特的计划1.3x.mp3
+  1424. 21 - La pelota - 球1.3x.mp3
+  1425. 22 - El primer día de primavera - 第一个春天1.3x.mp3
+  1426. 23 - Feliz cumpleaños - 生日快乐1.3x.mp3
+  1427. 24 - La bici nueva - 新自行车1.3x.mp3
+  1428. 25 - El partidazo - 那场球赛1.3x.mp3
+  1429. 26 - Atrapado por las flores - 被花困住1.3x.mp3
+  1430. 27 - El accidente - 意外1.3x.mp3
+  1431. 28 - Una tarde de tele - 一个电视下午1.3x.mp3
+  1432. 29 - Por las ramas - 在树枝间1.3x.mp3
+  1433. 30 - Día de Navidad - 圣诞节1.3x.mp3
+  1434. 31 - El misterio de las verduras - 蔬菜谜案1.3x.mp3
+  1435. 32 - La carrera - 赛跑1.3x.mp3
+  1436. 33 - La helada - 冰冻1.3x.mp3
+  1437. 34 - Juguete-emergencias - 玩具急救队1.3x.mp3
+  1438. 35 - Al cole - 上学去1.3x.mp3
+  1439. 36 - ¿Me traes mi juguete？ - 能帮我拿玩具吗？1.3x.mp3
+  1440. 37 - ¡Quiero un zumo! - 我想要果汁！1.3x.mp3
+  1441. 38 - El álbum - 相册1.3x.mp3
+  1442. 39 - El secreto está en la pizza - 秘密在披萨里1.3x.mp3
+  1443. 40 - Aventura en el mar - 海上冒险1.3x.mp3
+  1444. 41 - ¡No quiero pintar! - 我不想画画！1.3x.mp3
+  1445. 42 - ¡Siéntate! - 坐下！1.3x.mp3
+  1446. 43 - Ella, caballera - 她是女骑士1.3x.mp3
+  1447. 44 - Todos contra Cleo - 全员对抗Cleo1.3x.mp3
+  1448. 45 - Una pesadilla de Halloween - 万圣节噩梦1.3x.mp3
+  1449. 46 - Avioncitos de papel - 纸飞机1.3x.mp3
+  1450. 47 - La leyenda del capitán garra - 坏船长加拉的传说1.3x.mp3
+  1451. 48 - El día de piscina - 泳池之日1.3x.mp3
+  1452. 49 - Policías y ladronzuelos - 警察和小偷1.3x.mp3
+  1453. 50 - Día de riego - 浇水日1.3x.mp3
+  1454. 51 - La flauta - 笛子1.3x.mp3
+  1455. 52 - ¡Que viene el lobo! - 狼来了！1.3x.mp3
+  1456. 53 - La nave - 宇宙飞船1.3x.mp3
+  1457. 54 - Búsqueda helada - 冰天雪地寻宝1.3x.mp3
+  1458. 55 - Mariesfinge - 海妖玛丽1.3x.mp3
+  1459. 56 - El huevo - 鸡蛋1.3x.mp3
+  1460. 57 - El videojuego - 电子游戏1.3x.mp3
+  1461. 58 - Goles sobre patines - 轮滑进球1.3x.mp3
+  1462. 59 - A todo hielo - 全垒打！冰上作战1.3x.mp3
+  1463. 60 - El circo de Cleo - Cleo的马戏团1.3x.mp3
+  1464. 61 - Nos vamos de vacaciones - 我们去度假1.3x.mp3
+  1465. 62 - Aventura al atardecer - 日落冒险1.3x.mp3
+  1466. 63 - La reforma - 大改造1.3x.mp3
+  1467. 64 - Nos vamos de cumple - 我们去生日会1.3x.mp3
+  1468. 65 - Las gafas de Teté - 特特的眼镜1.3x.mp3
+  1469. 66 - El gran huevo de Odín - 奥丁的大鸡蛋1.3x.mp3
+  1470. 67 - Escuela de monstruos - 怪兽学校1.3x.mp3
+  1471. 68 - Un mundo gigante - 巨大的世界1.3x.mp3
+  1472. 69 - Una nueva amiga - 新朋友1.3x.mp3
+  1473. 70 - Tesoros bajo la arena - 沙下的宝藏1.3x.mp3
+  1474. 71 - Juegos helados - 冰上游戏1.3x.mp3
+  1475. 72 - El misterio del cobertizo - 小棚屋之谜1.3x.mp3
+  1476. 73 - ¡Salvemos el bosque! - 拯救森林！1.3x.mp3
+  1477. 74 - El baile - 舞蹈1.3x.mp3
+  1478. 75 - Un pícnic en el bosque - 森林野餐1.3x.mp3
+  1479. 76 - Di patata - 说土豆1.3x.mp3
+  1480. 77 - ¡No te rasques! - 别挠我！1.3x.mp3
+  1481. 78 - El apagón - 大停电1.3x.mp3
 
-CleoYCunquin_1.3x (起始索引: 1443, 文件数量: 78)
-  1443. 01 - El estreno - 首映1.3x.mp3
-  1444. 02 - Atrapafantasma - 捉鬼达人1.3x.mp3
-  1445. 03 - Paseando a Pelusín - 带毛球散步1.3x.mp3
-  1446. 04 - Monstruas - 怪兽1.3x.mp3
-  1447. 05 - Doublé plié - 双起立小踢腿1.3x.mp3
-  1448. 06 - Elemental querida Colitas - 元素小姐与小尾巴1.3x.mp3
-  1449. 07 - Magic Cleo - 魔法可鲁1.3x.mp3
-  1450. 08 - El campeonato - 锦标赛1.3x.mp3
-  1451. 09 - La flor - 那朵花1.3x.mp3
-  1452. 10 - El diente volador - 飞牙1.3x.mp3
-  1453. 11 - Un día en la playa - 海滩的一天1.3x.mp3
-  1454. 12 - Lluvia de estrellas - 流星雨1.3x.mp3
-  1455. 13 - Superhéroes - 超级英雄1.3x.mp3
-  1456. 14 - Un día de sastre - 裁缝的一天1.3x.mp3
-  1457. 15 - Excavando - 挖掘1.3x.mp3
-  1458. 16 - Mi pequeña gran banda - 我的小小大乐队1.3x.mp3
-  1459. 17 - Suspenso en gimnasia - 体育课晕倒1.3x.mp3
-  1460. 18 - Fantasma enamorado - 恋爱的鬼魂1.3x.mp3
-  1461. 19 - La colmena - 蜂巢1.3x.mp3
-  1462. 20 - El proyecto de Teté - 特特的计划1.3x.mp3
-  1463. 21 - La pelota - 球1.3x.mp3
-  1464. 22 - El primer día de primavera - 第一个春天1.3x.mp3
-  1465. 23 - Feliz cumpleaños - 生日快乐1.3x.mp3
-  1466. 24 - La bici nueva - 新自行车1.3x.mp3
-  1467. 25 - El partidazo - 那场球赛1.3x.mp3
-  1468. 26 - Atrapado por las flores - 被花困住1.3x.mp3
-  1469. 27 - El accidente - 意外1.3x.mp3
-  1470. 28 - Una tarde de tele - 一个电视下午1.3x.mp3
-  1471. 29 - Por las ramas - 在树枝间1.3x.mp3
-  1472. 30 - Día de Navidad - 圣诞节1.3x.mp3
-  1473. 31 - El misterio de las verduras - 蔬菜谜案1.3x.mp3
-  1474. 32 - La carrera - 赛跑1.3x.mp3
-  1475. 33 - La helada - 冰冻1.3x.mp3
-  1476. 34 - Juguete-emergencias - 玩具急救队1.3x.mp3
-  1477. 35 - Al cole - 上学去1.3x.mp3
-  1478. 36 - ¿Me traes mi juguete？ - 能帮我拿玩具吗？1.3x.mp3
-  1479. 37 - ¡Quiero un zumo! - 我想要果汁！1.3x.mp3
-  1480. 38 - El álbum - 相册1.3x.mp3
-  1481. 39 - El secreto está en la pizza - 秘密在披萨里1.3x.mp3
-  1482. 40 - Aventura en el mar - 海上冒险1.3x.mp3
-  1483. 41 - ¡No quiero pintar! - 我不想画画！1.3x.mp3
-  1484. 42 - ¡Siéntate! - 坐下！1.3x.mp3
-  1485. 43 - Ella, caballera - 她是女骑士1.3x.mp3
-  1486. 44 - Todos contra Cleo - 全员对抗Cleo1.3x.mp3
-  1487. 45 - Una pesadilla de Halloween - 万圣节噩梦1.3x.mp3
-  1488. 46 - Avioncitos de papel - 纸飞机1.3x.mp3
-  1489. 47 - La leyenda del capitán garra - 坏船长加拉的传说1.3x.mp3
-  1490. 48 - El día de piscina - 泳池之日1.3x.mp3
-  1491. 49 - Policías y ladronzuelos - 警察和小偷1.3x.mp3
-  1492. 50 - Día de riego - 浇水日1.3x.mp3
-  1493. 51 - La flauta - 笛子1.3x.mp3
-  1494. 52 - ¡Que viene el lobo! - 狼来了！1.3x.mp3
-  1495. 53 - La nave - 宇宙飞船1.3x.mp3
-  1496. 54 - Búsqueda helada - 冰天雪地寻宝1.3x.mp3
-  1497. 55 - Mariesfinge - 海妖玛丽1.3x.mp3
-  1498. 56 - El huevo - 鸡蛋1.3x.mp3
-  1499. 57 - El videojuego - 电子游戏1.3x.mp3
-  1500. 58 - Goles sobre patines - 轮滑进球1.3x.mp3
-  1501. 59 - A todo hielo - 全垒打！冰上作战1.3x.mp3
-  1502. 60 - El circo de Cleo - Cleo的马戏团1.3x.mp3
-  1503. 61 - Nos vamos de vacaciones - 我们去度假1.3x.mp3
-  1504. 62 - Aventura al atardecer - 日落冒险1.3x.mp3
-  1505. 63 - La reforma - 大改造1.3x.mp3
-  1506. 64 - Nos vamos de cumple - 我们去生日会1.3x.mp3
-  1507. 65 - Las gafas de Teté - 特特的眼镜1.3x.mp3
-  1508. 66 - El gran huevo de Odín - 奥丁的大鸡蛋1.3x.mp3
-  1509. 67 - Escuela de monstruos - 怪兽学校1.3x.mp3
-  1510. 68 - Un mundo gigante - 巨大的世界1.3x.mp3
-  1511. 69 - Una nueva amiga - 新朋友1.3x.mp3
-  1512. 70 - Tesoros bajo la arena - 沙下的宝藏1.3x.mp3
-  1513. 71 - Juegos helados - 冰上游戏1.3x.mp3
-  1514. 72 - El misterio del cobertizo - 小棚屋之谜1.3x.mp3
-  1515. 73 - ¡Salvemos el bosque! - 拯救森林！1.3x.mp3
-  1516. 74 - El baile - 舞蹈1.3x.mp3
-  1517. 75 - Un pícnic en el bosque - 森林野餐1.3x.mp3
-  1518. 76 - Di patata - 说土豆1.3x.mp3
-  1519. 77 - ¡No te rasques! - 别挠我！1.3x.mp3
-  1520. 78 - El apagón - 大停电1.3x.mp3
+古诗词_75_80 (起始索引: 1482, 文件数量: 200)
+  1482. 001咏鹅.mp3
+  1483. 002江南.mp3
+  1484. 003画.mp3
+  1485. 004悯农（其二）锄禾日当午.mp3
+  1486. 005古朗月行.mp3
+  1487. 006风.mp3
+  1488. 007春晓.mp3
+  1489. 008赠汪伦.mp3
+  1490. 009静夜思.mp3
+  1491. 010寻隐者不遇.mp3
+  1492. 011池上.mp3
+  1493. 012小池.mp3
+  1494. 013画鸡.mp3
+  1495. 014梅花.mp3
+  1496. 015小儿垂钓.mp3
+  1497. 016登鹳雀楼.mp3
+  1498. 017望庐山瀑布.mp3
+  1499. 018江雪.mp3
+  1500. 019夜宿山寺.mp3
+  1501. 020敕勒歌.mp3
+  1502. 021村居.mp3
+  1503. 022咏柳.mp3
+  1504. 023赋得古原草送别.mp3
+  1505. 024晓出净慈寺送林子方.mp3
+  1506. 025绝句两个黄鹂鸣翠柳.mp3
+  1507. 026悯农（其一）春种一粒粟.mp3
+  1508. 027舟夜书所见.mp3
+  1509. 028所见.mp3
+  1510. 029山行.mp3
+  1511. 030赠刘景文.mp3
+  1512. 031夜书所见.mp3
+  1513. 032望天门山.mp3
+  1514. 033饮湖上初晴后雨.mp3
+  1515. 034望洞庭.mp3
+  1516. 035早发白帝城.mp3
+  1517. 036采莲曲.mp3
+  1518. 037司马光（正文）.mp3
+  1519. 038绝句迟日江山丽.mp3
+  1520. 039惠崇春江晚景.mp3
+  1521. 040三衢道中.mp3
+  1522. 041忆江南.mp3
+  1523. 042守株待兔（正文）.mp3
+  1524. 043元日.mp3
+  1525. 044清明.mp3
+  1526. 045九月九日忆山东兄弟.mp3
+  1527. 046滁州西涧.mp3
+  1528. 047大林寺桃花.mp3
+  1529. 048浪淘沙其七八月涛声吼地来.mp3
+  1530. 049鹿柴.mp3
+  1531. 050暮江吟.mp3
+  1532. 051题西林壁.mp3
+  1533. 052雪梅.mp3
+  1534. 053精卫填海（正文）.mp3
+  1535. 054嫦娥.mp3
+  1536. 055出塞.mp3
+  1537. 056凉州词古来征战几人回.mp3
+  1538. 057夏日绝句.mp3
+  1539. 058别董大.mp3
+  1540. 059王戎不取道旁李（正文）.mp3
+  1541. 060四时田园杂兴梅子金黄杏子肥.mp3
+  1542. 061宿新市徐公店.mp3
+  1543. 062清平乐村居.mp3
+  1544. 063卜算子咏梅.mp3
+  1545. 064江畔独步寻花.mp3
+  1546. 065蜂.mp3
+  1547. 066独坐敬亭山.mp3
+  1548. 067芙蓉楼送辛渐.mp3
+  1549. 068塞下曲（其三）月黑雁飞高.mp3
+  1550. 069墨梅.mp3
+  1551. 070囊萤夜读（正文）.mp3
+  1552. 071铁杵成针（正文）.mp3
+  1553. 072蝉.mp3
+  1554. 073乞巧.mp3
+  1555. 074示儿.mp3
+  1556. 075题临安邸.mp3
+  1557. 076己亥杂诗-九州生气恃风雷.mp3
+  1558. 077山居秋暝.mp3
+  1559. 078枫桥夜泊.mp3
+  1560. 079长相思.mp3
+  1561. 080渔歌子.mp3
+  1562. 081少年中国说（正文）.mp3
+  1563. 082古人谈读书一（正文）.mp3
+  1564. 083古人谈读书二（正文）.mp3
+  1565. 084古人谈读书三（正文）.mp3
+  1566. 085观书有感半亩方塘一鉴开.mp3
+  1567. 086观书有感其二.mp3
+  1568. 087四时田园杂兴昼出耘田夜绩麻.mp3
+  1569. 088稚子弄冰.mp3
+  1570. 089村晚.mp3
+  1571. 090游子吟.mp3
+  1572. 091鸟鸣涧.mp3
+  1573. 092从军行青海长云暗雪山.mp3
+  1574. 093秋夜将晓出篱门迎凉有感.mp3
+  1575. 094闻官军收河南河北.mp3
+  1576. 095凉州词春风不度玉门关.mp3
+  1577. 096黄鹤楼送孟浩然之广陵.mp3
+  1578. 097自相矛盾（正文）.mp3
+  1579. 098杨氏之子（正文）.mp3
+  1580. 099乡村四月.mp3
+  1581. 100宿建德江.mp3
+  1582. 101六月二十七日望湖楼醉书.mp3
+  1583. 102西江月夜行黄沙道中.mp3
+  1584. 103过故人庄.mp3
+  1585. 104七律长征.mp3
+  1586. 105菩萨蛮大柏地.mp3
+  1587. 106春日.mp3
+  1588. 107回乡偶书.mp3
+  1589. 108浪淘沙（其一）九曲黄河万里沙.mp3
+  1590. 109江南春.mp3
+  1591. 110书湖阴先生壁.mp3
+  1592. 111伯牙鼓琴（正文）.mp3
+  1593. 112书戴嵩画牛（正文）.mp3
+  1594. 113寒食.mp3
+  1595. 114迢迢牵牛星.mp3
+  1596. 115十五夜望月.mp3
+  1597. 116长歌行.mp3
+  1598. 117马诗.mp3
+  1599. 118石灰吟.mp3
+  1600. 119竹石.mp3
+  1601. 120学弈（正文）.mp3
+  1602. 121两小儿辩日（正文）.mp3
+  1603. 122采薇.mp3
+  1604. 123送元二使安西.mp3
+  1605. 124春夜喜雨.mp3
+  1606. 125早春呈水部张十八员外.mp3
+  1607. 126江上渔者.mp3
+  1608. 127泊船瓜洲.mp3
+  1609. 128游园不值.mp3
+  1610. 129卜算子送鲍浩然之浙东.mp3
+  1611. 130浣溪沙.mp3
+  1612. 131清平乐.mp3
+  1613. 132七步诗.mp3
+  1614. 133归园田居种豆南山下.mp3
+  1615. 134于易水送人.mp3
+  1616. 135送杜少府之任蜀州.mp3
+  1617. 136蜀中九日.mp3
+  1618. 137中秋月圆魄上寒空.mp3
+  1619. 138田园乐桃红复含宿雨.mp3
+  1620. 139杂诗（其二）君自故乡来.mp3
+  1621. 140山中送别.mp3
+  1622. 141少年行.mp3
+  1623. 142秋浦歌.mp3
+  1624. 143送友人.mp3
+  1625. 144峨眉山月歌.mp3
+  1626. 145闻王昌龄左迁龙标遥有此寄.mp3
+  1627. 146春夜洛城闻笛.mp3
+  1628. 147从军行百战沙场碎铁衣.mp3
+  1629. 148客中作.mp3
+  1630. 149塞上听吹笛.mp3
+  1631. 150塞下曲玉帛朝回望帝乡.mp3
+  1632. 151劝学.mp3
+  1633. 152江畔独步寻花黄四娘家花满溪.mp3
+  1634. 153赠花卿.mp3
+  1635. 154前出塞挽弓当挽强.mp3
+  1636. 155望岳.mp3
+  1637. 156春望.mp3
+  1638. 157江南逢李龟年.mp3
+  1639. 158绝句漫兴糁径杨花铺白毡.mp3
+  1640. 159八阵图.mp3
+  1641. 160月夜忆舍弟.mp3
+  1642. 161逢雪宿芙蓉山主人.mp3
+  1643. 162秋夜寄丘员外.mp3
+  1644. 163塞下曲（其二）林暗草惊风.mp3
+  1645. 164乌衣巷.mp3
+  1646. 165竹枝词.mp3
+  1647. 166秋词自古逢秋悲寂寥.mp3
+  1648. 167浪淘沙莫道谗言如浪深.mp3
+  1649. 168遗爱寺.mp3
+  1650. 169钱塘湖春行.mp3
+  1651. 170早梅.mp3
+  1652. 171菊花.mp3
+  1653. 172秋夕.mp3
+  1654. 173过华清宫绝句.mp3
+  1655. 174赤壁.mp3
+  1656. 175泊秦淮.mp3
+  1657. 176长安秋望.mp3
+  1658. 177乐游原.mp3
+  1659. 178贾生.mp3
+  1660. 179商山早行.mp3
+  1661. 180溪上遇雨其二.mp3
+  1662. 181山园小梅.mp3
+  1663. 182题花山寺壁.mp3
+  1664. 183钟山即事.mp3
+  1665. 184琴诗.mp3
+  1666. 185海棠.mp3
+  1667. 186登快阁.mp3
+  1668. 187雨中登岳阳楼望君山其一.mp3
+  1669. 188如梦令.mp3
+  1670. 189剑门道中遇微雨.mp3
+  1671. 190书愤.mp3
+  1672. 191十一月四日风雨大作.mp3
+  1673. 192初夏睡起.mp3
+  1674. 193过零丁洋.mp3
+  1675. 194今日歌.mp3
+  1676. 195题秋江独钓图.mp3
+  1677. 196论诗其二.mp3
+  1678. 197己亥杂诗-浩荡离愁白日斜.mp3
+  1679. 198赠梁任父同年.mp3
+  1680. 199狱中题壁.mp3
+  1681. 200无题.mp3
 
-古诗词_75_80 (起始索引: 1521, 文件数量: 200)
-  1521. 001咏鹅.mp3
-  1522. 002江南.mp3
-  1523. 003画.mp3
-  1524. 004悯农（其二）锄禾日当午.mp3
-  1525. 005古朗月行.mp3
-  1526. 006风.mp3
-  1527. 007春晓.mp3
-  1528. 008赠汪伦.mp3
-  1529. 009静夜思.mp3
-  1530. 010寻隐者不遇.mp3
-  1531. 011池上.mp3
-  1532. 012小池.mp3
-  1533. 013画鸡.mp3
-  1534. 014梅花.mp3
-  1535. 015小儿垂钓.mp3
-  1536. 016登鹳雀楼.mp3
-  1537. 017望庐山瀑布.mp3
-  1538. 018江雪.mp3
-  1539. 019夜宿山寺.mp3
-  1540. 020敕勒歌.mp3
-  1541. 021村居.mp3
-  1542. 022咏柳.mp3
-  1543. 023赋得古原草送别.mp3
-  1544. 024晓出净慈寺送林子方.mp3
-  1545. 025绝句两个黄鹂鸣翠柳.mp3
-  1546. 026悯农（其一）春种一粒粟.mp3
-  1547. 027舟夜书所见.mp3
-  1548. 028所见.mp3
-  1549. 029山行.mp3
-  1550. 030赠刘景文.mp3
-  1551. 031夜书所见.mp3
-  1552. 032望天门山.mp3
-  1553. 033饮湖上初晴后雨.mp3
-  1554. 034望洞庭.mp3
-  1555. 035早发白帝城.mp3
-  1556. 036采莲曲.mp3
-  1557. 037司马光（正文）.mp3
-  1558. 038绝句迟日江山丽.mp3
-  1559. 039惠崇春江晚景.mp3
-  1560. 040三衢道中.mp3
-  1561. 041忆江南.mp3
-  1562. 042守株待兔（正文）.mp3
-  1563. 043元日.mp3
-  1564. 044清明.mp3
-  1565. 045九月九日忆山东兄弟.mp3
-  1566. 046滁州西涧.mp3
-  1567. 047大林寺桃花.mp3
-  1568. 048浪淘沙其七八月涛声吼地来.mp3
-  1569. 049鹿柴.mp3
-  1570. 050暮江吟.mp3
-  1571. 051题西林壁.mp3
-  1572. 052雪梅.mp3
-  1573. 053精卫填海（正文）.mp3
-  1574. 054嫦娥.mp3
-  1575. 055出塞.mp3
-  1576. 056凉州词古来征战几人回.mp3
-  1577. 057夏日绝句.mp3
-  1578. 058别董大.mp3
-  1579. 059王戎不取道旁李（正文）.mp3
-  1580. 060四时田园杂兴梅子金黄杏子肥.mp3
-  1581. 061宿新市徐公店.mp3
-  1582. 062清平乐村居.mp3
-  1583. 063卜算子咏梅.mp3
-  1584. 064江畔独步寻花.mp3
-  1585. 065蜂.mp3
-  1586. 066独坐敬亭山.mp3
-  1587. 067芙蓉楼送辛渐.mp3
-  1588. 068塞下曲（其三）月黑雁飞高.mp3
-  1589. 069墨梅.mp3
-  1590. 070囊萤夜读（正文）.mp3
-  1591. 071铁杵成针（正文）.mp3
-  1592. 072蝉.mp3
-  1593. 073乞巧.mp3
-  1594. 074示儿.mp3
-  1595. 075题临安邸.mp3
-  1596. 076己亥杂诗-九州生气恃风雷.mp3
-  1597. 077山居秋暝.mp3
-  1598. 078枫桥夜泊.mp3
-  1599. 079长相思.mp3
-  1600. 080渔歌子.mp3
-  1601. 081少年中国说（正文）.mp3
-  1602. 082古人谈读书一（正文）.mp3
-  1603. 083古人谈读书二（正文）.mp3
-  1604. 084古人谈读书三（正文）.mp3
-  1605. 085观书有感半亩方塘一鉴开.mp3
-  1606. 086观书有感其二.mp3
-  1607. 087四时田园杂兴昼出耘田夜绩麻.mp3
-  1608. 088稚子弄冰.mp3
-  1609. 089村晚.mp3
-  1610. 090游子吟.mp3
-  1611. 091鸟鸣涧.mp3
-  1612. 092从军行青海长云暗雪山.mp3
-  1613. 093秋夜将晓出篱门迎凉有感.mp3
-  1614. 094闻官军收河南河北.mp3
-  1615. 095凉州词春风不度玉门关.mp3
-  1616. 096黄鹤楼送孟浩然之广陵.mp3
-  1617. 097自相矛盾（正文）.mp3
-  1618. 098杨氏之子（正文）.mp3
-  1619. 099乡村四月.mp3
-  1620. 100宿建德江.mp3
-  1621. 101六月二十七日望湖楼醉书.mp3
-  1622. 102西江月夜行黄沙道中.mp3
-  1623. 103过故人庄.mp3
-  1624. 104七律长征.mp3
-  1625. 105菩萨蛮大柏地.mp3
-  1626. 106春日.mp3
-  1627. 107回乡偶书.mp3
-  1628. 108浪淘沙（其一）九曲黄河万里沙.mp3
-  1629. 109江南春.mp3
-  1630. 110书湖阴先生壁.mp3
-  1631. 111伯牙鼓琴（正文）.mp3
-  1632. 112书戴嵩画牛（正文）.mp3
-  1633. 113寒食.mp3
-  1634. 114迢迢牵牛星.mp3
-  1635. 115十五夜望月.mp3
-  1636. 116长歌行.mp3
-  1637. 117马诗.mp3
-  1638. 118石灰吟.mp3
-  1639. 119竹石.mp3
-  1640. 120学弈（正文）.mp3
-  1641. 121两小儿辩日（正文）.mp3
-  1642. 122采薇.mp3
-  1643. 123送元二使安西.mp3
-  1644. 124春夜喜雨.mp3
-  1645. 125早春呈水部张十八员外.mp3
-  1646. 126江上渔者.mp3
-  1647. 127泊船瓜洲.mp3
-  1648. 128游园不值.mp3
-  1649. 129卜算子送鲍浩然之浙东.mp3
-  1650. 130浣溪沙.mp3
-  1651. 131清平乐.mp3
-  1652. 132七步诗.mp3
-  1653. 133归园田居种豆南山下.mp3
-  1654. 134于易水送人.mp3
-  1655. 135送杜少府之任蜀州.mp3
-  1656. 136蜀中九日.mp3
-  1657. 137中秋月圆魄上寒空.mp3
-  1658. 138田园乐桃红复含宿雨.mp3
-  1659. 139杂诗（其二）君自故乡来.mp3
-  1660. 140山中送别.mp3
-  1661. 141少年行.mp3
-  1662. 142秋浦歌.mp3
-  1663. 143送友人.mp3
-  1664. 144峨眉山月歌.mp3
-  1665. 145闻王昌龄左迁龙标遥有此寄.mp3
-  1666. 146春夜洛城闻笛.mp3
-  1667. 147从军行百战沙场碎铁衣.mp3
-  1668. 148客中作.mp3
-  1669. 149塞上听吹笛.mp3
-  1670. 150塞下曲玉帛朝回望帝乡.mp3
-  1671. 151劝学.mp3
-  1672. 152江畔独步寻花黄四娘家花满溪.mp3
-  1673. 153赠花卿.mp3
-  1674. 154前出塞挽弓当挽强.mp3
-  1675. 155望岳.mp3
-  1676. 156春望.mp3
-  1677. 157江南逢李龟年.mp3
-  1678. 158绝句漫兴糁径杨花铺白毡.mp3
-  1679. 159八阵图.mp3
-  1680. 160月夜忆舍弟.mp3
-  1681. 161逢雪宿芙蓉山主人.mp3
-  1682. 162秋夜寄丘员外.mp3
-  1683. 163塞下曲（其二）林暗草惊风.mp3
-  1684. 164乌衣巷.mp3
-  1685. 165竹枝词.mp3
-  1686. 166秋词自古逢秋悲寂寥.mp3
-  1687. 167浪淘沙莫道谗言如浪深.mp3
-  1688. 168遗爱寺.mp3
-  1689. 169钱塘湖春行.mp3
-  1690. 170早梅.mp3
-  1691. 171菊花.mp3
-  1692. 172秋夕.mp3
-  1693. 173过华清宫绝句.mp3
-  1694. 174赤壁.mp3
-  1695. 175泊秦淮.mp3
-  1696. 176长安秋望.mp3
-  1697. 177乐游原.mp3
-  1698. 178贾生.mp3
-  1699. 179商山早行.mp3
-  1700. 180溪上遇雨其二.mp3
-  1701. 181山园小梅.mp3
-  1702. 182题花山寺壁.mp3
-  1703. 183钟山即事.mp3
-  1704. 184琴诗.mp3
-  1705. 185海棠.mp3
-  1706. 186登快阁.mp3
-  1707. 187雨中登岳阳楼望君山其一.mp3
-  1708. 188如梦令.mp3
-  1709. 189剑门道中遇微雨.mp3
-  1710. 190书愤.mp3
-  1711. 191十一月四日风雨大作.mp3
-  1712. 192初夏睡起.mp3
-  1713. 193过零丁洋.mp3
-  1714. 194今日歌.mp3
-  1715. 195题秋江独钓图.mp3
-  1716. 196论诗其二.mp3
-  1717. 197己亥杂诗-浩荡离愁白日斜.mp3
-  1718. 198赠梁任父同年.mp3
-  1719. 199狱中题壁.mp3
-  1720. 200无题.mp3
+小学必背古诗75首 (起始索引: 1682, 文件数量: 75)
+  1682. 1 江南.mp3
+  1683. 2 长歌行.mp3
+  1684. 3 敕勒歌.mp3
+  1685. 4 咏鹅.mp3
+  1686. 5 风.mp3
+  1687. 6 咏柳.mp3
+  1688. 7 回乡偶书 .mp3
+  1689. 8 凉州词.mp3
+  1690. 9 登鹳雀楼.mp3
+  1691. 10 春晓.mp3
+  1692. 11 凉州词.mp3
+  1693. 12 出塞.mp3
+  1694. 13 芙蓉楼送辛渐.mp3
+  1695. 14 鹿柴.mp3
+  1696. 15 送元二使安西.mp3
+  1697. 16 九月九日忆山东兄弟.mp3
+  1698. 17 静夜思.mp3
+  1699. 18 古朗月行.mp3
+  1700. 19 望庐山瀑布.mp3
+  1701. 20 赠汪伦.mp3
+  1702. 21 黄鹤楼送孟浩然之广陵.mp3
+  1703. 22 早发白帝城.mp3
+  1704. 23 望天门山.mp3
+  1705. 24 别董大.mp3
+  1706. 25 绝句.mp3
+  1707. 26 春夜喜雨.mp3
+  1708. 27 绝句.mp3
+  1709. 28 江畔独步寻花.mp3
+  1710. 29 枫桥夜泊.mp3
+  1711. 30 滁州西涧.mp3
+  1712. 31 游子吟.mp3
+  1713. 32 早春呈水部张十八员外.mp3
+  1714. 33 渔歌子.mp3
+  1715. 34 塞下曲.mp3
+  1716. 35 望洞庭.mp3
+  1717. 36 浪淘沙.mp3
+  1718. 37 赋得古原草送别.mp3
+  1719. 38 池上.mp3
+  1720. 39 忆江南.mp3
+  1721. 40 小儿垂钓.mp3
+  1722. 41 悯农（之一）.mp3
+  1723. 42 悯农（之二）.mp3
+  1724. 43 江雪.mp3
+  1725. 44 寻隐者不遇.mp3
+  1726. 45 山行.mp3
+  1727. 46 清明.mp3
+  1728. 47 江南春.mp3
+  1729. 48 蜂.mp3
+  1730. 49 江上渔者.mp3
+  1731. 50 元日.mp3
+  1732. 51 泊船瓜洲.mp3
+  1733. 52 书湖阴先生壁.mp3
+  1734. 53 六月二十七日望湖楼醉书.mp3
+  1735. 54 饮湖上初晴后雨.mp3
+  1736. 55 惠崇《春江晚景》.mp3
+  1737. 56 题西林壁.mp3
+  1738. 57 夏日绝句.mp3
+  1739. 58 三衢道中.mp3
+  1740. 59 示儿.mp3
+  1741. 60 秋夜将晓出篱门迎凉有感.mp3
+  1742. 61 四时田园杂兴（之一）.mp3
+  1743. 62 四时田园杂兴（之二）.mp3
+  1744. 63 小池.mp3
+  1745. 64 晓出净慈寺送林子方.mp3
+  1746. 65 春日.mp3
+  1747. 66 观书有感.mp3
+  1748. 67 题临安邸.mp3
+  1749. 68 游园不值.mp3
+  1750. 69 乡村四月.mp3
+  1751. 70 墨梅.mp3
+  1752. 71 石灰吟.mp3
+  1753. 72 竹石.mp3
+  1754. 73 所见.mp3
+  1755. 74 村居.mp3
+  1756. 75 己亥杂诗.mp3
 
-小学必背古诗75首 (起始索引: 1721, 文件数量: 75)
-  1721. 1 江南.mp3
-  1722. 2 长歌行.mp3
-  1723. 3 敕勒歌.mp3
-  1724. 4 咏鹅.mp3
-  1725. 5 风.mp3
-  1726. 6 咏柳.mp3
-  1727. 7 回乡偶书 .mp3
-  1728. 8 凉州词.mp3
-  1729. 9 登鹳雀楼.mp3
-  1730. 10 春晓.mp3
-  1731. 11 凉州词.mp3
-  1732. 12 出塞.mp3
-  1733. 13 芙蓉楼送辛渐.mp3
-  1734. 14 鹿柴.mp3
-  1735. 15 送元二使安西.mp3
-  1736. 16 九月九日忆山东兄弟.mp3
-  1737. 17 静夜思.mp3
-  1738. 18 古朗月行.mp3
-  1739. 19 望庐山瀑布.mp3
-  1740. 20 赠汪伦.mp3
-  1741. 21 黄鹤楼送孟浩然之广陵.mp3
-  1742. 22 早发白帝城.mp3
-  1743. 23 望天门山.mp3
-  1744. 24 别董大.mp3
-  1745. 25 绝句.mp3
-  1746. 26 春夜喜雨.mp3
-  1747. 27 绝句.mp3
-  1748. 28 江畔独步寻花.mp3
-  1749. 29 枫桥夜泊.mp3
-  1750. 30 滁州西涧.mp3
-  1751. 31 游子吟.mp3
-  1752. 32 早春呈水部张十八员外.mp3
-  1753. 33 渔歌子.mp3
-  1754. 34 塞下曲.mp3
-  1755. 35 望洞庭.mp3
-  1756. 36 浪淘沙.mp3
-  1757. 37 赋得古原草送别.mp3
-  1758. 38 池上.mp3
-  1759. 39 忆江南.mp3
-  1760. 40 小儿垂钓.mp3
-  1761. 41 悯农（之一）.mp3
-  1762. 42 悯农（之二）.mp3
-  1763. 43 江雪.mp3
-  1764. 44 寻隐者不遇.mp3
-  1765. 45 山行.mp3
-  1766. 46 清明.mp3
-  1767. 47 江南春.mp3
-  1768. 48 蜂.mp3
-  1769. 49 江上渔者.mp3
-  1770. 50 元日.mp3
-  1771. 51 泊船瓜洲.mp3
-  1772. 52 书湖阴先生壁.mp3
-  1773. 53 六月二十七日望湖楼醉书.mp3
-  1774. 54 饮湖上初晴后雨.mp3
-  1775. 55 惠崇《春江晚景》.mp3
-  1776. 56 题西林壁.mp3
-  1777. 57 夏日绝句.mp3
-  1778. 58 三衢道中.mp3
-  1779. 59 示儿.mp3
-  1780. 60 秋夜将晓出篱门迎凉有感.mp3
-  1781. 61 四时田园杂兴（之一）.mp3
-  1782. 62 四时田园杂兴（之二）.mp3
-  1783. 63 小池.mp3
-  1784. 64 晓出净慈寺送林子方.mp3
-  1785. 65 春日.mp3
-  1786. 66 观书有感.mp3
-  1787. 67 题临安邸.mp3
-  1788. 68 游园不值.mp3
-  1789. 69 乡村四月.mp3
-  1790. 70 墨梅.mp3
-  1791. 71 石灰吟.mp3
-  1792. 72 竹石.mp3
-  1793. 73 所见.mp3
-  1794. 74 村居.mp3
-  1795. 75 己亥杂诗.mp3
+中国经典故事绘本第一辑 (起始索引: 1757, 文件数量: 10)
+  1757. 01-《百鸟朝凤》.mp3
+  1758. 02-《大禹治水》.mp3
+  1759. 03-《后羿射日》.mp3
+  1760. 04-《精卫填海》.mp3
+  1761. 05-《夸父逐日》.mp3
+  1762. 06-《年的传说》.mp3
+  1763. 07-《女娲补天》.mp3
+  1764. 08-《女娲造人》.mp3
+  1765. 09-《盘古开天辟地》.mp3
+  1766. 10-《神农尝百草》.mp3
 
-中国经典故事绘本第一辑 (起始索引: 1796, 文件数量: 10)
-  1796. 01-《百鸟朝凤》.mp3
-  1797. 02-《大禹治水》.mp3
-  1798. 03-《后羿射日》.mp3
-  1799. 04-《精卫填海》.mp3
-  1800. 05-《夸父逐日》.mp3
-  1801. 06-《年的传说》.mp3
-  1802. 07-《女娲补天》.mp3
-  1803. 08-《女娲造人》.mp3
-  1804. 09-《盘古开天辟地》.mp3
-  1805. 10-《神农尝百草》.mp3
+中国经典故事绘本第二辑 (起始索引: 1767, 文件数量: 10)
+  1767. 01-《八仙过海》.mp3
+  1768. 02-《嫦娥奔月》.mp3
+  1769. 03-《沉香救母》.mp3
+  1770. 04-《大闹天宫》.mp3
+  1771. 05-《木兰从军》.mp3
+  1772. 06-《哪吒闹海》.mp3
+  1773. 07-《牛郎织女》.mp3
+  1774. 08-《十二生肖》.mp3
+  1775. 09-《田螺姑娘》.mp3
+  1776. 10-《愚公移山》.mp3
 
-中国经典故事绘本第二辑 (起始索引: 1806, 文件数量: 10)
-  1806. 01-《八仙过海》.mp3
-  1807. 02-《嫦娥奔月》.mp3
-  1808. 03-《沉香救母》.mp3
-  1809. 04-《大闹天宫》.mp3
-  1810. 05-《木兰从军》.mp3
-  1811. 06-《哪吒闹海》.mp3
-  1812. 07-《牛郎织女》.mp3
-  1813. 08-《十二生肖》.mp3
-  1814. 09-《田螺姑娘》.mp3
-  1815. 10-《愚公移山》.mp3
+中国经典故事绘本第三辑 (起始索引: 1777, 文件数量: 20)
+  1777. 001-白蛇传说.mp3
+  1778. 002-杯弓蛇影.mp3
+  1779. 03-《曹冲称象》.mp3
+  1780. 04-《草船借箭》.mp3
+  1781. 05-《东郭先生和狼》.mp3
+  1782. 06-《高山流水》.mp3
+  1783. 07-《猴子捞月》.mp3
+  1784. 08-《狐假虎威》.mp3
+  1785. 09-《黄香温席》.mp3
+  1786. 10-《姜太公钓鱼》.mp3
+  1787. 11-《九色鹿》.mp3
+  1788. 12-《滥竽充数》.mp3
+  1789. 13-《老鼠嫁女》.mp3
+  1790. 14-《鲤鱼跳龙门》.mp3
+  1791. 15-《孟姜女哭长城》.mp3
+  1792. 16-《三个和尚》.mp3
+  1793. 17-《司马光砸缸》.mp3
+  1794. 18-《武松打虎》.mp3
+  1795. 19-《叶公好龙》.mp3
+  1796. 20-《岳母刺字》.mp3
 
-中国经典故事绘本第三辑 (起始索引: 1816, 文件数量: 20)
-  1816. 001-白蛇传说.mp3
-  1817. 002-杯弓蛇影.mp3
-  1818. 03-《曹冲称象》.mp3
-  1819. 04-《草船借箭》.mp3
-  1820. 05-《东郭先生和狼》.mp3
-  1821. 06-《高山流水》.mp3
-  1822. 07-《猴子捞月》.mp3
-  1823. 08-《狐假虎威》.mp3
-  1824. 09-《黄香温席》.mp3
-  1825. 10-《姜太公钓鱼》.mp3
-  1826. 11-《九色鹿》.mp3
-  1827. 12-《滥竽充数》.mp3
-  1828. 13-《老鼠嫁女》.mp3
-  1829. 14-《鲤鱼跳龙门》.mp3
-  1830. 15-《孟姜女哭长城》.mp3
-  1831. 16-《三个和尚》.mp3
-  1832. 17-《司马光砸缸》.mp3
-  1833. 18-《武松打虎》.mp3
-  1834. 19-《叶公好龙》.mp3
-  1835. 20-《岳母刺字》.mp3
+中国经典故事绘本第四辑 (起始索引: 1797, 文件数量: 20)
+  1797. 01-《才高八斗》.mp3
+  1798. 02-《道听途说》.mp3
+  1799. 03-《点石成金》.mp3
+  1800. 04-《画饼充饥》.mp3
+  1801. 05-《画蛇添足》.mp3
+  1802. 06-《鸡犬升天》.mp3
+  1803. 07-《金蝉脱壳》.mp3
+  1804. 08-《惊弓之鸟》.mp3
+  1805. 09-《井底之蛙》.mp3
+  1806. 10-《买椟还珠》.mp3
+  1807. 11-《盲人摸象》.mp3
+  1808. 12-《孟母三迁》.mp3
+  1809. 13-《妙笔生花》.mp3
+  1810. 14-《三顾茅庐》.mp3
+  1811. 15-《熟能生巧》.mp3
+  1812. 16-《亡羊补牢》.mp3
+  1813. 17-《望梅止渴》.mp3
+  1814. 18-《揠苗助长》.mp3
+  1815. 19-《与虎谋皮》.mp3
+  1816. 20-《纸上谈兵》.mp3
 
-中国经典故事绘本第四辑 (起始索引: 1836, 文件数量: 20)
-  1836. 01-《才高八斗》.mp3
-  1837. 02-《道听途说》.mp3
-  1838. 03-《点石成金》.mp3
-  1839. 04-《画饼充饥》.mp3
-  1840. 05-《画蛇添足》.mp3
-  1841. 06-《鸡犬升天》.mp3
-  1842. 07-《金蝉脱壳》.mp3
-  1843. 08-《惊弓之鸟》.mp3
-  1844. 09-《井底之蛙》.mp3
-  1845. 10-《买椟还珠》.mp3
-  1846. 11-《盲人摸象》.mp3
-  1847. 12-《孟母三迁》.mp3
-  1848. 13-《妙笔生花》.mp3
-  1849. 14-《三顾茅庐》.mp3
-  1850. 15-《熟能生巧》.mp3
-  1851. 16-《亡羊补牢》.mp3
-  1852. 17-《望梅止渴》.mp3
-  1853. 18-《揠苗助长》.mp3
-  1854. 19-《与虎谋皮》.mp3
-  1855. 20-《纸上谈兵》.mp3
+中国经典故事绘本第五辑 (起始索引: 1817, 文件数量: 20)
+  1817. 一饭千金.mp3
+  1818. 一鸣惊人.mp3
+  1819. 刻舟求剑.mp3
+  1820. 南辕北辙.mp3
+  1821. 夜郎自大.mp3
+  1822. 完璧归赵.mp3
+  1823. 对牛弹琴.mp3
+  1824. 掩耳盗铃.mp3
+  1825. 杞人忧天.mp3
+  1826. 田忌赛马.mp3
+  1827. 画龙点睛.mp3
+  1828. 百步穿杨.mp3
+  1829. 胸有成竹.mp3
+  1830. 自相矛盾.mp3
+  1831. 负荆请罪.mp3
+  1832. 邯郸学步.mp3
+  1833. 郑人买履.mp3
+  1834. 钻木取火.mp3
+  1835. 鹬蚌相争.mp3
+  1836. 黔驴技穷.mp3
 
-中国经典故事绘本第五辑 (起始索引: 1856, 文件数量: 20)
-  1856. 一饭千金.mp3
-  1857. 一鸣惊人.mp3
-  1858. 刻舟求剑.mp3
-  1859. 南辕北辙.mp3
-  1860. 夜郎自大.mp3
-  1861. 完璧归赵.mp3
-  1862. 对牛弹琴.mp3
-  1863. 掩耳盗铃.mp3
-  1864. 杞人忧天.mp3
-  1865. 田忌赛马.mp3
-  1866. 画龙点睛.mp3
-  1867. 百步穿杨.mp3
-  1868. 胸有成竹.mp3
-  1869. 自相矛盾.mp3
-  1870. 负荆请罪.mp3
-  1871. 邯郸学步.mp3
-  1872. 郑人买履.mp3
-  1873. 钻木取火.mp3
-  1874. 鹬蚌相争.mp3
-  1875. 黔驴技穷.mp3
+西游记1.6x (起始索引: 1837, 文件数量: 108)
+  1837. 001 The Monkey1.6x.mp3
+  1838. 002 The Waterfall Cave1.6x.mp3
+  1839. 003 Subodhi1.6x.mp3
+  1840. 004 Secret Formulas1.6x.mp3
+  1841. 005 The Demon of Chaos1.6x.mp3
+  1842. 006 The Dragon King1.6x.mp3
+  1843. 007 The Land of Darkness1.6x.mp3
+  1844. 008 A Job in Heaven1.6x.mp3
+  1845. 009 The Peach Garden1.6x.mp3
+  1846. 010 The Powerful Sage1.6x.mp3
+  1847. 011 Trouble in Heaven1.6x.mp3
+  1848. 012 The Bet1.6x.mp3
+  1849. 013 The True Scriptures1.6x.mp3
+  1850. 014 A Promise to Protect1.6x.mp3
+  1851. 015 Tea with a Dragon1.6x.mp3
+  1852. 016 Wukong Gets Tricked1.6x.mp3
+  1853. 017 The Dragon in the River1.6x.mp3
+  1854. 018 The Robe1.6x.mp3
+  1855. 019 An Evil Plan1.6x.mp3
+  1856. 020 The Black Bear Spirit1.6x.mp3
+  1857. 021 The Monster's Friend1.6x.mp3
+  1858. 022 A Very Strange Pill1.6x.mp3
+  1859. 023 Great Protectors1.6x.mp3
+  1860. 024 The Great King Yellow Wind1.6x.mp3
+  1861. 025 Powerful Wind Magic1.6x.mp3
+  1862. 026 The Monster in the River1.6x.mp3
+  1863. 027 The Ginseng Fruit1.6x.mp3
+  1864. 028 Wukong Leaves His Body1.6x.mp3
+  1865. 029 The Magic Sleeve1.6x.mp3
+  1866. 030 The Frying Pan1.6x.mp3
+  1867. 031 Guanyin's Vase1.6x.mp3
+  1868. 032 Lady Whitebone1.6x.mp3
+  1869. 033 Bajie Takes a Nap1.6x.mp3
+  1870. 034 Tricked by the Princess1.6x.mp3
+  1871. 035 A Visit to the King1.6x.mp3
+  1872. 036 Tricked Again1.6x.mp3
+  1873. 037 Missing from Heaven1.6x.mp3
+  1874. 038 Bajie Tries to Sleep1.6x.mp3
+  1875. 039 The Injured Monk1.6x.mp3
+  1876. 040 The Magic Gourd1.6x.mp3
+  1877. 041 A Trade1.6x.mp3
+  1878. 042 Sun Kongwu1.6x.mp3
+  1879. 043 A Visit from Laozi1.6x.mp3
+  1880. 044 The King's Ghost1.6x.mp3
+  1881. 045 The Treasure in the Well1.6x.mp3
+  1882. 046 One Thousand Pills1.6x.mp3
+  1883. 047 Two Tang Monks1.6x.mp3
+  1884. 048 The Scared Boy1.6x.mp3
+  1885. 049 Red Boy1.6x.mp3
+  1886. 050 Magic Fire1.6x.mp3
+  1887. 051 Guanyin Becomes Angry1.6x.mp3
+  1888. 052 An Ocean from a Vase1.6x.mp3
+  1889. 053 The Man in the Canoe1.6x.mp3
+  1890. 054 The River God1.6x.mp3
+  1891. 055 The Monks and the Cart1.6x.mp3
+  1892. 056 The Tiger Immortal1.6x.mp3
+  1893. 057 A Guessing Game1.6x.mp3
+  1894. 058 The Meditation Contest1.6x.mp3
+  1895. 059 Scared Villagers1.6x.mp3
+  1896. 060 Snow!1.6x.mp3
+  1897. 061 The Demon under the Ice1.6x.mp3
+  1898. 062 The Goldfish in the Basket1.6x.mp3
+  1899. 063 A Question for Buddha1.6x.mp3
+  1900. 064 Magnificent Silk Vests1.6x.mp3
+  1901. 065 The Metal Ring1.6x.mp3
+  1902. 066 Help from Heaven1.6x.mp3
+  1903. 067 The Master Thief1.6x.mp3
+  1904. 068 The Woman in the Crowd1.6x.mp3
+  1905. 069 The Stabbing Pain1.6x.mp3
+  1906. 070 The Star Lord1.6x.mp3
+  1907. 071 Money1.6x.mp3
+  1908. 072 A Surprise at the Fruit and Flower Mountain1.6x.mp3
+  1909. 073 Two Wukongs1.6x.mp3
+  1910. 074 Curious Ear1.6x.mp3
+  1911. 075 Battle of the Wukongs1.6x.mp3
+  1912. 076 The Iron Immortal1.6x.mp3
+  1913. 077 The Magic Fan1.6x.mp3
+  1914. 078 Tricked Again and Again1.6x.mp3
+  1915. 079 The Mountain of Flames1.6x.mp3
+  1916. 080 The Small Thunderclap Monastery1.6x.mp3
+  1917. 081 Help from a Dragon1.6x.mp3
+  1918. 082 The Magic Cloth1.6x.mp3
+  1919. 083 The Melon Field1.6x.mp3
+  1920. 084 The Sad King1.6x.mp3
+  1921. 085 Fire, Smoke, and Sand1.6x.mp3
+  1922. 086 Magic Bells1.6x.mp3
+  1923. 087 The Three Young Women1.6x.mp3
+  1924. 088 The Priest's Plan1.6x.mp3
+  1925. 089 Many Eyes1.6x.mp3
+  1926. 090 The Demons' Plan1.6x.mp3
+  1927. 091 The Demon Officers1.6x.mp3
+  1928. 092 The Lion Demon1.6x.mp3
+  1929. 093 A Problem for the Lion Demon1.6x.mp3
+  1930. 094 The Elephant Demon1.6x.mp3
+  1931. 095 The Raptor Demon1.6x.mp3
+  1932. 096 Wind and Fog1.6x.mp3
+  1933. 097 Bajie and the Monster1.6x.mp3
+  1934. 098 Three Fights1.6x.mp3
+  1935. 099 Squire Kou's Vow1.6x.mp3
+  1936. 100 A Terrible Robbery1.6x.mp3
+  1937. 101 Arrested!1.6x.mp3
+  1938. 102 The Prisoners Are Released1.6x.mp3
+  1939. 103 The Land of the West1.6x.mp3
+  1940. 104 The Tang Monk and the River1.6x.mp3
+  1941. 105 The Thunderclap Monastery1.6x.mp3
+  1942. 106 The Question1.6x.mp3
+  1943. 107 Nothing Is Perfect1.6x.mp3
+  1944. 108 Rewards1.6x.mp3
 
-西游记1.6x (起始索引: 1876, 文件数量: 108)
-  1876. 001 The Monkey1.6x.mp3
-  1877. 002 The Waterfall Cave1.6x.mp3
-  1878. 003 Subodhi1.6x.mp3
-  1879. 004 Secret Formulas1.6x.mp3
-  1880. 005 The Demon of Chaos1.6x.mp3
-  1881. 006 The Dragon King1.6x.mp3
-  1882. 007 The Land of Darkness1.6x.mp3
-  1883. 008 A Job in Heaven1.6x.mp3
-  1884. 009 The Peach Garden1.6x.mp3
-  1885. 010 The Powerful Sage1.6x.mp3
-  1886. 011 Trouble in Heaven1.6x.mp3
-  1887. 012 The Bet1.6x.mp3
-  1888. 013 The True Scriptures1.6x.mp3
-  1889. 014 A Promise to Protect1.6x.mp3
-  1890. 015 Tea with a Dragon1.6x.mp3
-  1891. 016 Wukong Gets Tricked1.6x.mp3
-  1892. 017 The Dragon in the River1.6x.mp3
-  1893. 018 The Robe1.6x.mp3
-  1894. 019 An Evil Plan1.6x.mp3
-  1895. 020 The Black Bear Spirit1.6x.mp3
-  1896. 021 The Monster's Friend1.6x.mp3
-  1897. 022 A Very Strange Pill1.6x.mp3
-  1898. 023 Great Protectors1.6x.mp3
-  1899. 024 The Great King Yellow Wind1.6x.mp3
-  1900. 025 Powerful Wind Magic1.6x.mp3
-  1901. 026 The Monster in the River1.6x.mp3
-  1902. 027 The Ginseng Fruit1.6x.mp3
-  1903. 028 Wukong Leaves His Body1.6x.mp3
-  1904. 029 The Magic Sleeve1.6x.mp3
-  1905. 030 The Frying Pan1.6x.mp3
-  1906. 031 Guanyin's Vase1.6x.mp3
-  1907. 032 Lady Whitebone1.6x.mp3
-  1908. 033 Bajie Takes a Nap1.6x.mp3
-  1909. 034 Tricked by the Princess1.6x.mp3
-  1910. 035 A Visit to the King1.6x.mp3
-  1911. 036 Tricked Again1.6x.mp3
-  1912. 037 Missing from Heaven1.6x.mp3
-  1913. 038 Bajie Tries to Sleep1.6x.mp3
-  1914. 039 The Injured Monk1.6x.mp3
-  1915. 040 The Magic Gourd1.6x.mp3
-  1916. 041 A Trade1.6x.mp3
-  1917. 042 Sun Kongwu1.6x.mp3
-  1918. 043 A Visit from Laozi1.6x.mp3
-  1919. 044 The King's Ghost1.6x.mp3
-  1920. 045 The Treasure in the Well1.6x.mp3
-  1921. 046 One Thousand Pills1.6x.mp3
-  1922. 047 Two Tang Monks1.6x.mp3
-  1923. 048 The Scared Boy1.6x.mp3
-  1924. 049 Red Boy1.6x.mp3
-  1925. 050 Magic Fire1.6x.mp3
-  1926. 051 Guanyin Becomes Angry1.6x.mp3
-  1927. 052 An Ocean from a Vase1.6x.mp3
-  1928. 053 The Man in the Canoe1.6x.mp3
-  1929. 054 The River God1.6x.mp3
-  1930. 055 The Monks and the Cart1.6x.mp3
-  1931. 056 The Tiger Immortal1.6x.mp3
-  1932. 057 A Guessing Game1.6x.mp3
-  1933. 058 The Meditation Contest1.6x.mp3
-  1934. 059 Scared Villagers1.6x.mp3
-  1935. 060 Snow!1.6x.mp3
-  1936. 061 The Demon under the Ice1.6x.mp3
-  1937. 062 The Goldfish in the Basket1.6x.mp3
-  1938. 063 A Question for Buddha1.6x.mp3
-  1939. 064 Magnificent Silk Vests1.6x.mp3
-  1940. 065 The Metal Ring1.6x.mp3
-  1941. 066 Help from Heaven1.6x.mp3
-  1942. 067 The Master Thief1.6x.mp3
-  1943. 068 The Woman in the Crowd1.6x.mp3
-  1944. 069 The Stabbing Pain1.6x.mp3
-  1945. 070 The Star Lord1.6x.mp3
-  1946. 071 Money1.6x.mp3
-  1947. 072 A Surprise at the Fruit and Flower Mountain1.6x.mp3
-  1948. 073 Two Wukongs1.6x.mp3
-  1949. 074 Curious Ear1.6x.mp3
-  1950. 075 Battle of the Wukongs1.6x.mp3
-  1951. 076 The Iron Immortal1.6x.mp3
-  1952. 077 The Magic Fan1.6x.mp3
-  1953. 078 Tricked Again and Again1.6x.mp3
-  1954. 079 The Mountain of Flames1.6x.mp3
-  1955. 080 The Small Thunderclap Monastery1.6x.mp3
-  1956. 081 Help from a Dragon1.6x.mp3
-  1957. 082 The Magic Cloth1.6x.mp3
-  1958. 083 The Melon Field1.6x.mp3
-  1959. 084 The Sad King1.6x.mp3
-  1960. 085 Fire, Smoke, and Sand1.6x.mp3
-  1961. 086 Magic Bells1.6x.mp3
-  1962. 087 The Three Young Women1.6x.mp3
-  1963. 088 The Priest's Plan1.6x.mp3
-  1964. 089 Many Eyes1.6x.mp3
-  1965. 090 The Demons' Plan1.6x.mp3
-  1966. 091 The Demon Officers1.6x.mp3
-  1967. 092 The Lion Demon1.6x.mp3
-  1968. 093 A Problem for the Lion Demon1.6x.mp3
-  1969. 094 The Elephant Demon1.6x.mp3
-  1970. 095 The Raptor Demon1.6x.mp3
-  1971. 096 Wind and Fog1.6x.mp3
-  1972. 097 Bajie and the Monster1.6x.mp3
-  1973. 098 Three Fights1.6x.mp3
-  1974. 099 Squire Kou's Vow1.6x.mp3
-  1975. 100 A Terrible Robbery1.6x.mp3
-  1976. 101 Arrested!1.6x.mp3
-  1977. 102 The Prisoners Are Released1.6x.mp3
-  1978. 103 The Land of the West1.6x.mp3
-  1979. 104 The Tang Monk and the River1.6x.mp3
-  1980. 105 The Thunderclap Monastery1.6x.mp3
-  1981. 106 The Question1.6x.mp3
-  1982. 107 Nothing Is Perfect1.6x.mp3
-  1983. 108 Rewards1.6x.mp3
+CleoYCunquin西语 (起始索引: 1945, 文件数量: 78)
+  1945. 01 - El estreno - 首映1.3x.mp3
+  1946. 02 - Atrapafantasma - 捉鬼达人1.3x.mp3
+  1947. 03 - Paseando a Pelusín - 带毛球散步1.3x.mp3
+  1948. 04 - Monstruas - 怪兽1.3x.mp3
+  1949. 05 - Doublé plié - 双起立小踢腿1.3x.mp3
+  1950. 06 - Elemental querida Colitas - 元素小姐与小尾巴1.3x.mp3
+  1951. 07 - Magic Cleo - 魔法可鲁1.3x.mp3
+  1952. 08 - El campeonato - 锦标赛1.3x.mp3
+  1953. 09 - La flor - 那朵花1.3x.mp3
+  1954. 10 - El diente volador - 飞牙1.3x.mp3
+  1955. 11 - Un día en la playa - 海滩的一天1.3x.mp3
+  1956. 12 - Lluvia de estrellas - 流星雨1.3x.mp3
+  1957. 13 - Superhéroes - 超级英雄1.3x.mp3
+  1958. 14 - Un día de sastre - 裁缝的一天1.3x.mp3
+  1959. 15 - Excavando - 挖掘1.3x.mp3
+  1960. 16 - Mi pequeña gran banda - 我的小小大乐队1.3x.mp3
+  1961. 17 - Suspenso en gimnasia - 体育课晕倒1.3x.mp3
+  1962. 18 - Fantasma enamorado - 恋爱的鬼魂1.3x.mp3
+  1963. 19 - La colmena - 蜂巢1.3x.mp3
+  1964. 20 - El proyecto de Teté - 特特的计划1.3x.mp3
+  1965. 21 - La pelota - 球1.3x.mp3
+  1966. 22 - El primer día de primavera - 第一个春天1.3x.mp3
+  1967. 23 - Feliz cumpleaños - 生日快乐1.3x.mp3
+  1968. 24 - La bici nueva - 新自行车1.3x.mp3
+  1969. 25 - El partidazo - 那场球赛1.3x.mp3
+  1970. 26 - Atrapado por las flores - 被花困住1.3x.mp3
+  1971. 27 - El accidente - 意外1.3x.mp3
+  1972. 28 - Una tarde de tele - 一个电视下午1.3x.mp3
+  1973. 29 - Por las ramas - 在树枝间1.3x.mp3
+  1974. 30 - Día de Navidad - 圣诞节1.3x.mp3
+  1975. 31 - El misterio de las verduras - 蔬菜谜案1.3x.mp3
+  1976. 32 - La carrera - 赛跑1.3x.mp3
+  1977. 33 - La helada - 冰冻1.3x.mp3
+  1978. 34 - Juguete-emergencias - 玩具急救队1.3x.mp3
+  1979. 35 - Al cole - 上学去1.3x.mp3
+  1980. 36 - ¿Me traes mi juguete？ - 能帮我拿玩具吗？1.3x.mp3
+  1981. 37 - ¡Quiero un zumo! - 我想要果汁！1.3x.mp3
+  1982. 38 - El álbum - 相册1.3x.mp3
+  1983. 39 - El secreto está en la pizza - 秘密在披萨里1.3x.mp3
+  1984. 40 - Aventura en el mar - 海上冒险1.3x.mp3
+  1985. 41 - ¡No quiero pintar! - 我不想画画！1.3x.mp3
+  1986. 42 - ¡Siéntate! - 坐下！1.3x.mp3
+  1987. 43 - Ella, caballera - 她是女骑士1.3x.mp3
+  1988. 44 - Todos contra Cleo - 全员对抗Cleo1.3x.mp3
+  1989. 45 - Una pesadilla de Halloween - 万圣节噩梦1.3x.mp3
+  1990. 46 - Avioncitos de papel - 纸飞机1.3x.mp3
+  1991. 47 - La leyenda del capitán garra - 坏船长加拉的传说1.3x.mp3
+  1992. 48 - El día de piscina - 泳池之日1.3x.mp3
+  1993. 49 - Policías y ladronzuelos - 警察和小偷1.3x.mp3
+  1994. 50 - Día de riego - 浇水日1.3x.mp3
+  1995. 51 - La flauta - 笛子1.3x.mp3
+  1996. 52 - ¡Que viene el lobo! - 狼来了！1.3x.mp3
+  1997. 53 - La nave - 宇宙飞船1.3x.mp3
+  1998. 54 - Búsqueda helada - 冰天雪地寻宝1.3x.mp3
+  1999. 55 - Mariesfinge - 海妖玛丽1.3x.mp3
+  2000. 56 - El huevo - 鸡蛋1.3x.mp3
+  2001. 57 - El videojuego - 电子游戏1.3x.mp3
+  2002. 58 - Goles sobre patines - 轮滑进球1.3x.mp3
+  2003. 59 - A todo hielo - 全垒打！冰上作战1.3x.mp3
+  2004. 60 - El circo de Cleo - Cleo的马戏团1.3x.mp3
+  2005. 61 - Nos vamos de vacaciones - 我们去度假1.3x.mp3
+  2006. 62 - Aventura al atardecer - 日落冒险1.3x.mp3
+  2007. 63 - La reforma - 大改造1.3x.mp3
+  2008. 64 - Nos vamos de cumple - 我们去生日会1.3x.mp3
+  2009. 65 - Las gafas de Teté - 特特的眼镜1.3x.mp3
+  2010. 66 - El gran huevo de Odín - 奥丁的大鸡蛋1.3x.mp3
+  2011. 67 - Escuela de monstruos - 怪兽学校1.3x.mp3
+  2012. 68 - Un mundo gigante - 巨大的世界1.3x.mp3
+  2013. 69 - Una nueva amiga - 新朋友1.3x.mp3
+  2014. 70 - Tesoros bajo la arena - 沙下的宝藏1.3x.mp3
+  2015. 71 - Juegos helados - 冰上游戏1.3x.mp3
+  2016. 72 - El misterio del cobertizo - 小棚屋之谜1.3x.mp3
+  2017. 73 - ¡Salvemos el bosque! - 拯救森林！1.3x.mp3
+  2018. 74 - El baile - 舞蹈1.3x.mp3
+  2019. 75 - Un pícnic en el bosque - 森林野餐1.3x.mp3
+  2020. 76 - Di patata - 说土豆1.3x.mp3
+  2021. 77 - ¡No te rasques! - 别挠我！1.3x.mp3
+  2022. 78 - El apagón - 大停电1.3x.mp3
 
-CleoYCunquin西语 (起始索引: 1984, 文件数量: 78)
-  1984. 01 - El estreno - 首映1.3x.mp3
-  1985. 02 - Atrapafantasma - 捉鬼达人1.3x.mp3
-  1986. 03 - Paseando a Pelusín - 带毛球散步1.3x.mp3
-  1987. 04 - Monstruas - 怪兽1.3x.mp3
-  1988. 05 - Doublé plié - 双起立小踢腿1.3x.mp3
-  1989. 06 - Elemental querida Colitas - 元素小姐与小尾巴1.3x.mp3
-  1990. 07 - Magic Cleo - 魔法可鲁1.3x.mp3
-  1991. 08 - El campeonato - 锦标赛1.3x.mp3
-  1992. 09 - La flor - 那朵花1.3x.mp3
-  1993. 10 - El diente volador - 飞牙1.3x.mp3
-  1994. 11 - Un día en la playa - 海滩的一天1.3x.mp3
-  1995. 12 - Lluvia de estrellas - 流星雨1.3x.mp3
-  1996. 13 - Superhéroes - 超级英雄1.3x.mp3
-  1997. 14 - Un día de sastre - 裁缝的一天1.3x.mp3
-  1998. 15 - Excavando - 挖掘1.3x.mp3
-  1999. 16 - Mi pequeña gran banda - 我的小小大乐队1.3x.mp3
-  2000. 17 - Suspenso en gimnasia - 体育课晕倒1.3x.mp3
-  2001. 18 - Fantasma enamorado - 恋爱的鬼魂1.3x.mp3
-  2002. 19 - La colmena - 蜂巢1.3x.mp3
-  2003. 20 - El proyecto de Teté - 特特的计划1.3x.mp3
-  2004. 21 - La pelota - 球1.3x.mp3
-  2005. 22 - El primer día de primavera - 第一个春天1.3x.mp3
-  2006. 23 - Feliz cumpleaños - 生日快乐1.3x.mp3
-  2007. 24 - La bici nueva - 新自行车1.3x.mp3
-  2008. 25 - El partidazo - 那场球赛1.3x.mp3
-  2009. 26 - Atrapado por las flores - 被花困住1.3x.mp3
-  2010. 27 - El accidente - 意外1.3x.mp3
-  2011. 28 - Una tarde de tele - 一个电视下午1.3x.mp3
-  2012. 29 - Por las ramas - 在树枝间1.3x.mp3
-  2013. 30 - Día de Navidad - 圣诞节1.3x.mp3
-  2014. 31 - El misterio de las verduras - 蔬菜谜案1.3x.mp3
-  2015. 32 - La carrera - 赛跑1.3x.mp3
-  2016. 33 - La helada - 冰冻1.3x.mp3
-  2017. 34 - Juguete-emergencias - 玩具急救队1.3x.mp3
-  2018. 35 - Al cole - 上学去1.3x.mp3
-  2019. 36 - ¿Me traes mi juguete？ - 能帮我拿玩具吗？1.3x.mp3
-  2020. 37 - ¡Quiero un zumo! - 我想要果汁！1.3x.mp3
-  2021. 38 - El álbum - 相册1.3x.mp3
-  2022. 39 - El secreto está en la pizza - 秘密在披萨里1.3x.mp3
-  2023. 40 - Aventura en el mar - 海上冒险1.3x.mp3
-  2024. 41 - ¡No quiero pintar! - 我不想画画！1.3x.mp3
-  2025. 42 - ¡Siéntate! - 坐下！1.3x.mp3
-  2026. 43 - Ella, caballera - 她是女骑士1.3x.mp3
-  2027. 44 - Todos contra Cleo - 全员对抗Cleo1.3x.mp3
-  2028. 45 - Una pesadilla de Halloween - 万圣节噩梦1.3x.mp3
-  2029. 46 - Avioncitos de papel - 纸飞机1.3x.mp3
-  2030. 47 - La leyenda del capitán garra - 坏船长加拉的传说1.3x.mp3
-  2031. 48 - El día de piscina - 泳池之日1.3x.mp3
-  2032. 49 - Policías y ladronzuelos - 警察和小偷1.3x.mp3
-  2033. 50 - Día de riego - 浇水日1.3x.mp3
-  2034. 51 - La flauta - 笛子1.3x.mp3
-  2035. 52 - ¡Que viene el lobo! - 狼来了！1.3x.mp3
-  2036. 53 - La nave - 宇宙飞船1.3x.mp3
-  2037. 54 - Búsqueda helada - 冰天雪地寻宝1.3x.mp3
-  2038. 55 - Mariesfinge - 海妖玛丽1.3x.mp3
-  2039. 56 - El huevo - 鸡蛋1.3x.mp3
-  2040. 57 - El videojuego - 电子游戏1.3x.mp3
-  2041. 58 - Goles sobre patines - 轮滑进球1.3x.mp3
-  2042. 59 - A todo hielo - 全垒打！冰上作战1.3x.mp3
-  2043. 60 - El circo de Cleo - Cleo的马戏团1.3x.mp3
-  2044. 61 - Nos vamos de vacaciones - 我们去度假1.3x.mp3
-  2045. 62 - Aventura al atardecer - 日落冒险1.3x.mp3
-  2046. 63 - La reforma - 大改造1.3x.mp3
-  2047. 64 - Nos vamos de cumple - 我们去生日会1.3x.mp3
-  2048. 65 - Las gafas de Teté - 特特的眼镜1.3x.mp3
-  2049. 66 - El gran huevo de Odín - 奥丁的大鸡蛋1.3x.mp3
-  2050. 67 - Escuela de monstruos - 怪兽学校1.3x.mp3
-  2051. 68 - Un mundo gigante - 巨大的世界1.3x.mp3
-  2052. 69 - Una nueva amiga - 新朋友1.3x.mp3
-  2053. 70 - Tesoros bajo la arena - 沙下的宝藏1.3x.mp3
-  2054. 71 - Juegos helados - 冰上游戏1.3x.mp3
-  2055. 72 - El misterio del cobertizo - 小棚屋之谜1.3x.mp3
-  2056. 73 - ¡Salvemos el bosque! - 拯救森林！1.3x.mp3
-  2057. 74 - El baile - 舞蹈1.3x.mp3
-  2058. 75 - Un pícnic en el bosque - 森林野餐1.3x.mp3
-  2059. 76 - Di patata - 说土豆1.3x.mp3
-  2060. 77 - ¡No te rasques! - 别挠我！1.3x.mp3
-  2061. 78 - El apagón - 大停电1.3x.mp3
+Sarah y Pato西 (起始索引: 2023, 文件数量: 32)
+  2023. S1E01_种植小葱.mp3
+  2024. S1E02_莎拉、鸭子与企鹅.mp3
+  2025. S1E03_清洗小毛驴.mp3
+  2026. S1E04_烤蛋糕.mp3
+  2027. S1E05_围巾夫人的家.mp3
+  2028. S1E06_机器人果汁.mp3
+  2029. S1E07_弹力球.mp3
+  2030. S1E08_彩虹柠檬.mp3
+  2031. S1E09_椅子店.mp3
+  2032. S1E10_放风筝.mp3
+  2033. S1E11_雨伞与雨.mp3
+  2034. S1E12_大商店.mp3
+  2035. S1E14_网球双打.mp3
+  2036. S1E15_游乐场.mp3
+  2037. S1E16_感冒了.mp3
+  2038. S1E17_丝带姐妹.mp3
+  2039. S1E18_观星.mp3
+  2040. S1E19_彩色光.mp3
+  2041. S1E21_照相机.mp3
+  2042. S1E22_踢踏鞋.mp3
+  2043. S1E23_雪车.mp3
+  2044. S1E24_烟花之舞.mp3
+  2045. S1E25_漂亮公园.mp3
+  2046. S1E26_管道指挥.mp3
+  2047. S1E27_缓慢任务.mp3
+  2048. S1E29_池塘公主.mp3
+  2049. S1E30_怕楼梯.mp3
+  2050. S1E31_热气球比赛.mp3
+  2051. S1E32_轮胎漏气.mp3
+  2052. S2E06_乌龟冬眠.mp3
+  2053. S3E23_街机舞对决.mp3
+  2054. S3E26_彩虹赛跑.mp3
 
-Sarah y Pato西 (起始索引: 2062, 文件数量: 32)
-  2062. S1E01_种植小葱.mp3
-  2063. S1E02_莎拉、鸭子与企鹅.mp3
-  2064. S1E03_清洗小毛驴.mp3
-  2065. S1E04_烤蛋糕.mp3
-  2066. S1E05_围巾夫人的家.mp3
-  2067. S1E06_机器人果汁.mp3
-  2068. S1E07_弹力球.mp3
-  2069. S1E08_彩虹柠檬.mp3
-  2070. S1E09_椅子店.mp3
-  2071. S1E10_放风筝.mp3
-  2072. S1E11_雨伞与雨.mp3
-  2073. S1E12_大商店.mp3
-  2074. S1E14_网球双打.mp3
-  2075. S1E15_游乐场.mp3
-  2076. S1E16_感冒了.mp3
-  2077. S1E17_丝带姐妹.mp3
-  2078. S1E18_观星.mp3
-  2079. S1E19_彩色光.mp3
-  2080. S1E21_照相机.mp3
-  2081. S1E22_踢踏鞋.mp3
-  2082. S1E23_雪车.mp3
-  2083. S1E24_烟花之舞.mp3
-  2084. S1E25_漂亮公园.mp3
-  2085. S1E26_管道指挥.mp3
-  2086. S1E27_缓慢任务.mp3
-  2087. S1E29_池塘公主.mp3
-  2088. S1E30_怕楼梯.mp3
-  2089. S1E31_热气球比赛.mp3
-  2090. S1E32_轮胎漏气.mp3
-  2091. S2E06_乌龟冬眠.mp3
-  2092. S3E23_街机舞对决.mp3
-  2093. S3E26_彩虹赛跑.mp3
+BenHolly西 (起始索引: 2055, 文件数量: 24)
+  2055. 第1季第03集-霍莉的魔法棒.mp3
+  2056. 第1季第06集-王后的茶壶.mp3
+  2057. 第1季第08集-国王忙碌的一天.mp3
+  2058. 第1季第09集-欢乐游戏.mp3
+  2059. 第1季第10集-国王生病了.mp3
+  2060. 第1季第11集-丢失的蛋.mp3
+  2061. 第1季第12集-精灵运动会.mp3
+  2062. 第1季第13集-梅子保姆的课堂.mp3
+  2063. 第1季第14集-精灵工厂.mp3
+  2064. 第1季第15集-女巫太太.mp3
+  2065. 第1季第16集-精灵恶作剧日.mp3
+  2066. 第1季第19集-皇家高尔夫球场.mp3
+  2067. 第1季第21集-加斯顿来做客.mp3
+  2068. 第1季第24集-书.mp3
+  2069. 第1季第25集-毛毛虫贝蒂.mp3
+  2070. 第1季第26集-霍莉女王.mp3
+  2071. 第1季第31集-海盗精灵红胡子.mp3
+  2072. 第1季第32集-小蝌蚪.mp3
+  2073. 第1季第35集-自然课.mp3
+  2074. 第1季第37集-大坏鱼巴里.mp3
+  2075. 第1季第41集-晚宴.mp3
+  2076. 第1季第44集-精灵火箭.mp3
+  2077. 第1季第47集-橡果日.mp3
+  2078. 第1季第49集-拜访金盏花国王一家.mp3
 
-BenHolly西 (起始索引: 2094, 文件数量: 24)
-  2094. 第1季第03集-霍莉的魔法棒.mp3
-  2095. 第1季第06集-王后的茶壶.mp3
-  2096. 第1季第08集-国王忙碌的一天.mp3
-  2097. 第1季第09集-欢乐游戏.mp3
-  2098. 第1季第10集-国王生病了.mp3
-  2099. 第1季第11集-丢失的蛋.mp3
-  2100. 第1季第12集-精灵运动会.mp3
-  2101. 第1季第13集-梅子保姆的课堂.mp3
-  2102. 第1季第14集-精灵工厂.mp3
-  2103. 第1季第15集-女巫太太.mp3
-  2104. 第1季第16集-精灵恶作剧日.mp3
-  2105. 第1季第19集-皇家高尔夫球场.mp3
-  2106. 第1季第21集-加斯顿来做客.mp3
-  2107. 第1季第24集-书.mp3
-  2108. 第1季第25集-毛毛虫贝蒂.mp3
-  2109. 第1季第26集-霍莉女王.mp3
-  2110. 第1季第31集-海盗精灵红胡子.mp3
-  2111. 第1季第32集-小蝌蚪.mp3
-  2112. 第1季第35集-自然课.mp3
-  2113. 第1季第37集-大坏鱼巴里.mp3
-  2114. 第1季第41集-晚宴.mp3
-  2115. 第1季第44集-精灵火箭.mp3
-  2116. 第1季第47集-橡果日.mp3
-  2117. 第1季第49集-拜访金盏花国王一家.mp3
+Simon超级兔子 (起始索引: 2079, 文件数量: 40)
+  2079. 01 Bing, bang, bum.mp3
+  2080. 01 El súper trompo girador.mp3
+  2081. 01 Grandes perdedores.mp3
+  2082. 01 La medalla de natación.mp3
+  2083. 02 Igual que papá.mp3
+  2084. 02 Súper animales.mp3
+  2085. 02 Árbolífico.mp3
+  2086. 03 No el dentista.mp3
+  2087. 03 Rápido, hay fuegos artificiales.mp3
+  2088. 03 Súbete a tu bici.mp3
+  2089. 04 - Que gran clase de natación 🤗💦🏊 ｜ Simón ｜ Episodio completo en Español ｜ Temp. 2 ｜ Dibujos animados.mp3
+  2090. 04 El club de playa.mp3
+  2091. 04 El súper duper juego nuevo.mp3
+  2092. 05 - Oh no, el hospital no ｜ Simón ｜ Episodio completo en Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
+  2093. 05 Bomberos por un día.mp3
+  2094. 05 No quiero ir a la piscina.mp3
+  2095. 05 Pesadilla, ¡fuera de aquí!.mp3
+  2096. 06 - Tengo que hacer pipí ｜ Simón ｜ Episodio completo en Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
+  2097. 07 - El cumpleaños de papá ｜ Simón ｜ Episodio Completo en Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
+  2098. 07 Papá no le tiene miedo a nada.mp3
+  2099. 08 El abuelo Charles.mp3
+  2100. 08 Puedo hacerlo.mp3
+  2101. 09 - De compras en la granja ｜ Simón ｜ Episodio Completo Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
+  2102. 09 Súper duper mega sopa de banana.mp3
+  2103. 10 - ¡Es mi cumpleaños! ｜ Simón ｜ Episodio Completo en Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
+  2104. 11 - ¡Vuelve, arcoíris! ｜ Simón ｜ Episodio Completo en Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
+  2105. 12 - El tesoro de mamá ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
+  2106. 13 - Yo me encargo ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
+  2107. 14 - Eres un soplón ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
+  2108. 15 - ¡Suelta el Frisbee, Elvis! ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
+  2109. 17 - El camión de bomberos de Fernando ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
+  2110. 19 - El primero en reír, pierde ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
+  2111. 20 - ¿Me lo prestas, por favor？ ¡Por favor! ｜ Simón ｜ Episodio Completo T3 ｜ Dibujos animados para niños.mp3
+  2112. 21 - La niñera 🍅🎶 ｜ Simón ｜ Episodio Completo T1 ｜ Dibujos animados para niños.mp3
+  2113. 22 - La desaparición de Súper Conejo ｜ Simón ｜ Episodio Completo T3 ｜ Dibujos animados para niños.mp3
+  2114. 23 - No es tuyo Gaspard ｜ Simón ｜ Episodio Completo T3 ｜ Dibujos animados para niños.mp3
+  2115. 24 - Eres todo un súper héroe ｜ Simón ｜ Episodio Completo T3 ｜ Dibujos animados para niños.mp3
+  2116. 26 - Merienda de la abuelita Lobo 🥞 ｜ Simón ｜ Episodio Completo T4 ｜ Dibujos animados para niños.mp3
+  2117. 27 - ¡Igual que Papá! ｜ Simón ｜ Episodio Completo T1 ｜ Dibujos animados para niños.mp3
+  2118. 28 - Bing bangbúm ｜ Simón ｜ Episodio Completo T1 ｜ Dibujos animados para niños.mp3
 
-Simon超级兔子 (起始索引: 2118, 文件数量: 40)
-  2118. 01 Bing, bang, bum.mp3
-  2119. 01 El súper trompo girador.mp3
-  2120. 01 Grandes perdedores.mp3
-  2121. 01 La medalla de natación.mp3
-  2122. 02 Igual que papá.mp3
-  2123. 02 Súper animales.mp3
-  2124. 02 Árbolífico.mp3
-  2125. 03 No el dentista.mp3
-  2126. 03 Rápido, hay fuegos artificiales.mp3
-  2127. 03 Súbete a tu bici.mp3
-  2128. 04 - Que gran clase de natación 🤗💦🏊 ｜ Simón ｜ Episodio completo en Español ｜ Temp. 2 ｜ Dibujos animados.mp3
-  2129. 04 El club de playa.mp3
-  2130. 04 El súper duper juego nuevo.mp3
-  2131. 05 - Oh no, el hospital no ｜ Simón ｜ Episodio completo en Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
-  2132. 05 Bomberos por un día.mp3
-  2133. 05 No quiero ir a la piscina.mp3
-  2134. 05 Pesadilla, ¡fuera de aquí!.mp3
-  2135. 06 - Tengo que hacer pipí ｜ Simón ｜ Episodio completo en Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
-  2136. 07 - El cumpleaños de papá ｜ Simón ｜ Episodio Completo en Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
-  2137. 07 Papá no le tiene miedo a nada.mp3
-  2138. 08 El abuelo Charles.mp3
-  2139. 08 Puedo hacerlo.mp3
-  2140. 09 - De compras en la granja ｜ Simón ｜ Episodio Completo Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
-  2141. 09 Súper duper mega sopa de banana.mp3
-  2142. 10 - ¡Es mi cumpleaños! ｜ Simón ｜ Episodio Completo en Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
-  2143. 11 - ¡Vuelve, arcoíris! ｜ Simón ｜ Episodio Completo en Español ｜ Temp. 3 ｜ Dibujos animados para niños.mp3
-  2144. 12 - El tesoro de mamá ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
-  2145. 13 - Yo me encargo ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
-  2146. 14 - Eres un soplón ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
-  2147. 15 - ¡Suelta el Frisbee, Elvis! ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
-  2148. 17 - El camión de bomberos de Fernando ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
-  2149. 19 - El primero en reír, pierde ｜ Simón ｜ Episodio Completo Temp. 3 ｜ Dibujos animados para niños.mp3
-  2150. 20 - ¿Me lo prestas, por favor？ ¡Por favor! ｜ Simón ｜ Episodio Completo T3 ｜ Dibujos animados para niños.mp3
-  2151. 21 - La niñera 🍅🎶 ｜ Simón ｜ Episodio Completo T1 ｜ Dibujos animados para niños.mp3
-  2152. 22 - La desaparición de Súper Conejo ｜ Simón ｜ Episodio Completo T3 ｜ Dibujos animados para niños.mp3
-  2153. 23 - No es tuyo Gaspard ｜ Simón ｜ Episodio Completo T3 ｜ Dibujos animados para niños.mp3
-  2154. 24 - Eres todo un súper héroe ｜ Simón ｜ Episodio Completo T3 ｜ Dibujos animados para niños.mp3
-  2155. 26 - Merienda de la abuelita Lobo 🥞 ｜ Simón ｜ Episodio Completo T4 ｜ Dibujos animados para niños.mp3
-  2156. 27 - ¡Igual que Papá! ｜ Simón ｜ Episodio Completo T1 ｜ Dibujos animados para niños.mp3
-  2157. 28 - Bing bangbúm ｜ Simón ｜ Episodio Completo T1 ｜ Dibujos animados para niños.mp3
+西语Bluey1 (起始索引: 2119, 文件数量: 49)
+  2119. Bluey_S01E12_César Conejo.mp3
+  2120. Bluey_S01E13_Juego de espías.mp3
+  2121. Bluey_S01E14_Para llevar.mp3
+  2122. Bluey_S01E15_Mariposas.mp3
+  2123. Bluey_S01E16_La pelota de yoga.mp3
+  2124. Bluey_S01E17_Calipso.mp3
+  2125. Bluey_S01E18_La doctora.mp3
+  2126. Bluey_S01E19_La garra.mp3
+  2127. Bluey_S01E20_El mercadillo.mp3
+  2128. Bluey_S01E21_Las Montañas Azules.mp3
+  2129. Bluey_S01E22_La piscina.mp3
+  2130. Bluey_S01E23_Tiendas.mp3
+  2131. Bluey_S01E24_Paseo en carro.mp3
+  2132. Bluey_S01E25_Taxi.mp3
+  2133. Bluey_S01E26_La playa.mp3
+  2134. Bluey_S01E27_Piratas.mp3
+  2135. Bluey_S01E28_Abuelitas.mp3
+  2136. Bluey_S01E29_El arroyo.mp3
+  2137. Bluey_S01E30_Hadas.mp3
+  2138. Bluey_S01E31_Trabajo.mp3
+  2139. Bluey_S01E32_Tornado y el viejo perro lobo sabio.mp3
+  2140. Bluey_S01E33_La cama elástica.mp3
+  2141. Bluey_S01E34_El punto limpio.mp3
+  2142. Bluey_S01E35_El zoo.mp3
+  2143. Bluey_S01E36_Mochileros.mp3
+  2144. Bluey_S01E37_La aventura.mp3
+  2145. Bluey_S01E38_Imitaciones.mp3
+  2146. Bluey_S01E39_La fiesta del pijama.mp3
+  2147. Bluey_S01E40_Bebé prematuro.mp3
+  2148. Bluey_S01E41_Mamás y papás.mp3
+  2149. Bluey_S01E42_El escondite.mp3
+  2150. Bluey_S01E43_Acampada.mp3
+  2151. Bluey_S01E44_Monte Mamaypapá.mp3
+  2152. Bluey_S01E45_Niños.mp3
+  2153. Bluey_S01E46_Ratallina.mp3
+  2154. Bluey_S01E47_Vecinas.mp3
+  2155. Bluey_S01E48_Tomar el pelo.mp3
+  2156. Bluey_S01E49_Espárrago.mp3
+  2157. 布鲁伊Bluey_S01E01_El xilófono mágico.mp3
+  2158. 布鲁伊Bluey_S01E02_Hospital.mp3
+  2159. 布鲁伊Bluey_S01E03_Que no toque el suelo.mp3
+  2160. 布鲁伊Bluey_S01E04_Papá robot.mp3
+  2161. 布鲁伊Bluey_S01E05_Tierra a la sombra.mp3
+  2162. 布鲁伊Bluey_S01E06_El fin de semana.mp3
+  2163. 布鲁伊Bluey_S01E07_Barbacoa.mp3
+  2164. 布鲁伊Bluey_S01E08_Murciélago de la fruta.mp3
+  2165. 布鲁伊Bluey_S01E09_Los caballitos.mp3
+  2166. 布鲁伊Bluey_S01E10_Hotel.mp3
+  2167. 布鲁伊Bluey_S01E11_La bici.mp3
 
-西语Bluey1 (起始索引: 2158, 文件数量: 49)
-  2158. Bluey_S01E12_César Conejo.mp3
-  2159. Bluey_S01E13_Juego de espías.mp3
-  2160. Bluey_S01E14_Para llevar.mp3
-  2161. Bluey_S01E15_Mariposas.mp3
-  2162. Bluey_S01E16_La pelota de yoga.mp3
-  2163. Bluey_S01E17_Calipso.mp3
-  2164. Bluey_S01E18_La doctora.mp3
-  2165. Bluey_S01E19_La garra.mp3
-  2166. Bluey_S01E20_El mercadillo.mp3
-  2167. Bluey_S01E21_Las Montañas Azules.mp3
-  2168. Bluey_S01E22_La piscina.mp3
-  2169. Bluey_S01E23_Tiendas.mp3
-  2170. Bluey_S01E24_Paseo en carro.mp3
-  2171. Bluey_S01E25_Taxi.mp3
-  2172. Bluey_S01E26_La playa.mp3
-  2173. Bluey_S01E27_Piratas.mp3
-  2174. Bluey_S01E28_Abuelitas.mp3
-  2175. Bluey_S01E29_El arroyo.mp3
-  2176. Bluey_S01E30_Hadas.mp3
-  2177. Bluey_S01E31_Trabajo.mp3
-  2178. Bluey_S01E32_Tornado y el viejo perro lobo sabio.mp3
-  2179. Bluey_S01E33_La cama elástica.mp3
-  2180. Bluey_S01E34_El punto limpio.mp3
-  2181. Bluey_S01E35_El zoo.mp3
-  2182. Bluey_S01E36_Mochileros.mp3
-  2183. Bluey_S01E37_La aventura.mp3
-  2184. Bluey_S01E38_Imitaciones.mp3
-  2185. Bluey_S01E39_La fiesta del pijama.mp3
-  2186. Bluey_S01E40_Bebé prematuro.mp3
-  2187. Bluey_S01E41_Mamás y papás.mp3
-  2188. Bluey_S01E42_El escondite.mp3
-  2189. Bluey_S01E43_Acampada.mp3
-  2190. Bluey_S01E44_Monte Mamaypapá.mp3
-  2191. Bluey_S01E45_Niños.mp3
-  2192. Bluey_S01E46_Ratallina.mp3
-  2193. Bluey_S01E47_Vecinas.mp3
-  2194. Bluey_S01E48_Tomar el pelo.mp3
-  2195. Bluey_S01E49_Espárrago.mp3
-  2196. 布鲁伊Bluey_S01E01_El xilófono mágico.mp3
-  2197. 布鲁伊Bluey_S01E02_Hospital.mp3
-  2198. 布鲁伊Bluey_S01E03_Que no toque el suelo.mp3
-  2199. 布鲁伊Bluey_S01E04_Papá robot.mp3
-  2200. 布鲁伊Bluey_S01E05_Tierra a la sombra.mp3
-  2201. 布鲁伊Bluey_S01E06_El fin de semana.mp3
-  2202. 布鲁伊Bluey_S01E07_Barbacoa.mp3
-  2203. 布鲁伊Bluey_S01E08_Murciélago de la fruta.mp3
-  2204. 布鲁伊Bluey_S01E09_Los caballitos.mp3
-  2205. 布鲁伊Bluey_S01E10_Hotel.mp3
-  2206. 布鲁伊Bluey_S01E11_La bici.mp3
+猫头鹰动画片英语 (起始索引: 2168, 文件数量: 8)
+  2168. 0102 Treetop Treats - Eva the Ghost Catcher.mp3
+  2169. 0304  Humphreys Helper - Flower Owlets.mp3
+  2170. 0506 Evas Acorn Surprise  - Treetop Swap.mp3
+  2171. 0708 Pet School  - Evas Flaptastic Photo.mp3
+  2172. 0910 Nest Buddies  - Game Night Under the Stars.mp3
+  2173. 1112 Evas Big Catch - Carloss Juice Stand.mp3
+  2174. 1314 Slumber Owls - Lucys Lantern.mp3
+  2175. 1516 Dads Mail Route - Treetopington Times.mp3
 
-猫头鹰动画片英语 (起始索引: 2207, 文件数量: 8)
-  2207. 0102 Treetop Treats - Eva the Ghost Catcher.mp3
-  2208. 0304  Humphreys Helper - Flower Owlets.mp3
-  2209. 0506 Evas Acorn Surprise  - Treetop Swap.mp3
-  2210. 0708 Pet School  - Evas Flaptastic Photo.mp3
-  2211. 0910 Nest Buddies  - Game Night Under the Stars.mp3
-  2212. 1112 Evas Big Catch - Carloss Juice Stand.mp3
-  2213. 1314 Slumber Owls - Lucys Lantern.mp3
-  2214. 1516 Dads Mail Route - Treetopington Times.mp3
+驯龙大师 (起始索引: 2176, 文件数量: 23)
+  2176. 01 - Rise of the Earth Dragon.mp3
+  2177. 02 - Saving the Sun Dragon.mp3
+  2178. 03 - Secret of the Water Dragon.mp3
+  2179. 04 - Power of the Fire Dragon.mp3
+  2180. 05 - Song of the Poison Dragon.mp3
+  2181. 06 - Flight of the Moon Dragon.mp3
+  2182. 07 - Search for the Lightning Dragon.mp3
+  2183. 08 - Roar of the Thunder Dragon.mp3
+  2184. 09 - Chill of the Ice Dragon.mp3
+  2185. 10 - Waking the Rainbow Dragon.mp3
+  2186. 11 - Shine of the Silver Dragon.mp3
+  2187. 12 - Treasure of the Gold Dragon.mp3
+  2188. 13 - Eye of the Earthquake Dragon.mp3
+  2189. 14 - Land of the Spring Dragon.mp3
+  2190. 15 - Future of the Time Dragon.mp3
+  2191. 16 - Call of the Sound Dragon.mp3
+  2192. 17 - Fortress of the Stone Dragon.mp3
+  2193. 18 - Heat of the Lava Dragon.mp3
+  2194. 19 - Wave of the Sea Dragon.mp3
+  2195. 20 - Howl of the Wind Dragon.mp3
+  2196. 21 - Bloom of the Flower Dragon.mp3
+  2197. 22 - Guarding the Invisible Dragons.mp3
+  2198. 23 - Curse of the Shadow Dragon.mp3
+
+猫头鹰日记 (起始索引: 2199, 文件数量: 16)
+  2199. 1 Eva's Treetop Festival.mp3
+  2200. 2 Eva Sees a Ghost.mp3
+  2201. 3 A Woodland Wedding.mp3
+  2202. 4 Eva and the New Owl.mp3
+  2203. 5 Warm Hearts Day.mp3
+  2204. 6 baxter is missing.mp3
+  2205. 7 the wildwood bakery.mp3
+  2206. 8 eva and the lost pony.mp3
+  2207. 9 eva's big sleepover]_.mp3
+  2208. 10 eva and baby mo.mp3
+  2209. 11 trip to the pumpkin farm-1.mp3
+  2210. 11 trip to the pumpkin farm.mp3
+  2211. 12 eva's campfire adventure.mp3
+  2212. 13 Eva in the spotlight.mp3
+  2213. 14 Eva at the beach.mp3
+  2214. 15 A friend for Baxter.mp3
 
